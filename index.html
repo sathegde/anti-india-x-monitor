@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anti-India X Accounts: Reporting &amp; Monitoring Dashboard</title>
+  <meta name="description" content="Public dashboard tracking 44 severe anonymous anti-India hate accounts from the Dec 24, 2026 NY Post thread, with direct post links for X Rules reporting, live account status, and later activity.">
+  <link rel="canonical" href="https://sathegde.github.io/anti-india-x-monitor/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anti-India X Monitor">
+  <meta property="og:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
+  <meta property="og:description" content="44 accounts tracked · 1 suspended · 43 active · 9 Violent Speech · 35 Hateful Conduct · 37 subsequent posts. Direct post links for fast X Rules reporting. Updated daily.">
+  <meta property="og:url" content="https://sathegde.github.io/anti-india-x-monitor/">
+  <meta property="og:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
+  <meta property="og:image:secure_url" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dashboard preview: 44 accounts tracked, 1 suspended and 43 active, 9 Violent Speech and 35 Hateful Conduct, 37 subsequent posts.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
+  <meta name="twitter:description" content="44 accounts tracked · 1 suspended · 43 active · 9 Violent Speech · 35 Hateful Conduct · 37 subsequent posts. Direct post links for fast X Rules reporting. Updated daily.">
+  <meta name="twitter:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
+  <meta name="twitter:image:alt" content="Dashboard preview with live counts and a note that direct post links support fast X Rules reporting.">
+
+  <style>
+    :root {
+      --bg: #0b1220;
+      --bg-2: #111a2e;
+      --card: #152038;
+      --card-2: #1b2944;
+      --line: #2a3b5c;
+      --text: #f4f7fb;
+      --muted: #b7c3d6;
+      --faint: #8ea0b8;
+      --accent: #7dd3fc;
+      --accent-2: #38bdf8;
+      --report: #f97316;
+      --report-2: #fb923c;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --bad: #fb7185;
+      --violent: #fb7185;
+      --hateful: #c4b5fd;
+      --shadow: 0 10px 30px rgba(0,0,0,.28);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, rgba(56,189,248,.16), transparent 60%),
+        radial-gradient(900px 420px at 100% 0%, rgba(249,115,22,.12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    a { color: var(--accent); }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 64px; }
+    header.hero {
+      background: linear-gradient(180deg, rgba(21,32,56,.92), rgba(17,26,46,.92));
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 28px 22px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 8px 0 10px; font-size: clamp(28px, 4vw, 42px); line-height: 1.12; letter-spacing: -.02em; }
+    .scope { margin: 0; color: var(--muted); max-width: 78ch; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 14px; color: var(--muted); font-size: 14px; }
+    .meta-row strong { color: var(--text); font-weight: 650; }
+    .howto {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: rgba(249,115,22,.1);
+      border: 1px solid rgba(249,115,22,.35);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+    .howto b { color: #ffedd5; }
+    .step {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 999px;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+    .arrow { color: var(--report-2); font-weight: 700; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow);
+    }
+    .kpi .value { font-size: 30px; font-weight: 760; letter-spacing: -.03em; }
+    .kpi .label { color: var(--muted); font-size: 14px; margin-top: 2px; }
+    .kpi .detail { color: var(--faint); font-size: 12px; margin-top: 6px; }
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .panel h2, .section h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.01em; }
+    .caption { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+    .section { margin-top: 18px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 14px; }
+    input[type="search"] {
+      flex: 1 1 240px;
+      min-width: 180px;
+      background: #0d1628;
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font: inherit;
+    }
+    input[type="search"]:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #0d1628;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .chip[aria-pressed="true"] {
+      background: #e0f2fe;
+      color: #0b1220;
+      border-color: #e0f2fe;
+      font-weight: 700;
+    }
+    .countline { color: var(--faint); font-size: 13px; margin: 0 0 10px; }
+    .cards { display: grid; gap: 12px; }
+    article.acct {
+      background: var(--card-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px 16px;
+    }
+    .acct-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .handle { font-weight: 750; font-size: 17px; color: var(--text); text-decoration: none; }
+    .handle:hover { color: var(--accent); }
+    .uid { color: var(--faint); font-size: 12px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .pill.active { background: rgba(52,211,153,.14); color: #6ee7b7; border-color: rgba(52,211,153,.35); }
+    .pill.suspended, .pill.removed { background: rgba(251,113,133,.14); color: #fda4af; border-color: rgba(251,113,133,.4); }
+    .pill.protected { background: rgba(251,191,36,.14); color: #fcd34d; border-color: rgba(251,191,36,.35); }
+    .pill.violent { background: rgba(251,113,133,.12); color: #fecdd3; border-color: rgba(251,113,133,.3); }
+    .pill.hateful { background: rgba(196,181,253,.12); color: #ddd6fe; border-color: rgba(196,181,253,.32); }
+    .pill.report { background: rgba(255,255,255,.05); color: var(--muted); border-color: var(--line); }
+    .pill.flag { background: rgba(249,115,22,.16); color: #fdba74; border-color: rgba(249,115,22,.4); }
+    .summary { margin: 8px 0 0; color: #e5edf7; }
+    .sub { margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .actions { display: flex; flex-direction: column; gap: 8px; align-items: stretch; justify-content: center; min-width: 168px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 750;
+      font-size: 14px;
+      border: 1px solid transparent;
+    }
+    .btn-report { background: var(--report); color: #1c0b02; }
+    .btn-report:hover { background: var(--report-2); }
+    .btn-ghost { background: transparent; color: var(--accent); border-color: var(--line); font-weight: 650; }
+    .activity { width: 100%; border-collapse: collapse; }
+    .activity th, .activity td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .activity th { color: var(--faint); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+    .activity tr.flagged td { background: rgba(249,115,22,.08); }
+    details.more {
+      margin-top: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 8px 18px 16px;
+      box-shadow: var(--shadow);
+    }
+    details.more summary {
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: 700;
+      padding: 12px 0;
+    }
+    .note { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 22px; color: var(--faint); font-size: 13px; }
+    .error {
+      margin-top: 16px;
+      background: rgba(251,113,133,.12);
+      border: 1px solid rgba(251,113,133,.4);
+      color: #fecdd3;
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .empty { color: var(--muted); padding: 12px 0; }
+    @media (max-width: 860px) {
+      .kpis, .charts { grid-template-columns: 1fr 1fr; }
+      article.acct { grid-template-columns: 1fr; }
+      .actions { flex-direction: row; flex-wrap: wrap; min-width: 0; }
+    }
+    @media (max-width: 560px) {
+      .kpis, .charts { grid-template-columns: 1fr; }
+      header.hero { padding: 20px 16px; }
+      .activity thead { display: none; }
+      .activity, .activity tbody, .activity tr, .activity td { display: block; width: 100%; }
+      .activity tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+      .activity td { border: 0; padding: 3px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Public monitoring dashboard</div>
+      <h1 id="title">Anti-India X Accounts: Reporting &amp; Monitoring Dashboard</h1>
+      <p class="scope" id="scope">Loading the latest audit data…</p>
+      <div class="meta-row" id="meta"></div>
+      <div class="howto" aria-label="How to report on X">
+        <b>How to report on X:</b>
+        <span class="step">Click Report on X</span>
+        <span class="arrow">→</span>
+        <span class="step">tap ••• on the post</span>
+        <span class="arrow">→</span>
+        <span class="step">Report post</span>
+        <span class="arrow">→</span>
+        <span class="step">Violent Speech or Hateful Conduct</span>
+      </div>
+    </header>
+
+    <div id="error" class="error" hidden></div>
+    <div id="app" hidden>
+      <section class="kpis" id="kpis" aria-label="Key figures"></section>
+      <section class="charts">
+        <div class="panel">
+          <h2>Policy category breakdown</h2>
+          <p class="caption">Potential X Rules area for the 44 severe accounts. Not an official X finding.</p>
+          <div id="policyChart"></div>
+        </div>
+        <div class="panel">
+          <h2>Live account status</h2>
+          <p class="caption">Status as of the last check.</p>
+          <div id="statusChart"></div>
+        </div>
+      </section>
+
+      <section class="panel section" id="severe">
+        <h2>44 Severe Accounts</h2>
+        <p class="caption">Each <strong>Report on X ↗</strong> button opens the audited post. X still requires you to finish the report from the post menu while signed in.</p>
+        <div class="toolbar">
+          <input id="severeSearch" type="search" placeholder="Search handle, ID, policy, or summary" aria-label="Search severe accounts">
+          <div class="chips" id="severeFilters" role="group" aria-label="Filter severe accounts">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="Active" aria-pressed="false">Active</button>
+            <button class="chip" type="button" data-filter="Suspended" aria-pressed="false">Suspended</button>
+            <button class="chip" type="button" data-filter="violent" aria-pressed="false">Violent Speech</button>
+            <button class="chip" type="button" data-filter="hateful" aria-pressed="false">Hateful Conduct</button>
+          </div>
+        </div>
+        <p class="countline" id="severeCount"></p>
+        <div class="cards" id="severeList"></div>
+      </section>
+
+      <section class="panel section" id="activity">
+        <h2>Subsequent Activity Monitor</h2>
+        <p class="caption" id="activityCaption"></p>
+        <div class="toolbar">
+          <input id="activitySearch" type="search" placeholder="Search handle or summary" aria-label="Search subsequent activity">
+        </div>
+        <p class="countline" id="activityCount"></p>
+        <div id="activityList"></div>
+      </section>
+
+      <details class="more" id="other">
+        <summary>Additional 51 Hostile/Stereotyping Accounts</summary>
+        <p class="caption">From the same Dec 24, 2026 NY Post thread audit. These accounts were not part of the 44 severe accounts.</p>
+        <div class="toolbar">
+          <input id="otherSearch" type="search" placeholder="Search handle, policy, or summary" aria-label="Search additional accounts">
+        </div>
+        <p class="countline" id="otherCount"></p>
+        <div class="cards" id="otherList"></div>
+      </details>
+
+      <footer id="footer"></footer>
+    </div>
+    <noscript><p class="error">This dashboard needs JavaScript to load data.json.</p></noscript>
+  </div>
+
+  <script>
+    const state = { data: null, severeFilter: "all", severeQuery: "", activityQuery: "", otherQuery: "" };
+
+    function esc(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[ch]));
+    }
+
+    function statusClass(status) {
+      const s = String(status || "").toLowerCase();
+      if (s === "active") return "active";
+      if (s === "suspended") return "suspended";
+      if (s === "protected") return "protected";
+      return "removed";
+    }
+
+    function barChart(rows) {
+      const max = Math.max(1, ...rows.map((r) => r.value));
+      const width = 520;
+      const rowH = 46;
+      const left = 150;
+      const right = 54;
+      const height = rows.length * rowH + 8;
+      const bars = rows.map((row, i) => {
+        const y = 8 + i * rowH;
+        const barW = Math.max(2, Math.round(((width - left - right) * row.value) / max));
+        return `
+          <text x="0" y="${y + 22}" fill="#dbe7f5" font-size="14" font-family="Segoe UI, system-ui, sans-serif">${esc(row.label)}</text>
+          <rect x="${left}" y="${y + 6}" width="${width - left - right}" height="22" rx="8" fill="#0d1628"></rect>
+          <rect x="${left}" y="${y + 6}" width="${barW}" height="22" rx="8" fill="${row.color}"></rect>
+          <text x="${left + barW + 8}" y="${y + 22}" fill="#f4f7fb" font-size="14" font-weight="700" font-family="Segoe UI, system-ui, sans-serif">${row.value}</text>
+        `;
+      }).join("");
+      return `<svg viewBox="0 0 ${width} ${height}" width="100%" role="img" aria-label="${esc(rows.map((r) => r.label + " " + r.value).join(", "))}">${bars}</svg>`;
+    }
+
+    function matches(query, parts) {
+      const q = query.trim().toLowerCase();
+      if (!q) return true;
+      return parts.filter(Boolean).join(" ").toLowerCase().includes(q);
+    }
+
+    function renderKpis(data) {
+      const severe = data.severeAccounts;
+      const active = severe.filter((a) => a.status === "Active").length;
+      const suspended = severe.filter((a) => a.status === "Suspended").length;
+      const removed = severe.filter((a) => a.status === "Removed/Not found").length;
+      const reported = severe.filter((a) => a.report === "Reported").length;
+      const down = suspended + removed;
+      const cards = [
+        { value: String(severe.length), label: "Severe Accounts", detail: "Anonymous accounts from the NY Post thread audit" },
+        { value: active + " Active / " + down + " Suspended", label: "Live status", detail: suspended + " suspended" + (removed ? ", " + removed + " removed" : "") + " · " + active + " active" },
+        { value: reported + " / " + severe.length, label: "Reported", detail: "Report status recorded on this dashboard" },
+        { value: String(data.subsequentActivity.length), label: "Subsequent Posts", detail: "+ " + data.meta.repostsObserved + " reposts not itemized" }
+      ];
+      document.getElementById("kpis").innerHTML = cards.map((c) => `
+        <article class="kpi">
+          <div class="value">${esc(c.value)}</div>
+          <div class="label">${esc(c.label)}</div>
+          <div class="detail">${esc(c.detail)}</div>
+        </article>`).join("");
+    }
+
+    function renderCharts(data) {
+      const severe = data.severeAccounts;
+      const violent = severe.filter((a) => a.group === "violent").length;
+      const hateful = severe.filter((a) => a.group === "hateful").length;
+      document.getElementById("policyChart").innerHTML = barChart([
+        { label: "Violent Speech", value: violent, color: "#fb7185" },
+        { label: "Hateful Conduct", value: hateful, color: "#c4b5fd" }
+      ]);
+      const order = ["Active", "Suspended", "Protected", "Removed/Not found"];
+      const colors = { Active: "#34d399", Suspended: "#fb7185", Protected: "#fbbf24", "Removed/Not found": "#94a3b8" };
+      const rows = order.map((label) => ({
+        label,
+        value: severe.filter((a) => a.status === label).length,
+        color: colors[label]
+      })).filter((row) => row.value > 0 || row.label === "Active" || row.label === "Suspended");
+      document.getElementById("statusChart").innerHTML = barChart(rows);
+    }
+
+    function severeCard(item) {
+      const latest = item.latest ? `
+        <div class="sub">
+          <a href="${esc(item.latest.url)}" target="_blank" rel="noopener noreferrer">${item.latest.kind === "repost" ? "Latest repost" : "Latest post"} ↗</a>
+          · ${esc(item.latest.at)}
+          <div>${esc(item.latest.snippet)}</div>
+        </div>` : `<div class="sub">No later activity seen on the monitored list.</div>`;
+      const extra = item.extraReplyUrl ? `<a class="btn btn-ghost" href="${esc(item.extraReplyUrl)}" target="_blank" rel="noopener noreferrer">Second post ↗</a>` : "";
+      return `
+        <article class="acct">
+          <div>
+            <div class="acct-top">
+              <a class="handle" href="https://x.com/${esc(item.handle)}" target="_blank" rel="noopener noreferrer">@${esc(item.handle)}</a>
+              <span class="uid">${esc(item.id)}</span>
+              <span class="pill ${statusClass(item.status)}">${esc(item.status)}</span>
+              <span class="pill ${item.group === "violent" ? "violent" : "hateful"}">${esc(item.policy)}</span>
+              <span class="pill report">${esc(item.report)}</span>
+            </div>
+            <p class="summary">${esc(item.summary)}</p>
+            ${latest}
+          </div>
+          <div class="actions">
+            <a class="btn btn-report" href="${esc(item.replyUrl)}" target="_blank" rel="noopener noreferrer">Report on X ↗</a>
+            ${extra}
+          </div>
+        </article>`;
+    }
+
+    function renderSevere() {
+      const data = state.data;
+      const filtered = data.severeAccounts.filter((item) => {
+        if (state.severeFilter === "Active" && item.status !== "Active") return false;
+        if (state.severeFilter === "Suspended" && item.status !== "Suspended") return false;
+        if (state.severeFilter === "violent" && item.group !== "violent") return false;
+        if (state.severeFilter === "hateful" && item.group !== "hateful") return false;
+        return matches(state.severeQuery, [item.handle, item.id, item.summary, item.policy, item.status, item.report, item.latest && item.latest.snippet]);
+      });
+      document.getElementById("severeCount").textContent = "Showing " + filtered.length + " of " + data.severeAccounts.length + " accounts.";
+      document.getElementById("severeList").innerHTML = filtered.length
+        ? filtered.map(severeCard).join("")
+        : '<p class="empty">No accounts match this search or filter.</p>';
+    }
+
+    function renderActivity() {
+      const rows = state.data.subsequentActivity.filter((item) =>
+        matches(state.activityQuery, [item.handle, item.snippet, item.at])
+      );
+      const flagged = state.data.subsequentActivity.filter((item) => item.continuingAntiIndian).length;
+      document.getElementById("activityCaption").textContent =
+        state.data.subsequentActivity.length + " authored posts and replies after each account's audited reply, through " +
+        state.data.meta.lastChecked + ". " + state.data.meta.repostsObserved +
+        " reposts by these accounts are not listed here. " + flagged +
+        " posts, all from @_zarda, continue anti-Indian or anti-Hindu hostility and are highlighted.";
+      document.getElementById("activityCount").textContent = "Showing " + rows.length + " of " + state.data.subsequentActivity.length + " posts.";
+      if (!rows.length) {
+        document.getElementById("activityList").innerHTML = '<p class="empty">No posts match this search.</p>';
+        return;
+      }
+      document.getElementById("activityList").innerHTML = `
+        <table class="activity">
+          <thead><tr><th>Time (PT)</th><th>Account</th><th>Summary</th><th>Link</th></tr></thead>
+          <tbody>
+            ${rows.map((item) => `
+              <tr class="${item.continuingAntiIndian ? "flagged" : ""}">
+                <td>${esc(item.at)}</td>
+                <td><a href="https://x.com/${esc(item.handle)}" target="_blank" rel="noopener noreferrer">@${esc(item.handle)}</a>
+                  ${item.continuingAntiIndian ? '<div><span class="pill flag">Continuing anti-Indian / anti-Hindu</span></div>' : ""}
+                </td>
+                <td>${esc(item.snippet)}</td>
+                <td><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Open post ↗</a></td>
+              </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    function renderOther() {
+      const rows = state.data.otherAccounts.filter((item) =>
+        matches(state.otherQuery, [item.handle, item.summary, item.policy])
+      );
+      document.getElementById("otherCount").textContent = "Showing " + rows.length + " of " + state.data.otherAccounts.length + " accounts.";
+      document.getElementById("otherList").innerHTML = rows.length ? rows.map((item) => {
+        const extra = item.extraReplyUrl ? `<a class="btn btn-ghost" href="${esc(item.extraReplyUrl)}" target="_blank" rel="noopener noreferrer">Second post ↗</a>` : "";
+        const group = item.aimedAtYou ? "Directed at @gofinditwhy" : "Other hostility";
+        return `
+          <article class="acct">
+            <div>
+              <div class="acct-top">
+                <a class="handle" href="https://x.com/${esc(item.handle)}" target="_blank" rel="noopener noreferrer">@${esc(item.handle)}</a>
+                <span class="uid">${Number(item.followers || 0).toLocaleString()} followers</span>
+                <span class="pill report">${esc(group)}</span>
+                <span class="pill hateful">${esc(item.policy)}</span>
+              </div>
+              <p class="summary">${esc(item.summary)}</p>
+            </div>
+            <div class="actions">
+              <a class="btn btn-report" href="${esc(item.replyUrl)}" target="_blank" rel="noopener noreferrer">Open post ↗</a>
+              ${extra}
+            </div>
+          </article>`;
+      }).join("") : '<p class="empty">No accounts match this search.</p>';
+    }
+
+    function renderHeader(data) {
+      document.getElementById("title").textContent = data.meta.title;
+      document.getElementById("scope").textContent = data.meta.scope;
+      document.getElementById("meta").innerHTML =
+        "<span>Last checked <strong>" + esc(data.meta.lastChecked) + "</strong></span>" +
+        '<span>Source: <a href="' + esc(data.meta.sourceThread) + '" target="_blank" rel="noopener noreferrer">NY Post thread ↗</a></span>';
+      document.getElementById("footer").textContent = data.meta.disclaimer + " Last checked " + data.meta.lastChecked + ".";
+      document.querySelector("#other summary").textContent = "Additional " + data.otherAccounts.length + " Hostile/Stereotyping Accounts";
+      document.querySelector("#severe h2").textContent = data.severeAccounts.length + " Severe Accounts";
+    }
+
+    function bind() {
+      document.getElementById("severeSearch").addEventListener("input", (e) => {
+        state.severeQuery = e.target.value;
+        renderSevere();
+      });
+      document.getElementById("severeFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        state.severeFilter = btn.dataset.filter;
+        document.querySelectorAll("#severeFilters .chip").forEach((chip) => {
+          chip.setAttribute("aria-pressed", chip === btn ? "true" : "false");
+        });
+        renderSevere();
+      });
+      document.getElementById("activitySearch").addEventListener("input", (e) => {
+        state.activityQuery = e.target.value;
+        renderActivity();
+      });
+      document.getElementById("otherSearch").addEventListener("input", (e) => {
+        state.otherQuery = e.target.value;
+        renderOther();
+      });
+    }
+
+    async function load() {
+      const error = document.getElementById("error");
+      try {
+        const res = await fetch("data.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("data.json returned HTTP " + res.status);
+        const data = await res.json();
+        if (!data || !Array.isArray(data.severeAccounts) || !Array.isArray(data.subsequentActivity) || !Array.isArray(data.otherAccounts) || !data.meta) {
+          throw new Error("data.json is missing the expected account lists.");
+        }
+        state.data = data;
+        renderHeader(data);
+        renderKpis(data);
+        renderCharts(data);
+        renderSevere();
+        renderActivity();
+        renderOther();
+        bind();
+        document.getElementById("app").hidden = false;
+      } catch (err) {
+        error.hidden = false;
+        error.textContent = "Could not load the dashboard data. " + (err && err.message ? err.message : "Please try again later.");
+        document.getElementById("scope").textContent = "The dashboard data could not be loaded.";
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>

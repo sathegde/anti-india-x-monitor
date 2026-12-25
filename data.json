@@ -1,0 +1,1509 @@
+{
+  "meta": {
+    "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
+    "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
+    "lastChecked": "Dec 24, 2026, 9:31 PM PT",
+    "sourceThread": "https://x.com/nypost/status/2136020021461602716",
+    "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
+    "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
+    "repostsObserved": 325,
+    "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself."
+  },
+  "severeAccounts": [
+    {
+      "handle": "DaxterNgrH8r",
+      "id": "2105120024394657792",
+      "followers": 31,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech, Hateful Conduct",
+      "summary": "Calls for purging and banning all Indians, using dehumanizing terms and slurs (slur also in display name).",
+      "replyUrl": "https://x.com/DaxterNgrH8r/status/2136129162230571160",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136198712070402550",
+        "at": "Dec 24, 2026, 12:33 PM PT",
+        "kind": "repost",
+        "snippet": "Repost claiming taxes paid for people shown in a video.",
+        "url": "https://x.com/DaxterNgrH8r/status/2136198712070402550"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "DonFuture666",
+      "id": "2119893948722483201",
+      "followers": 26,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech, Hateful Conduct",
+      "summary": "Wishes death on Hindus and calls them subhuman (bio repeats the phrase).",
+      "replyUrl": "https://x.com/DonFuture666/status/2136093408167182436",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "chainspectr89",
+      "id": "1795271153499488256",
+      "followers": 326,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech",
+      "summary": "Says they would serve in order to shoot Indians too.",
+      "replyUrl": "https://x.com/chainspectr89/status/2136257407219269848",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Chudlychud",
+      "id": "1858162169893797888",
+      "followers": 48,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech",
+      "summary": "Says India should be nuked.",
+      "replyUrl": "https://x.com/Chudlychud/status/2136084058215969056",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136135218511630617",
+        "at": "Dec 24, 2026, 8:21 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of a casual insult about someone in a group chat.",
+        "url": "https://x.com/Chudlychud/status/2136135218511630617"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "HanyuDaze_707",
+      "id": "1428940398915776525",
+      "followers": 0,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech, Hateful Conduct",
+      "summary": "Says an 'Indian cleansing' will start from Singapore.",
+      "replyUrl": "https://x.com/HanyuDaze_707/status/2136058956355445079",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136323019400437800",
+        "at": "Dec 24, 2026, 8:47 PM PT",
+        "kind": "repost",
+        "snippet": "Repost of a holiday greeting with media.",
+        "url": "https://x.com/HanyuDaze_707/status/2136323019400437800"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "McTrilliams4",
+      "id": "2089362389128896512",
+      "followers": 45,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech",
+      "summary": "Writes '1 down... 999,999,999 to go', implying mass death of Indians.",
+      "replyUrl": "https://x.com/McTrilliams4/status/2136108163816694035",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136315016244830652",
+        "at": "Dec 24, 2026, 8:16 PM PT",
+        "kind": "repost",
+        "snippet": "Repost of a media-only post.",
+        "url": "https://x.com/McTrilliams4/status/2136315016244830652"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "fokker1138",
+      "id": "1232775349097811969",
+      "followers": 99,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech (borderline)",
+      "summary": "Writes '1B more to go', implying further Indian deaths in context.",
+      "replyUrl": "https://x.com/fokker1138/status/2136163548955070813",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136196047081021782",
+        "at": "Dec 24, 2026, 12:23 PM PT",
+        "kind": "repost",
+        "snippet": "Repost about a proposed Waffle House logo.",
+        "url": "https://x.com/fokker1138/status/2136196047081021782"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "5epkinD",
+      "id": "193564442",
+      "followers": 119,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech",
+      "summary": "Writes 'Now do the same to his family', calling for harm against the driver's relatives.",
+      "replyUrl": "https://x.com/5epkinD/status/2136182334747779145",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "waduhek241",
+      "id": "1082372276211769344",
+      "followers": 14,
+      "status": "Active",
+      "group": "violent",
+      "aimedAtYou": false,
+      "policy": "Violent Speech, Hateful Conduct",
+      "summary": "Calls to kill all Indians using a coded slur.",
+      "replyUrl": "https://x.com/waduhek241/status/2136076380337315980",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "JohnHaha9999",
+      "id": "2121025827882270720",
+      "followers": 1,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": true,
+      "policy": "Hateful Conduct, Abuse/Harassment",
+      "summary": "Replied to you calling all Indians mentally ill, using mocking stereotypes plus sexual and ableist insults.",
+      "replyUrl": "https://x.com/JohnHaha9999/status/2136170248751677709",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "murasaki291096",
+      "id": "1786050130019520512",
+      "followers": 15,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": true,
+      "policy": "Hateful Conduct, Harassment",
+      "summary": "Replied directly to your post with profane anti-Indian abuse.",
+      "replyUrl": "https://x.com/murasaki291096/status/2136124056378442102",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136166235880800349",
+        "at": "Dec 24, 2026, 10:24 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of adult sexual content.",
+        "url": "https://x.com/murasaki291096/status/2136166235880800349"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "zholj2",
+      "id": "1591374856813019136",
+      "followers": 1583,
+      "status": "Suspended",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Repeatedly directs an anti-Black racial slur at Indians (profile poses as a Chinese official).",
+      "replyUrl": "https://x.com/zholj2/status/2136047507209966008",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136226131368112410",
+        "at": "Dec 24, 2026, 2:22 PM PT",
+        "kind": "repost",
+        "snippet": "Repost in Korean criticizing the Chinese Communist Party.",
+        "url": "https://x.com/zholj2/status/2136226131368112410"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "alex3473437",
+      "id": "2122854249885474816",
+      "followers": 2,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur and calls Indians the 'cockroach of the world'.",
+      "replyUrl": "https://x.com/alex3473437/status/2136240468375843108",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "arsenalhenryj",
+      "id": "1688401434281398272",
+      "followers": 60,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Compares Indians to cockroaches spread across every country (2 replies).",
+      "replyUrl": "https://x.com/arsenalhenryj/status/2136271728708067675",
+      "extraReplyUrl": "https://x.com/arsenalhenryj/status/2136271661855101301",
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Pr98316267",
+      "id": "1497240425941377028",
+      "followers": 20,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Calls Indians a profane derogatory race, filthy, perverted, and terrorists.",
+      "replyUrl": "https://x.com/Pr98316267/status/2136078322803122480",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Copeharder999",
+      "id": "2084313313551306753",
+      "followers": 7,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Calls Indians a 'pedo race'.",
+      "replyUrl": "https://x.com/Copeharder999/status/2136146536027537515",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136220629368230131",
+        "at": "Dec 24, 2026, 2:01 PM PT",
+        "kind": "post",
+        "snippet": "Makes derogatory claims about another nation's development, poverty, and sanitation.",
+        "url": "https://x.com/Copeharder999/status/2136220629368230131"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "FidelTrudoh",
+      "id": "1834370156279005184",
+      "followers": 38,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Calls Indians 'trash human beings'.",
+      "replyUrl": "https://x.com/FidelTrudoh/status/2136084646345781340",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "VenVonahbl",
+      "id": "2118240157195444224",
+      "followers": 13,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct, Abuse/Harassment",
+      "summary": "Directs IQ insults, ableist slurs, and sanitation tropes at Indian users (3 replies).",
+      "replyUrl": "https://x.com/VenVonahbl/status/2136253559746461832",
+      "extraReplyUrl": "https://x.com/VenVonahbl/status/2136148975573180418",
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "DislocatedTaco",
+      "id": "1025094283664084992",
+      "followers": 298,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Calls Indians '70 iq imbeciles' and inept workers who should be kept out.",
+      "replyUrl": "https://x.com/DislocatedTaco/status/2136106954800194043",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "AngryFrogsWar",
+      "id": "2113510454756536320",
+      "followers": 79,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Celebrates the driver's death using a derogatory sanitation slur.",
+      "replyUrl": "https://x.com/AngryFrogsWar/status/2136226660827750605",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "HustleRoch69878",
+      "id": "1770123407033569282",
+      "followers": 440,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses a derogatory sanitation slur and says Indians should be banned outside India (2 replies).",
+      "replyUrl": "https://x.com/HustleRoch69878/status/2136185945686966296",
+      "extraReplyUrl": "https://x.com/HustleRoch69878/status/2136186069687345554",
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Mr_ZerooGG",
+      "id": "1452591551704559617",
+      "followers": 345,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses anti-Indian slurs and derogatory insults; bio states ragebaiting Indians is addictive (2 replies).",
+      "replyUrl": "https://x.com/Mr_ZerooGG/status/2136046259878363224",
+      "extraReplyUrl": "https://x.com/Mr_ZerooGG/status/2136050146714722408",
+      "latest": {
+        "id": "2136152074010386803",
+        "at": "Dec 24, 2026, 9:28 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of a Christmas greeting.",
+        "url": "https://x.com/Mr_ZerooGG/status/2136152074010386803"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "FoundingSpirit0",
+      "id": "1949565254431629312",
+      "followers": 21,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct, Abuse/Harassment",
+      "summary": "Calls India a third-world hellhole, uses an anti-Indian slur, and endorses racism against Indians.",
+      "replyUrl": "https://x.com/FoundingSpirit0/status/2136102636005081497",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "rafin478",
+      "id": "1813784295632433154",
+      "followers": 29,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Celebrates the driver's death with '-1' and an anti-Indian slur.",
+      "replyUrl": "https://x.com/rafin478/status/2136108416657678845",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136322055041896705",
+        "at": "Dec 24, 2026, 8:44 PM PT",
+        "kind": "repost",
+        "snippet": "Repost of a news clip about a Bangladeshi opposition leader.",
+        "url": "https://x.com/rafin478/status/2136322055041896705"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "roxen2389762190",
+      "id": "1840006149526945792",
+      "followers": 330,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Posts an anti-Indian slur with disgust emojis.",
+      "replyUrl": "https://x.com/roxen2389762190/status/2136073825355968914",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136246039996928392",
+        "at": "Dec 24, 2026, 3:42 PM PT",
+        "kind": "repost",
+        "snippet": "Repost about a crypto tokenomics upgrade.",
+        "url": "https://x.com/roxen2389762190/status/2136246039996928392"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "imkokeshi07",
+      "id": "1256617351065280512",
+      "followers": 5,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Mocks Indians in the replies using an anti-Indian slur variant.",
+      "replyUrl": "https://x.com/imkokeshi07/status/2136096205205541298",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "hottea2026",
+      "id": "2019135336828309504",
+      "followers": 30,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur asking when countries will stop admitting Indians.",
+      "replyUrl": "https://x.com/hottea2026/status/2136101708237344854",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Boppity_Bop_",
+      "id": "1515891927408779267",
+      "followers": 72,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur and calls for banning Indians from entering or driving.",
+      "replyUrl": "https://x.com/Boppity_Bop_/status/2136128006485868668",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136253709474770982",
+        "at": "Dec 24, 2026, 4:12 PM PT",
+        "kind": "post",
+        "snippet": "Calls politicians domestic terrorists and says they should be hanged for treason.",
+        "url": "https://x.com/Boppity_Bop_/status/2136253709474770982"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "17Pistonbolt",
+      "id": "1449965051574587393",
+      "followers": 6,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur calling Singapore's admission of Indians its biggest mistake.",
+      "replyUrl": "https://x.com/17Pistonbolt/status/2136203195122958621",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "BizDevGrow",
+      "id": "1960789338058313729",
+      "followers": 148,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur to generalize the incident to all Indians.",
+      "replyUrl": "https://x.com/BizDevGrow/status/2136152626509353167",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "_zarda",
+      "id": "722038322198020096",
+      "followers": 81,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses South Asian slur variants and calls neighboring countries derogatory names.",
+      "replyUrl": "https://x.com/_zarda/status/2136057515318370483",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136235657760825479",
+        "at": "Dec 24, 2026, 3:00 PM PT",
+        "kind": "repost",
+        "snippet": "Repost saying people who can fall back on a homeland are not American.",
+        "url": "https://x.com/_zarda/status/2136235657760825479"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "sleepiestneet",
+      "id": "2135915570465824768",
+      "followers": 0,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Uses an anti-Indian slur and calls for deporting all Indians to a 'cesspool country'.",
+      "replyUrl": "https://x.com/sleepiestneet/status/2136224644244128180",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "DaoistFart",
+      "id": "2126175648205221888",
+      "followers": 13,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct (borderline)",
+      "summary": "Display name contains an anti-Indian slur; mocks Indian driving.",
+      "replyUrl": "https://x.com/DaoistFart/status/2136192915399643275",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "sirwinsalot8",
+      "id": "1046845622",
+      "followers": 236,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Writes 'Indians are a plague.'",
+      "replyUrl": "https://x.com/sirwinsalot8/status/2136064236698660954",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136254929043935395",
+        "at": "Dec 24, 2026, 4:17 PM PT",
+        "kind": "post",
+        "snippet": "Complains about foreigners crossing the border and asks when a named politician will address it.",
+        "url": "https://x.com/sirwinsalot8/status/2136254929043935395"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "alekafund",
+      "id": "1451951823078658051",
+      "followers": 70,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Writes 'Indians should be banned from earth.'",
+      "replyUrl": "https://x.com/alekafund/status/2136171891534549310",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "nick_alldag",
+      "id": "1636605054554882052",
+      "followers": 519,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct (borderline)",
+      "summary": "Writes 'They are a cancer on the world' in the thread about the Indian driver.",
+      "replyUrl": "https://x.com/nick_alldag/status/2136234452774985800",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136237674851873143",
+        "at": "Dec 24, 2026, 3:08 PM PT",
+        "kind": "repost",
+        "snippet": "Repost questioning a former president's birth certificate.",
+        "url": "https://x.com/nick_alldag/status/2136237674851873143"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "fengxingfa",
+      "id": "2111411643020439552",
+      "followers": 30,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "In Chinese: uses a slur calling Indians low-IQ and disgusting, saying they should be confined to India.",
+      "replyUrl": "https://x.com/fengxingfa/status/2136082600792043842",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "zotbea",
+      "id": "2118397969477332992",
+      "followers": 21,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "In Chinese: refers to 'cesspit Indians'.",
+      "replyUrl": "https://x.com/zotbea/status/2136042526997909572",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136229239485780238",
+        "at": "Dec 24, 2026, 2:35 PM PT",
+        "kind": "repost",
+        "snippet": "Repost about Team Canada not using the Maple Leaf on jerseys.",
+        "url": "https://x.com/zotbea/status/2136229239485780238"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Michael32240952",
+      "id": "1974234283565785088",
+      "followers": 114,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Writes 'Deport all Indians!'",
+      "replyUrl": "https://x.com/Michael32240952/status/2136092137477624308",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136299427593900218",
+        "at": "Dec 24, 2026, 7:14 PM PT",
+        "kind": "repost",
+        "snippet": "Repost of a Chinese-language discussion of AI and programmers.",
+        "url": "https://x.com/Michael32240952/status/2136299427593900218"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "FVNightlock",
+      "id": "1250962902",
+      "followers": 77,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Posts profane anti-Indian abuse.",
+      "replyUrl": "https://x.com/FVNightlock/status/2136087426473050401",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136301816417595864",
+        "at": "Dec 24, 2026, 7:23 PM PT",
+        "kind": "repost",
+        "snippet": "Repost attributing racism against Black people to Black behavior.",
+        "url": "https://x.com/FVNightlock/status/2136301816417595864"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "JoeBran77444517",
+      "id": "1518930646634270722",
+      "followers": 84,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Posts profane anti-India abuse and dehumanizing imagery comment (2 replies).",
+      "replyUrl": "https://x.com/JoeBran77444517/status/2136093762346496375",
+      "extraReplyUrl": "https://x.com/JoeBran77444517/status/2136093855069974698",
+      "latest": null,
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "Devvgjha",
+      "id": "1937804534363066369",
+      "followers": 171,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct",
+      "summary": "Writes 'One less worthless Indian.'",
+      "replyUrl": "https://x.com/Devvgjha/status/2136149660968567064",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136299526202003469",
+        "at": "Dec 24, 2026, 7:14 PM PT",
+        "kind": "repost",
+        "snippet": "Repost of a Christmas religious greeting.",
+        "url": "https://x.com/Devvgjha/status/2136299526202003469"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "hfj810375",
+      "id": "2030400280668631040",
+      "followers": 10,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct (borderline)",
+      "summary": "Calls the killing a win for 'one less dirty filth on the streets'.",
+      "replyUrl": "https://x.com/hfj810375/status/2136186422440890427",
+      "extraReplyUrl": null,
+      "latest": {
+        "id": "2136186572110549066",
+        "at": "Dec 24, 2026, 11:45 AM PT",
+        "kind": "repost",
+        "snippet": "Repost rating film songs.",
+        "url": "https://x.com/hfj810375/status/2136186572110549066"
+      },
+      "report": "Not yet reported"
+    },
+    {
+      "handle": "OShajib27289",
+      "id": "1741678571754852352",
+      "followers": 36,
+      "status": "Active",
+      "group": "hateful",
+      "aimedAtYou": false,
+      "policy": "Hateful Conduct (borderline)",
+      "summary": "Praises police for 'getting rid of that low quality garbage'.",
+      "replyUrl": "https://x.com/OShajib27289/status/2136045751507791908",
+      "extraReplyUrl": null,
+      "latest": null,
+      "report": "Not yet reported"
+    }
+  ],
+  "subsequentActivity": [
+    {
+      "id": "2136254929043935395",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 4:17 PM PT",
+      "snippet": "Complains about foreigners crossing the border and asks when a named politician will address it.",
+      "url": "https://x.com/sirwinsalot8/status/2136254929043935395",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136253709474770982",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 24, 2026, 4:12 PM PT",
+      "snippet": "Calls politicians domestic terrorists and says they should be hanged for treason.",
+      "url": "https://x.com/Boppity_Bop_/status/2136253709474770982",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136251442285465861",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 4:03 PM PT",
+      "snippet": "Posts a holiday greeting with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136251442285465861",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136249848676425919",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:57 PM PT",
+      "snippet": "Short comment comparing a figure to half of Glasgow, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136249848676425919",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136248062674719060",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:50 PM PT",
+      "snippet": "Short exclamation with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136248062674719060",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136237001598771399",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:06 PM PT",
+      "snippet": "Personal remark about someone catching their hair at the gym.",
+      "url": "https://x.com/sirwinsalot8/status/2136237001598771399",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136236275350860133",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:03 PM PT",
+      "snippet": "Says a scene feels like 2003, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136236275350860133",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136220629368230131",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 2:01 PM PT",
+      "snippet": "Makes derogatory claims about another nation's development, poverty, and sanitation.",
+      "url": "https://x.com/Copeharder999/status/2136220629368230131",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136216122533794240",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 1:43 PM PT",
+      "snippet": "Praises a car and jokes about watching a film while driving.",
+      "url": "https://x.com/sirwinsalot8/status/2136216122533794240",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136204981095076340",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 12:58 PM PT",
+      "snippet": "Media-only post.",
+      "url": "https://x.com/sirwinsalot8/status/2136204981095076340",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136204311243768179",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 12:56 PM PT",
+      "snippet": "Short negative reaction with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136204311243768179",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136195589792755845",
+      "handle": "fokker1138",
+      "at": "Dec 24, 2026, 12:21 PM PT",
+      "snippet": "Profane dismissal, saying an earlier claim was only about curbing smuggling.",
+      "url": "https://x.com/fokker1138/status/2136195589792755845",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136189411259986137",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 11:56 AM PT",
+      "snippet": "Joke about Santa over Tel Aviv.",
+      "url": "https://x.com/sirwinsalot8/status/2136189411259986137",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136189173652500775",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 11:56 AM PT",
+      "snippet": "Laughing reaction with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136189173652500775",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136168997838373300",
+      "handle": "fokker1138",
+      "at": "Dec 24, 2026, 10:35 AM PT",
+      "snippet": "Short endorsement with media.",
+      "url": "https://x.com/fokker1138/status/2136168997838373300",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136168408962200049",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 24, 2026, 10:33 AM PT",
+      "snippet": "Mocks another user with a sexual-abuse accusation.",
+      "url": "https://x.com/Boppity_Bop_/status/2136168408962200049",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136163038508245084",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 10:12 AM PT",
+      "snippet": "Contrasts white men with South Asian women in the UK in a derogatory way.",
+      "url": "https://x.com/_zarda/status/2136163038508245084",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136160771314692491",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 10:03 AM PT",
+      "snippet": "Suggests an incident could have been avoided if white people were involved.",
+      "url": "https://x.com/sirwinsalot8/status/2136160771314692491",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136158828840600016",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 9:55 AM PT",
+      "snippet": "Says Pakistani and Bangladeshi migration is rising the way Indian migration did in the early 2000s.",
+      "url": "https://x.com/_zarda/status/2136158828840600016",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136132446613917885",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 24, 2026, 8:10 AM PT",
+      "snippet": "Nostalgic post that uses a racial slur for dark-skinned people alongside political labels.",
+      "url": "https://x.com/HanyuDaze_707/status/2136132446613917885",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136119450281840922",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 7:18 AM PT",
+      "snippet": "Hostile generalization about Hindu women imposing themselves on white people.",
+      "url": "https://x.com/_zarda/status/2136119450281840922",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136113635722477970",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:55 AM PT",
+      "snippet": "Mocks Hindu women and men as hostile to each other.",
+      "url": "https://x.com/_zarda/status/2136113635722477970",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136112731350827436",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:52 AM PT",
+      "snippet": "Mocks India with accent stereotypes and sanitation insults, and claims the country is collapsing.",
+      "url": "https://x.com/_zarda/status/2136112731350827436",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136112729064935642",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:52 AM PT",
+      "snippet": "Mocks Indian dating and arranged marriage with sexual-violence insinuations and sanitation insults.",
+      "url": "https://x.com/_zarda/status/2136112729064935642",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136112726745522454",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:52 AM PT",
+      "snippet": "Mocks a Hindu dating discussion using ethnic slurs and sanitation insults.",
+      "url": "https://x.com/_zarda/status/2136112726745522454",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136101278438838754",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:06 AM PT",
+      "snippet": "Supports feminism as a way to push back against what the author calls man-worship.",
+      "url": "https://x.com/_zarda/status/2136101278438838754",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136101275892879783",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 6:06 AM PT",
+      "snippet": "Criticizes self-worship and men expecting women to serve them.",
+      "url": "https://x.com/_zarda/status/2136101275892879783",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136094825950683171",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 5:41 AM PT",
+      "snippet": "Crude joke about naming a child, using a racial slur.",
+      "url": "https://x.com/sirwinsalot8/status/2136094825950683171",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136070404523299100",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 4:04 AM PT",
+      "snippet": "Comments that Japanese ads are about to see an AI boom.",
+      "url": "https://x.com/sirwinsalot8/status/2136070404523299100",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136069294475690010",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:59 AM PT",
+      "snippet": "Joke about alienating fans of an anime.",
+      "url": "https://x.com/sirwinsalot8/status/2136069294475690010",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136068902601830455",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:58 AM PT",
+      "snippet": "Complaint about missing items in a game.",
+      "url": "https://x.com/sirwinsalot8/status/2136068902601830455",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136068498858086463",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:56 AM PT",
+      "snippet": "Short laugh with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136068498858086463",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136068381841518803",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 3:56 AM PT",
+      "snippet": "Derogatory religious and ethnic insult aimed at Muslims.",
+      "url": "https://x.com/_zarda/status/2136068381841518803",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136068122612301890",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:55 AM PT",
+      "snippet": "Joke about reacting violently to hearing a religious holiday greeting.",
+      "url": "https://x.com/sirwinsalot8/status/2136068122612301890",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136067724161744899",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:53 AM PT",
+      "snippet": "Short reply with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136067724161744899",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136064376427761776",
+      "handle": "sirwinsalot8",
+      "at": "Dec 24, 2026, 3:40 AM PT",
+      "snippet": "Praises a known extremist figure for fighting other people.",
+      "url": "https://x.com/sirwinsalot8/status/2136064376427761776",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136062429981520111",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 3:32 AM PT",
+      "snippet": "Antisemitic conspiracy remark mixed with commentary on gender standards.",
+      "url": "https://x.com/_zarda/status/2136062429981520111",
+      "continuingAntiIndian": false
+    }
+  ],
+  "otherAccounts": [
+    {
+      "handle": "KidKobun",
+      "followers": 451,
+      "aimedAtYou": true,
+      "policy": "Borderline / Hateful Conduct",
+      "summary": "Endorsed @murasaki291096's abuse with an obscene gesture at the Indian flag while mentioning you.",
+      "replyUrl": "https://x.com/KidKobun/status/2136161238719844518",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "jayet_normomom",
+      "followers": 758,
+      "aimedAtYou": true,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Replied to your list request blaming 'typical behaviour of Indians' abroad; also posted '1 imported loser'.",
+      "replyUrl": "https://x.com/jayet_normomom/status/2136198838952366304",
+      "extraReplyUrl": "https://x.com/jayet_normomom/status/2136199070578585892"
+    },
+    {
+      "handle": "Jsmful",
+      "followers": 5,
+      "aimedAtYou": true,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Replied to you: 'Everyone hates Indians. Everyone.'",
+      "replyUrl": "https://x.com/Jsmful/status/2136193731527065878",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "BilltheChud",
+      "followers": 1,
+      "aimedAtYou": true,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Replied to you claiming 'mentally ill' and 'Indian' are redundant.",
+      "replyUrl": "https://x.com/BilltheChud/status/2136191802839552078",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "MarvinFTL",
+      "followers": 375,
+      "aimedAtYou": true,
+      "policy": "Mocking / Stereotyping",
+      "summary": "Replied to you mocking with 'saar' stereotype.",
+      "replyUrl": "https://x.com/MarvinFTL/status/2136143918232457234",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "orc_wiper",
+      "followers": 14,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Posts 'They call him curry-fury.'",
+      "replyUrl": "https://x.com/orc_wiper/status/2136276516178739528",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "renz88x1",
+      "followers": 219,
+      "aimedAtYou": false,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Asks 'Why's it always blacks or Indians?'",
+      "replyUrl": "https://x.com/renz88x1/status/2136275564503892102",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "occidentanth",
+      "followers": 276,
+      "aimedAtYou": false,
+      "policy": "Mocking / Stereotyping",
+      "summary": "Mocks Indians 'trying to reincarnate as anything but Indian'.",
+      "replyUrl": "https://x.com/occidentanth/status/2136274238478925847",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "SteveTygo",
+      "followers": 97,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Asks NY Post if it likes 'the smell of India'.",
+      "replyUrl": "https://x.com/SteveTygo/status/2136252123998544326",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "sixsevenabuser",
+      "followers": 61,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Writes 'Indians should be banned.'",
+      "replyUrl": "https://x.com/sixsevenabuser/status/2136238717635568069",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "kronika_2008",
+      "followers": 72,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says no country should import Indians.",
+      "replyUrl": "https://x.com/kronika_2008/status/2136231989405749601",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "exJumon",
+      "followers": 1818,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Mocks Indian driving with a derogatory emoji.",
+      "replyUrl": "https://x.com/exJumon/status/2136210010371706993",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "afreenfacts",
+      "followers": 527,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says Indian drivers should be banned in Canada.",
+      "replyUrl": "https://x.com/afreenfacts/status/2136186925312868831",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "ArsalinoF",
+      "followers": 301,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says Hindu Indians should never be allowed to drive.",
+      "replyUrl": "https://x.com/ArsalinoF/status/2136166531147166190",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "r3yu111",
+      "followers": 206,
+      "aimedAtYou": false,
+      "policy": "Hostility",
+      "summary": "Writes 'Can't wait for AI to replace all these Indians.'",
+      "replyUrl": "https://x.com/r3yu111/status/2136163660993032354",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Ambreendbibi",
+      "followers": 150,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Writes 'Indian drivers should be banned.'",
+      "replyUrl": "https://x.com/Ambreendbibi/status/2136159185385763231",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Fhalei",
+      "followers": 0,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'Always Indian.'",
+      "replyUrl": "https://x.com/Fhalei/status/2136156722599190793",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "phogmelter",
+      "followers": 897,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Calls Indian bus drivers in Kuala Lumpur psychopaths.",
+      "replyUrl": "https://x.com/phogmelter/status/2136154765541466432",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "David86612093",
+      "followers": 237,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Generalizes Indians as horrible drivers.",
+      "replyUrl": "https://x.com/David86612093/status/2136144547151560898",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "celtoidRN",
+      "followers": 0,
+      "aimedAtYou": false,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Calls India 'the rape capital of the world' (2 replies).",
+      "replyUrl": "https://x.com/celtoidRN/status/2136142611631231332",
+      "extraReplyUrl": "https://x.com/celtoidRN/status/2136223503510806744"
+    },
+    {
+      "handle": "bodeaniex",
+      "followers": 115,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'An Indian doing Indian things.'",
+      "replyUrl": "https://x.com/bodeaniex/status/2136141909341184099",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "DefofFailure",
+      "followers": 288,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Claims Indians in the comments only care about 'preserving izzat'.",
+      "replyUrl": "https://x.com/DefofFailure/status/2136136194320666900",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "ChattyNate49521",
+      "followers": 1678,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'Normal Indian driving behavior.'",
+      "replyUrl": "https://x.com/ChattyNate49521/status/2136132770762285530",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "tbsV3noobzbedol",
+      "followers": 203,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'Indians again.'",
+      "replyUrl": "https://x.com/tbsV3noobzbedol/status/2136117144341594402",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Davethedoveusa",
+      "followers": 6,
+      "aimedAtYou": false,
+      "policy": "Hostility",
+      "summary": "Calls Indians 'a migraine for the world'.",
+      "replyUrl": "https://x.com/Davethedoveusa/status/2136109449240870970",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "HKYNGTBWY",
+      "followers": 591,
+      "aimedAtYou": false,
+      "policy": "Mocking / Dehumanizing",
+      "summary": "Mocks the driver reincarnating as an insect.",
+      "replyUrl": "https://x.com/HKYNGTBWY/status/2136097414977069253",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Bruhgger1",
+      "followers": 167,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Asks if Christmas makes 'brown people blow a fuse'.",
+      "replyUrl": "https://x.com/Bruhgger1/status/2136094266501791759",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "terrillchavez48",
+      "followers": 65,
+      "aimedAtYou": false,
+      "policy": "Harassment / Insult",
+      "summary": "Calls another user an 'indian cuckold'.",
+      "replyUrl": "https://x.com/terrillchavez48/status/2136092669759934847",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "raycalio",
+      "followers": 79,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'What's with Indians and crashing out during Christmas.'",
+      "replyUrl": "https://x.com/raycalio/status/2136087169630716409",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "brodon_bikepack",
+      "followers": 1,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'Indian again and again.'",
+      "replyUrl": "https://x.com/brodon_bikepack/status/2136084952869458236",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Your442681",
+      "followers": 3,
+      "aimedAtYou": false,
+      "policy": "Hostility",
+      "summary": "Posts profane frustration targeting Indians ('Indian again?').",
+      "replyUrl": "https://x.com/Your442681/status/2136081369612845339",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Gotthar84907670",
+      "followers": 9,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says Indians should be banned from travelling and mocks host countries with a Ganges comparison.",
+      "replyUrl": "https://x.com/Gotthar84907670/status/2136058123748053490",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "dark_garbaggio",
+      "followers": 10349,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says Indians should be banned from driving trucks outside India.",
+      "replyUrl": "https://x.com/dark_garbaggio/status/2136050972891697293",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "IX_Division",
+      "followers": 27,
+      "aimedAtYou": false,
+      "policy": "Mocking / Stereotyping",
+      "summary": "Mocks Indians with 'saar' stereotypes.",
+      "replyUrl": "https://x.com/IX_Division/status/2136207023838785839",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "iodineisthecure",
+      "followers": 14,
+      "aimedAtYou": false,
+      "policy": "Mocking / Stereotyping",
+      "summary": "Mocks Indian accents with 'DO NOT REDEEM SAAAAAAR' (2 replies).",
+      "replyUrl": "https://x.com/iodineisthecure/status/2136167249723748498",
+      "extraReplyUrl": "https://x.com/iodineisthecure/status/2136167228454457511"
+    },
+    {
+      "handle": "BeedleB",
+      "followers": 666,
+      "aimedAtYou": false,
+      "policy": "Mocking / Stereotyping",
+      "summary": "Mocks Indian accents over the shooting ('Saar Saar... no shooty-shooty').",
+      "replyUrl": "https://x.com/BeedleB/status/2136050624416657828",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "greentrader4",
+      "followers": 831,
+      "aimedAtYou": false,
+      "policy": "Xenophobic hostility",
+      "summary": "Blames allowing 'stupid useless immigrants'.",
+      "replyUrl": "https://x.com/greentrader4/status/2136264915317047463",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Alan__Wins",
+      "followers": 467,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Writes 'Import from India, become India.'",
+      "replyUrl": "https://x.com/Alan__Wins/status/2136149917882110403",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "kingofusa1st1",
+      "followers": 118,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Claims Indian men commit crimes everywhere.",
+      "replyUrl": "https://x.com/kingofusa1st1/status/2136118961171562554",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "blues_essence",
+      "followers": 720,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Posts sarcastic remark about Indian drivers being 'world famous'.",
+      "replyUrl": "https://x.com/blues_essence/status/2136154471315185868",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Viper19863",
+      "followers": 360,
+      "aimedAtYou": false,
+      "policy": "Hostility",
+      "summary": "Tells the UK, Canada, and US 'that's how you discipline Indians'.",
+      "replyUrl": "https://x.com/Viper19863/status/2136049047018598717",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "SharpBlobeo",
+      "followers": 8,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says to ban Indian drivers even in India, with a mocking jab.",
+      "replyUrl": "https://x.com/SharpBlobeo/status/2136064230843646201",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "complaint21396",
+      "followers": 91,
+      "aimedAtYou": false,
+      "policy": "Religious/national hostility",
+      "summary": "Writes 'Hindu terrorist shot dead.'",
+      "replyUrl": "https://x.com/complaint21396/status/2136038396045017313",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "KaliRandipy3yx",
+      "followers": 4,
+      "aimedAtYou": false,
+      "policy": "Religious/national hostility",
+      "summary": "Writes 'One Less Bhagwa Hindu Supporter.'",
+      "replyUrl": "https://x.com/KaliRandipy3yx/status/2136046060992876622",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "ThreadLock123",
+      "followers": 56,
+      "aimedAtYou": false,
+      "policy": "Religious/national hostility",
+      "summary": "Alleges links to 'Indian hindutva terrorism'.",
+      "replyUrl": "https://x.com/ThreadLock123/status/2136155804676108609",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "keeramakoora",
+      "followers": 122,
+      "aimedAtYou": false,
+      "policy": "National hostility",
+      "summary": "Calls India a rogue state exporting terrorists.",
+      "replyUrl": "https://x.com/keeramakoora/status/2136055217477017658",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Bdolfshitler88",
+      "followers": 40,
+      "aimedAtYou": false,
+      "policy": "Religious/national hostility",
+      "summary": "Writes 'Hindu terrorism.'",
+      "replyUrl": "https://x.com/Bdolfshitler88/status/2136061835111448882",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "calvinle",
+      "followers": 1280,
+      "aimedAtYou": false,
+      "policy": "Exclusionary hostility",
+      "summary": "Says Indians are about to be region-blocked from East and Southeast Asia.",
+      "replyUrl": "https://x.com/calvinle/status/2136120187984236657",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "xlyxth",
+      "followers": 17,
+      "aimedAtYou": false,
+      "policy": "Hostility / Insult",
+      "summary": "Tells an Indian user it's normal 'for the shit hole you are in'.",
+      "replyUrl": "https://x.com/xlyxth/status/2136128093311946849",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Sogtasticsog",
+      "followers": 70,
+      "aimedAtYou": false,
+      "policy": "Hostility / Stereotyping",
+      "summary": "Claims India has a bigger 'pedo problem'.",
+      "replyUrl": "https://x.com/Sogtasticsog/status/2136218172751597637",
+      "extraReplyUrl": null
+    },
+    {
+      "handle": "Jojojosh2000000",
+      "followers": 58,
+      "aimedAtYou": false,
+      "policy": "Stereotyping",
+      "summary": "Writes 'Indians every where.'",
+      "replyUrl": "https://x.com/Jojojosh2000000/status/2136081193732821071",
+      "extraReplyUrl": null
+    }
+  ]
+}

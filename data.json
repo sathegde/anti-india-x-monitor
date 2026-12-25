@@ -2,11 +2,11 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 24, 2026, 9:31 PM PT",
+    "lastChecked": "Dec 25, 2026, 9:29 AM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
-    "repostsObserved": 325,
+    "repostsObserved": 453,
     "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself."
   },
   "severeAccounts": [
@@ -22,11 +22,11 @@
       "replyUrl": "https://x.com/DaxterNgrH8r/status/2136129162230571160",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136198712070402550",
-        "at": "Dec 24, 2026, 12:33 PM PT",
-        "kind": "repost",
-        "snippet": "Repost claiming taxes paid for people shown in a video.",
-        "url": "https://x.com/DaxterNgrH8r/status/2136198712070402550"
+        "id": "2136361373496176876",
+        "at": "Dec 24, 2026, 11:20 PM PT",
+        "kind": "post",
+        "snippet": "Insults a senator.",
+        "url": "https://x.com/DaxterNgrH8r/status/2136361373496176876"
       },
       "report": "Not yet reported"
     },
@@ -55,7 +55,13 @@
       "summary": "Says they would serve in order to shoot Indians too.",
       "replyUrl": "https://x.com/chainspectr89/status/2136257407219269848",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136442996426199339",
+        "at": "Dec 25, 2026, 4:44 AM PT",
+        "kind": "post",
+        "snippet": "Laughing reaction.",
+        "url": "https://x.com/chainspectr89/status/2136442996426199339"
+      },
       "report": "Not yet reported"
     },
     {
@@ -70,11 +76,11 @@
       "replyUrl": "https://x.com/Chudlychud/status/2136084058215969056",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136135218511630617",
-        "at": "Dec 24, 2026, 8:21 AM PT",
-        "kind": "repost",
-        "snippet": "Repost of a casual insult about someone in a group chat.",
-        "url": "https://x.com/Chudlychud/status/2136135218511630617"
+        "id": "2136477127268544824",
+        "at": "Dec 25, 2026, 7:00 AM PT",
+        "kind": "post",
+        "snippet": "Reply containing only account mentions.",
+        "url": "https://x.com/Chudlychud/status/2136477127268544824"
       },
       "report": "Not yet reported"
     },
@@ -90,11 +96,11 @@
       "replyUrl": "https://x.com/HanyuDaze_707/status/2136058956355445079",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136323019400437800",
-        "at": "Dec 24, 2026, 8:47 PM PT",
+        "id": "2136502499825926451",
+        "at": "Dec 25, 2026, 8:41 AM PT",
         "kind": "repost",
-        "snippet": "Repost of a holiday greeting with media.",
-        "url": "https://x.com/HanyuDaze_707/status/2136323019400437800"
+        "snippet": "Repost of a comic panel with a holiday theme.",
+        "url": "https://x.com/HanyuDaze_707/status/2136502499825926451"
       },
       "report": "Not yet reported"
     },
@@ -110,11 +116,11 @@
       "replyUrl": "https://x.com/McTrilliams4/status/2136108163816694035",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136315016244830652",
-        "at": "Dec 24, 2026, 8:16 PM PT",
-        "kind": "repost",
-        "snippet": "Repost of a media-only post.",
-        "url": "https://x.com/McTrilliams4/status/2136315016244830652"
+        "id": "2136456983779971087",
+        "at": "Dec 25, 2026, 5:40 AM PT",
+        "kind": "post",
+        "snippet": "Uses a racial slur and insults a news account.",
+        "url": "https://x.com/McTrilliams4/status/2136456983779971087"
       },
       "report": "Not yet reported"
     },
@@ -130,11 +136,11 @@
       "replyUrl": "https://x.com/fokker1138/status/2136163548955070813",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136196047081021782",
-        "at": "Dec 24, 2026, 12:23 PM PT",
-        "kind": "repost",
-        "snippet": "Repost about a proposed Waffle House logo.",
-        "url": "https://x.com/fokker1138/status/2136196047081021782"
+        "id": "2136508359532822998",
+        "at": "Dec 25, 2026, 9:04 AM PT",
+        "kind": "post",
+        "snippet": "Calls for removing immigrants described as invaders.",
+        "url": "https://x.com/fokker1138/status/2136508359532822998"
       },
       "report": "Not yet reported"
     },
@@ -163,7 +169,13 @@
       "summary": "Calls to kill all Indians using a coded slur.",
       "replyUrl": "https://x.com/waduhek241/status/2136076380337315980",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136483815245992322",
+        "at": "Dec 25, 2026, 7:26 AM PT",
+        "kind": "post",
+        "snippet": "Short reply referring to a Somali person's skull.",
+        "url": "https://x.com/waduhek241/status/2136483815245992322"
+      },
       "report": "Not yet reported"
     },
     {
@@ -192,11 +204,11 @@
       "replyUrl": "https://x.com/murasaki291096/status/2136124056378442102",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136166235880800349",
-        "at": "Dec 24, 2026, 10:24 AM PT",
-        "kind": "repost",
-        "snippet": "Repost of adult sexual content.",
-        "url": "https://x.com/murasaki291096/status/2136166235880800349"
+        "id": "2136444819631476819",
+        "at": "Dec 25, 2026, 4:51 AM PT",
+        "kind": "post",
+        "snippet": "Insults another user, with media.",
+        "url": "https://x.com/murasaki291096/status/2136444819631476819"
       },
       "report": "Not yet reported"
     },
@@ -212,11 +224,11 @@
       "replyUrl": "https://x.com/zholj2/status/2136047507209966008",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136226131368112410",
-        "at": "Dec 24, 2026, 2:22 PM PT",
+        "id": "2136456962175045769",
+        "at": "Dec 25, 2026, 5:40 AM PT",
         "kind": "repost",
-        "snippet": "Repost in Korean criticizing the Chinese Communist Party.",
-        "url": "https://x.com/zholj2/status/2136226131368112410"
+        "snippet": "Repost in Chinese about a neighbor criticizing a Christmas tree post.",
+        "url": "https://x.com/zholj2/status/2136456962175045769"
       },
       "report": "Not yet reported"
     },
@@ -231,7 +243,13 @@
       "summary": "Uses an anti-Indian slur and calls Indians the 'cockroach of the world'.",
       "replyUrl": "https://x.com/alex3473437/status/2136240468375843108",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136414371383566788",
+        "at": "Dec 25, 2026, 2:50 AM PT",
+        "kind": "post",
+        "snippet": "Uses an anti-Indian slur and sanitation insults.",
+        "url": "https://x.com/alex3473437/status/2136414371383566788"
+      },
       "report": "Not yet reported"
     },
     {
@@ -259,7 +277,13 @@
       "summary": "Calls Indians a profane derogatory race, filthy, perverted, and terrorists.",
       "replyUrl": "https://x.com/Pr98316267/status/2136078322803122480",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136469463524401419",
+        "at": "Dec 25, 2026, 6:29 AM PT",
+        "kind": "post",
+        "snippet": "Short approving reply.",
+        "url": "https://x.com/Pr98316267/status/2136469463524401419"
+      },
       "report": "Not yet reported"
     },
     {
@@ -274,11 +298,11 @@
       "replyUrl": "https://x.com/Copeharder999/status/2136146536027537515",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136220629368230131",
-        "at": "Dec 24, 2026, 2:01 PM PT",
+        "id": "2136361757383831843",
+        "at": "Dec 24, 2026, 11:21 PM PT",
         "kind": "post",
-        "snippet": "Makes derogatory claims about another nation's development, poverty, and sanitation.",
-        "url": "https://x.com/Copeharder999/status/2136220629368230131"
+        "snippet": "Says a group tried to invade India.",
+        "url": "https://x.com/Copeharder999/status/2136361757383831843"
       },
       "report": "Not yet reported"
     },
@@ -307,7 +331,13 @@
       "summary": "Directs IQ insults, ableist slurs, and sanitation tropes at Indian users (3 replies).",
       "replyUrl": "https://x.com/VenVonahbl/status/2136253559746461832",
       "extraReplyUrl": "https://x.com/VenVonahbl/status/2136148975573180418",
-      "latest": null,
+      "latest": {
+        "id": "2136418365044609497",
+        "at": "Dec 25, 2026, 3:06 AM PT",
+        "kind": "post",
+        "snippet": "Remarks on the number of Jewish people.",
+        "url": "https://x.com/VenVonahbl/status/2136418365044609497"
+      },
       "report": "Not yet reported"
     },
     {
@@ -321,7 +351,13 @@
       "summary": "Calls Indians '70 iq imbeciles' and inept workers who should be kept out.",
       "replyUrl": "https://x.com/DislocatedTaco/status/2136106954800194043",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136485079828549695",
+        "at": "Dec 25, 2026, 7:31 AM PT",
+        "kind": "post",
+        "snippet": "Sarcastic comment about a series reboot and racism.",
+        "url": "https://x.com/DislocatedTaco/status/2136485079828549695"
+      },
       "report": "Not yet reported"
     },
     {
@@ -335,7 +371,13 @@
       "summary": "Celebrates the driver's death using a derogatory sanitation slur.",
       "replyUrl": "https://x.com/AngryFrogsWar/status/2136226660827750605",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136482534359789605",
+        "at": "Dec 25, 2026, 7:21 AM PT",
+        "kind": "post",
+        "snippet": "Mocks someone as having lost honor over soap.",
+        "url": "https://x.com/AngryFrogsWar/status/2136482534359789605"
+      },
       "report": "Not yet reported"
     },
     {
@@ -349,7 +391,13 @@
       "summary": "Uses a derogatory sanitation slur and says Indians should be banned outside India (2 replies).",
       "replyUrl": "https://x.com/HustleRoch69878/status/2136185945686966296",
       "extraReplyUrl": "https://x.com/HustleRoch69878/status/2136186069687345554",
-      "latest": null,
+      "latest": {
+        "id": "2136382659899392417",
+        "at": "Dec 25, 2026, 12:44 AM PT",
+        "kind": "post",
+        "snippet": "Insults a city and a mayor.",
+        "url": "https://x.com/HustleRoch69878/status/2136382659899392417"
+      },
       "report": "Not yet reported"
     },
     {
@@ -383,7 +431,13 @@
       "summary": "Calls India a third-world hellhole, uses an anti-Indian slur, and endorses racism against Indians.",
       "replyUrl": "https://x.com/FoundingSpirit0/status/2136102636005081497",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136409359047426155",
+        "at": "Dec 25, 2026, 2:30 AM PT",
+        "kind": "post",
+        "snippet": "Hostile remark about transgender people.",
+        "url": "https://x.com/FoundingSpirit0/status/2136409359047426155"
+      },
       "report": "Not yet reported"
     },
     {
@@ -398,11 +452,11 @@
       "replyUrl": "https://x.com/rafin478/status/2136108416657678845",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136322055041896705",
-        "at": "Dec 24, 2026, 8:44 PM PT",
-        "kind": "repost",
-        "snippet": "Repost of a news clip about a Bangladeshi opposition leader.",
-        "url": "https://x.com/rafin478/status/2136322055041896705"
+        "id": "2136510494928498842",
+        "at": "Dec 25, 2026, 9:12 AM PT",
+        "kind": "post",
+        "snippet": "Insults another user in an argument about Epstein and Bangladesh.",
+        "url": "https://x.com/rafin478/status/2136510494928498842"
       },
       "report": "Not yet reported"
     },
@@ -418,11 +472,11 @@
       "replyUrl": "https://x.com/roxen2389762190/status/2136073825355968914",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136246039996928392",
-        "at": "Dec 24, 2026, 3:42 PM PT",
+        "id": "2136514268661240201",
+        "at": "Dec 25, 2026, 9:27 AM PT",
         "kind": "repost",
-        "snippet": "Repost about a crypto tokenomics upgrade.",
-        "url": "https://x.com/roxen2389762190/status/2136246039996928392"
+        "snippet": "Repost of a report that a software company may cut tens of thousands of jobs.",
+        "url": "https://x.com/roxen2389762190/status/2136514268661240201"
       },
       "report": "Not yet reported"
     },
@@ -437,7 +491,13 @@
       "summary": "Mocks Indians in the replies using an anti-Indian slur variant.",
       "replyUrl": "https://x.com/imkokeshi07/status/2136096205205541298",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136407392510455968",
+        "at": "Dec 25, 2026, 2:23 AM PT",
+        "kind": "post",
+        "snippet": "Uses an anti-Indian slur while mocking India's fighter program.",
+        "url": "https://x.com/imkokeshi07/status/2136407392510455968"
+      },
       "report": "Not yet reported"
     },
     {
@@ -451,7 +511,13 @@
       "summary": "Uses an anti-Indian slur asking when countries will stop admitting Indians.",
       "replyUrl": "https://x.com/hottea2026/status/2136101708237344854",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136486691971977403",
+        "at": "Dec 25, 2026, 7:38 AM PT",
+        "kind": "post",
+        "snippet": "Sarcastic remark about calorie limits.",
+        "url": "https://x.com/hottea2026/status/2136486691971977403"
+      },
       "report": "Not yet reported"
     },
     {
@@ -499,7 +565,13 @@
       "summary": "Uses an anti-Indian slur to generalize the incident to all Indians.",
       "replyUrl": "https://x.com/BizDevGrow/status/2136152626509353167",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136505119814594835",
+        "at": "Dec 25, 2026, 8:51 AM PT",
+        "kind": "post",
+        "snippet": "Uses a racial slur in a short reply.",
+        "url": "https://x.com/BizDevGrow/status/2136505119814594835"
+      },
       "report": "Not yet reported"
     },
     {
@@ -514,11 +586,11 @@
       "replyUrl": "https://x.com/_zarda/status/2136057515318370483",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136235657760825479",
-        "at": "Dec 24, 2026, 3:00 PM PT",
+        "id": "2136495284758933552",
+        "at": "Dec 25, 2026, 8:12 AM PT",
         "kind": "repost",
-        "snippet": "Repost saying people who can fall back on a homeland are not American.",
-        "url": "https://x.com/_zarda/status/2136235657760825479"
+        "snippet": "Repost arguing that a feminist man is a fraud.",
+        "url": "https://x.com/_zarda/status/2136495284758933552"
       },
       "report": "Not yet reported"
     },
@@ -533,7 +605,13 @@
       "summary": "Uses an anti-Indian slur and calls for deporting all Indians to a 'cesspool country'.",
       "replyUrl": "https://x.com/sleepiestneet/status/2136224644244128180",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136468511467962464",
+        "at": "Dec 25, 2026, 6:26 AM PT",
+        "kind": "post",
+        "snippet": "Tells someone to leave and not come back, with a threat.",
+        "url": "https://x.com/sleepiestneet/status/2136468511467962464"
+      },
       "report": "Not yet reported"
     },
     {
@@ -547,7 +625,13 @@
       "summary": "Display name contains an anti-Indian slur; mocks Indian driving.",
       "replyUrl": "https://x.com/DaoistFart/status/2136192915399643275",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136491129990414694",
+        "at": "Dec 25, 2026, 7:55 AM PT",
+        "kind": "post",
+        "snippet": "Compares an Indian city with Jakarta.",
+        "url": "https://x.com/DaoistFart/status/2136491129990414694"
+      },
       "report": "Not yet reported"
     },
     {
@@ -562,11 +646,11 @@
       "replyUrl": "https://x.com/sirwinsalot8/status/2136064236698660954",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136254929043935395",
-        "at": "Dec 24, 2026, 4:17 PM PT",
-        "kind": "post",
-        "snippet": "Complains about foreigners crossing the border and asks when a named politician will address it.",
-        "url": "https://x.com/sirwinsalot8/status/2136254929043935395"
+        "id": "2136506183653466562",
+        "at": "Dec 25, 2026, 8:55 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of a crude holiday joke with media.",
+        "url": "https://x.com/sirwinsalot8/status/2136506183653466562"
       },
       "report": "Not yet reported"
     },
@@ -615,7 +699,13 @@
       "summary": "In Chinese: uses a slur calling Indians low-IQ and disgusting, saying they should be confined to India.",
       "replyUrl": "https://x.com/fengxingfa/status/2136082600792043842",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136457768924246413",
+        "at": "Dec 25, 2026, 5:43 AM PT",
+        "kind": "post",
+        "snippet": "Chinese-language comment about military strength.",
+        "url": "https://x.com/fengxingfa/status/2136457768924246413"
+      },
       "report": "Not yet reported"
     },
     {
@@ -630,11 +720,11 @@
       "replyUrl": "https://x.com/zotbea/status/2136042526997909572",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136229239485780238",
-        "at": "Dec 24, 2026, 2:35 PM PT",
+        "id": "2136482737045348754",
+        "at": "Dec 25, 2026, 7:22 AM PT",
         "kind": "repost",
-        "snippet": "Repost about Team Canada not using the Maple Leaf on jerseys.",
-        "url": "https://x.com/zotbea/status/2136229239485780238"
+        "snippet": "Repost in French alleging missing Ukraine aid.",
+        "url": "https://x.com/zotbea/status/2136482737045348754"
       },
       "report": "Not yet reported"
     },
@@ -650,11 +740,11 @@
       "replyUrl": "https://x.com/Michael32240952/status/2136092137477624308",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136299427593900218",
-        "at": "Dec 24, 2026, 7:14 PM PT",
+        "id": "2136460606907556296",
+        "at": "Dec 25, 2026, 5:54 AM PT",
         "kind": "repost",
-        "snippet": "Repost of a Chinese-language discussion of AI and programmers.",
-        "url": "https://x.com/Michael32240952/status/2136299427593900218"
+        "snippet": "Repost inviting people to hang out during the holiday.",
+        "url": "https://x.com/Michael32240952/status/2136460606907556296"
       },
       "report": "Not yet reported"
     },
@@ -670,11 +760,11 @@
       "replyUrl": "https://x.com/FVNightlock/status/2136087426473050401",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136301816417595864",
-        "at": "Dec 24, 2026, 7:23 PM PT",
+        "id": "2136356291643601203",
+        "at": "Dec 24, 2026, 11:00 PM PT",
         "kind": "repost",
-        "snippet": "Repost attributing racism against Black people to Black behavior.",
-        "url": "https://x.com/FVNightlock/status/2136301816417595864"
+        "snippet": "Repost about a New York Senate bill being terminated after a funeral.",
+        "url": "https://x.com/FVNightlock/status/2136356291643601203"
       },
       "report": "Not yet reported"
     },
@@ -689,7 +779,13 @@
       "summary": "Posts profane anti-India abuse and dehumanizing imagery comment (2 replies).",
       "replyUrl": "https://x.com/JoeBran77444517/status/2136093762346496375",
       "extraReplyUrl": "https://x.com/JoeBran77444517/status/2136093855069974698",
-      "latest": null,
+      "latest": {
+        "id": "2136514100565786818",
+        "at": "Dec 25, 2026, 9:27 AM PT",
+        "kind": "post",
+        "snippet": "Laughing reply with gift emoji.",
+        "url": "https://x.com/JoeBran77444517/status/2136514100565786818"
+      },
       "report": "Not yet reported"
     },
     {
@@ -724,11 +820,11 @@
       "replyUrl": "https://x.com/hfj810375/status/2136186422440890427",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136186572110549066",
-        "at": "Dec 24, 2026, 11:45 AM PT",
+        "id": "2136512914857267224",
+        "at": "Dec 25, 2026, 9:22 AM PT",
         "kind": "repost",
-        "snippet": "Repost rating film songs.",
-        "url": "https://x.com/hfj810375/status/2136186572110549066"
+        "snippet": "Repost criticizing a sports body over Gaza.",
+        "url": "https://x.com/hfj810375/status/2136512914857267224"
       },
       "report": "Not yet reported"
     },
@@ -743,11 +839,2017 @@
       "summary": "Praises police for 'getting rid of that low quality garbage'.",
       "replyUrl": "https://x.com/OShajib27289/status/2136045751507791908",
       "extraReplyUrl": null,
-      "latest": null,
+      "latest": {
+        "id": "2136497546738733276",
+        "at": "Dec 25, 2026, 8:21 AM PT",
+        "kind": "post",
+        "snippet": "Mocks another user in an argument.",
+        "url": "https://x.com/OShajib27289/status/2136497546738733276"
+      },
       "report": "Not yet reported"
     }
   ],
   "subsequentActivity": [
+    {
+      "id": "2136514100565786818",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 9:27 AM PT",
+      "snippet": "Laughing reply with gift emoji.",
+      "url": "https://x.com/JoeBran77444517/status/2136514100565786818",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136510494928498842",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 9:12 AM PT",
+      "snippet": "Insults another user in an argument about Epstein and Bangladesh.",
+      "url": "https://x.com/rafin478/status/2136510494928498842",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136508359532822998",
+      "handle": "fokker1138",
+      "at": "Dec 25, 2026, 9:04 AM PT",
+      "snippet": "Calls for removing immigrants described as invaders.",
+      "url": "https://x.com/fokker1138/status/2136508359532822998",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136505119814594835",
+      "handle": "BizDevGrow",
+      "at": "Dec 25, 2026, 8:51 AM PT",
+      "snippet": "Uses a racial slur in a short reply.",
+      "url": "https://x.com/BizDevGrow/status/2136505119814594835",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136504793829097843",
+      "handle": "BizDevGrow",
+      "at": "Dec 25, 2026, 8:50 AM PT",
+      "snippet": "Compares golf courses.",
+      "url": "https://x.com/BizDevGrow/status/2136504793829097843",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136503973557203034",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 8:46 AM PT",
+      "snippet": "Excited reaction quoting another post, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136503973557203034",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136503887209111720",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 8:46 AM PT",
+      "snippet": "Joke reply with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136503887209111720",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136497546738733276",
+      "handle": "OShajib27289",
+      "at": "Dec 25, 2026, 8:21 AM PT",
+      "snippet": "Mocks another user in an argument.",
+      "url": "https://x.com/OShajib27289/status/2136497546738733276",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136496367241728375",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 8:16 AM PT",
+      "snippet": "Tells another user to stop projecting.",
+      "url": "https://x.com/rafin478/status/2136496367241728375",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136495529655996799",
+      "handle": "OShajib27289",
+      "at": "Dec 25, 2026, 8:13 AM PT",
+      "snippet": "Insults another user and their president.",
+      "url": "https://x.com/OShajib27289/status/2136495529655996799",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136494994756346212",
+      "handle": "OShajib27289",
+      "at": "Dec 25, 2026, 8:11 AM PT",
+      "snippet": "Mocks another user as a boomer.",
+      "url": "https://x.com/OShajib27289/status/2136494994756346212",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136492318698143776",
+      "handle": "OShajib27289",
+      "at": "Dec 25, 2026, 8:00 AM PT",
+      "snippet": "Tells another user to leave, calling them a tourist.",
+      "url": "https://x.com/OShajib27289/status/2136492318698143776",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136491129990414694",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 7:55 AM PT",
+      "snippet": "Compares an Indian city with Jakarta.",
+      "url": "https://x.com/DaoistFart/status/2136491129990414694",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136486691971977403",
+      "handle": "hottea2026",
+      "at": "Dec 25, 2026, 7:38 AM PT",
+      "snippet": "Sarcastic remark about calorie limits.",
+      "url": "https://x.com/hottea2026/status/2136486691971977403",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136485079828549695",
+      "handle": "DislocatedTaco",
+      "at": "Dec 25, 2026, 7:31 AM PT",
+      "snippet": "Sarcastic comment about a series reboot and racism.",
+      "url": "https://x.com/DislocatedTaco/status/2136485079828549695",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136483815245992322",
+      "handle": "waduhek241",
+      "at": "Dec 25, 2026, 7:26 AM PT",
+      "snippet": "Short reply referring to a Somali person's skull.",
+      "url": "https://x.com/waduhek241/status/2136483815245992322",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136482534359789605",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 7:21 AM PT",
+      "snippet": "Mocks someone as having lost honor over soap.",
+      "url": "https://x.com/AngryFrogsWar/status/2136482534359789605",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136480968181526555",
+      "handle": "hottea2026",
+      "at": "Dec 25, 2026, 7:15 AM PT",
+      "snippet": "Says a post makes them proud to be a cardholder.",
+      "url": "https://x.com/hottea2026/status/2136480968181526555",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136480747884335377",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 25, 2026, 7:14 AM PT",
+      "snippet": "Short cheerful reply.",
+      "url": "https://x.com/HanyuDaze_707/status/2136480747884335377",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136480502928547994",
+      "handle": "BizDevGrow",
+      "at": "Dec 25, 2026, 7:13 AM PT",
+      "snippet": "Discusses baseball hitting.",
+      "url": "https://x.com/BizDevGrow/status/2136480502928547994",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136479945048355187",
+      "handle": "BizDevGrow",
+      "at": "Dec 25, 2026, 7:11 AM PT",
+      "snippet": "Congratulates someone on a birth.",
+      "url": "https://x.com/BizDevGrow/status/2136479945048355187",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136479555363770431",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 7:09 AM PT",
+      "snippet": "Antisemitic reply.",
+      "url": "https://x.com/AngryFrogsWar/status/2136479555363770431",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136478613193048518",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 7:06 AM PT",
+      "snippet": "Posts a link and tags several public figures, including Indian Americans.",
+      "url": "https://x.com/AngryFrogsWar/status/2136478613193048518",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136478209411895561",
+      "handle": "fokker1138",
+      "at": "Dec 25, 2026, 7:04 AM PT",
+      "snippet": "Insults someone as unintelligent and past their moment.",
+      "url": "https://x.com/fokker1138/status/2136478209411895561",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136477289676193929",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 7:00 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/AngryFrogsWar/status/2136477289676193929",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136477127268544824",
+      "handle": "Chudlychud",
+      "at": "Dec 25, 2026, 7:00 AM PT",
+      "snippet": "Reply containing only account mentions.",
+      "url": "https://x.com/Chudlychud/status/2136477127268544824",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136476620278104391",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 6:58 AM PT",
+      "snippet": "Suggests Turkey and India could jointly build a stealth fighter.",
+      "url": "https://x.com/DaoistFart/status/2136476620278104391",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136474816379265251",
+      "handle": "fokker1138",
+      "at": "Dec 25, 2026, 6:51 AM PT",
+      "snippet": "Insults another user about reading data.",
+      "url": "https://x.com/fokker1138/status/2136474816379265251",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136474042127483374",
+      "handle": "fokker1138",
+      "at": "Dec 25, 2026, 6:48 AM PT",
+      "snippet": "Says Americans never gave permission and tells someone to leave.",
+      "url": "https://x.com/fokker1138/status/2136474042127483374",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136473851685208486",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 6:47 AM PT",
+      "snippet": "Dismissive comment about a pregnancy claim.",
+      "url": "https://x.com/DaoistFart/status/2136473851685208486",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136470340104577037",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 6:33 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/AngryFrogsWar/status/2136470340104577037",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136469837224554872",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 6:31 AM PT",
+      "snippet": "Insults men and wishes harm on them.",
+      "url": "https://x.com/_zarda/status/2136469837224554872",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136469463524401419",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 6:29 AM PT",
+      "snippet": "Short approving reply.",
+      "url": "https://x.com/Pr98316267/status/2136469463524401419",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136469405307453680",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 6:29 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/AngryFrogsWar/status/2136469405307453680",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136468979858231447",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 6:27 AM PT",
+      "snippet": "Uses antisemitic and anti-Indian slurs in a reply.",
+      "url": "https://x.com/AngryFrogsWar/status/2136468979858231447",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136468511467962464",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 6:26 AM PT",
+      "snippet": "Tells someone to leave and not come back, with a threat.",
+      "url": "https://x.com/sleepiestneet/status/2136468511467962464",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136467995367034961",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 25, 2026, 6:23 AM PT",
+      "snippet": "Hostile holiday insult.",
+      "url": "https://x.com/AngryFrogsWar/status/2136467995367034961",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136464098443350190",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 6:08 AM PT",
+      "snippet": "Racist remark about Black people.",
+      "url": "https://x.com/JoeBran77444517/status/2136464098443350190",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136463875927060897",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 6:07 AM PT",
+      "snippet": "Accuses a lawmaker of rape and jihad.",
+      "url": "https://x.com/JoeBran77444517/status/2136463875927060897",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136463289655710141",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 6:05 AM PT",
+      "snippet": "Calls someone a demon.",
+      "url": "https://x.com/JoeBran77444517/status/2136463289655710141",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136462814361301260",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 6:03 AM PT",
+      "snippet": "Laughs that someone is from India.",
+      "url": "https://x.com/JoeBran77444517/status/2136462814361301260",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136462626016120930",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 6:02 AM PT",
+      "snippet": "Calls someone demon meat.",
+      "url": "https://x.com/JoeBran77444517/status/2136462626016120930",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136459211345371440",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:49 AM PT",
+      "snippet": "Says something is a good start.",
+      "url": "https://x.com/Pr98316267/status/2136459211345371440",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136458974748672215",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:48 AM PT",
+      "snippet": "Uses racial slurs against Asian and Black people.",
+      "url": "https://x.com/Pr98316267/status/2136458974748672215",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136458659500847578",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:46 AM PT",
+      "snippet": "Tells another user to go back to their country, with insults.",
+      "url": "https://x.com/Pr98316267/status/2136458659500847578",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136458489740288133",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:46 AM PT",
+      "snippet": "Mocks a police killing case.",
+      "url": "https://x.com/Pr98316267/status/2136458489740288133",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136457986813866097",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:44 AM PT",
+      "snippet": "Describes a group as an infestation harming China.",
+      "url": "https://x.com/Pr98316267/status/2136457986813866097",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136457768924246413",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 5:43 AM PT",
+      "snippet": "Chinese-language comment about military strength.",
+      "url": "https://x.com/fengxingfa/status/2136457768924246413",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136456983779971087",
+      "handle": "McTrilliams4",
+      "at": "Dec 25, 2026, 5:40 AM PT",
+      "snippet": "Uses a racial slur and insults a news account.",
+      "url": "https://x.com/McTrilliams4/status/2136456983779971087",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136456885876429005",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:39 AM PT",
+      "snippet": "Uses an anti-Indian slur and calls the target a filthy race.",
+      "url": "https://x.com/Pr98316267/status/2136456885876429005",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136456618019823933",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:38 AM PT",
+      "snippet": "Describes immigration as an invasion and uses a racial slur.",
+      "url": "https://x.com/Pr98316267/status/2136456618019823933",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136456540752056495",
+      "handle": "McTrilliams4",
+      "at": "Dec 25, 2026, 5:38 AM PT",
+      "snippet": "Says Santa is not Black.",
+      "url": "https://x.com/McTrilliams4/status/2136456540752056495",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136455026877124636",
+      "handle": "fokker1138",
+      "at": "Dec 25, 2026, 5:32 AM PT",
+      "snippet": "Rejects the melting-pot idea and says a hyphenated American never belonged.",
+      "url": "https://x.com/fokker1138/status/2136455026877124636",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136453367241093554",
+      "handle": "Michael32240952",
+      "at": "Dec 25, 2026, 5:25 AM PT",
+      "snippet": "Asks a leader about apologizing for a bombing.",
+      "url": "https://x.com/Michael32240952/status/2136453367241093554",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136450574480724177",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:14 AM PT",
+      "snippet": "Uses a sanitation insult.",
+      "url": "https://x.com/Pr98316267/status/2136450574480724177",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136450194862657681",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 5:13 AM PT",
+      "snippet": "Joke about censorship in a show.",
+      "url": "https://x.com/sleepiestneet/status/2136450194862657681",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136448806996873511",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 25, 2026, 5:07 AM PT",
+      "snippet": "Tells another account not to say something.",
+      "url": "https://x.com/HanyuDaze_707/status/2136448806996873511",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136448796267819096",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 5:07 AM PT",
+      "snippet": "Defends a public figure, with media.",
+      "url": "https://x.com/sleepiestneet/status/2136448796267819096",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136448441202917861",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:06 AM PT",
+      "snippet": "Uses dehumanizing language and calls for visas to be revoked and people sent back.",
+      "url": "https://x.com/Pr98316267/status/2136448441202917861",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136447738535412067",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 5:03 AM PT",
+      "snippet": "Says a group is polluting another country and calls for sending them back.",
+      "url": "https://x.com/Pr98316267/status/2136447738535412067",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136446017759318283",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:56 AM PT",
+      "snippet": "Racist comment about abortion and Black people, with media.",
+      "url": "https://x.com/sleepiestneet/status/2136446017759318283",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136445721163284786",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:55 AM PT",
+      "snippet": "Calls for purging dark-skinned people from America, with media.",
+      "url": "https://x.com/sleepiestneet/status/2136445721163284786",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136445481135800470",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:54 AM PT",
+      "snippet": "Short approving reply with media.",
+      "url": "https://x.com/sleepiestneet/status/2136445481135800470",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136445349904707746",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:53 AM PT",
+      "snippet": "Comment about white privilege, with media.",
+      "url": "https://x.com/sleepiestneet/status/2136445349904707746",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136444926124581118",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 4:52 AM PT",
+      "snippet": "Uses sanitation insults about people arriving in the United States and Canada.",
+      "url": "https://x.com/Pr98316267/status/2136444926124581118",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136444819631476819",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 4:51 AM PT",
+      "snippet": "Insults another user, with media.",
+      "url": "https://x.com/murasaki291096/status/2136444819631476819",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136443790785482863",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 4:47 AM PT",
+      "snippet": "Uses sanitation insults and says a group belongs elsewhere.",
+      "url": "https://x.com/Pr98316267/status/2136443790785482863",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136442996426199339",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 4:44 AM PT",
+      "snippet": "Laughing reaction.",
+      "url": "https://x.com/chainspectr89/status/2136442996426199339",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136442939773530251",
+      "handle": "Pr98316267",
+      "at": "Dec 25, 2026, 4:44 AM PT",
+      "snippet": "Uses a sanitation insult aimed at India.",
+      "url": "https://x.com/Pr98316267/status/2136442939773530251",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136442402063700304",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 4:42 AM PT",
+      "snippet": "Portuguese-language complaint about blame and feelings.",
+      "url": "https://x.com/chainspectr89/status/2136442402063700304",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136442139798335659",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 4:41 AM PT",
+      "snippet": "Chinese-language reply saying slavery.",
+      "url": "https://x.com/fengxingfa/status/2136442139798335659",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441728353882503",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 4:39 AM PT",
+      "snippet": "Asks whether a headline about police killing a Hindu bus driver would be acceptable.",
+      "url": "https://x.com/murasaki291096/status/2136441728353882503",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441691460493819",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:39 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/sleepiestneet/status/2136441691460493819",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441583218393329",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:39 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/sleepiestneet/status/2136441583218393329",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441391450620230",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:38 AM PT",
+      "snippet": "Uses an ethnic slur for Italians.",
+      "url": "https://x.com/sleepiestneet/status/2136441391450620230",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441284395171860",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 4:37 AM PT",
+      "snippet": "Chinese-language reply about terminal hardware.",
+      "url": "https://x.com/zotbea/status/2136441284395171860",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136441137451974791",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 4:37 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/fengxingfa/status/2136441137451974791",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136440965808210257",
+      "handle": "sleepiestneet",
+      "at": "Dec 25, 2026, 4:36 AM PT",
+      "snippet": "Says pain makes people strong, with media.",
+      "url": "https://x.com/sleepiestneet/status/2136440965808210257",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136440682944631251",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 4:35 AM PT",
+      "snippet": "Chinese-language ranking of groups in the United States.",
+      "url": "https://x.com/fengxingfa/status/2136440682944631251",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136439501052416150",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 4:30 AM PT",
+      "snippet": "Says a group belongs in the jungle.",
+      "url": "https://x.com/chainspectr89/status/2136439501052416150",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136438827397038156",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 4:28 AM PT",
+      "snippet": "Short apology.",
+      "url": "https://x.com/rafin478/status/2136438827397038156",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136438559980626071",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 4:27 AM PT",
+      "snippet": "Portuguese-language complaint.",
+      "url": "https://x.com/chainspectr89/status/2136438559980626071",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136436434353737745",
+      "handle": "zholj2",
+      "at": "Dec 25, 2026, 4:18 AM PT",
+      "snippet": "Says a group is busy killing each other and using drugs.",
+      "url": "https://x.com/zholj2/status/2136436434353737745",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136436289352155198",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 4:17 AM PT",
+      "snippet": "Quote post with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136436289352155198",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136436100193267814",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 4:17 AM PT",
+      "snippet": "Accuses a religious figure of rape.",
+      "url": "https://x.com/JoeBran77444517/status/2136436100193267814",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136435983893876852",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 4:16 AM PT",
+      "snippet": "Complains about Filipino teammates in a game.",
+      "url": "https://x.com/DaoistFart/status/2136435983893876852",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136435872601899186",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 4:16 AM PT",
+      "snippet": "Insults another user.",
+      "url": "https://x.com/JoeBran77444517/status/2136435872601899186",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136435689063379228",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 4:15 AM PT",
+      "snippet": "Uses a racial slur and an ableist insult.",
+      "url": "https://x.com/JoeBran77444517/status/2136435689063379228",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136435529398747308",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 4:14 AM PT",
+      "snippet": "Accuses someone of fraud.",
+      "url": "https://x.com/JoeBran77444517/status/2136435529398747308",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136435363015254133",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 4:14 AM PT",
+      "snippet": "Insults Somalia.",
+      "url": "https://x.com/chainspectr89/status/2136435363015254133",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136434328263688539",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 4:10 AM PT",
+      "snippet": "Links an alleged crime to someone described as Indian-adjacent.",
+      "url": "https://x.com/_zarda/status/2136434328263688539",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136434060834812170",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 4:09 AM PT",
+      "snippet": "Supports feminism against religious pressure on women.",
+      "url": "https://x.com/_zarda/status/2136434060834812170",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136433785780809923",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 4:08 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/DaoistFart/status/2136433785780809923",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136432577414332618",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 4:03 AM PT",
+      "snippet": "Continues a thread criticizing men and religion.",
+      "url": "https://x.com/_zarda/status/2136432577414332618",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136432574931329276",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 4:03 AM PT",
+      "snippet": "Says religious men manipulate women.",
+      "url": "https://x.com/_zarda/status/2136432574931329276",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136432150706868580",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 4:01 AM PT",
+      "snippet": "Uses an anti-Indian slur in a reply.",
+      "url": "https://x.com/murasaki291096/status/2136432150706868580",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136431588728827998",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 3:59 AM PT",
+      "snippet": "Uses an anti-Indian slur and hopes the targets go back to India.",
+      "url": "https://x.com/murasaki291096/status/2136431588728827998",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136431080324386945",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:57 AM PT",
+      "snippet": "Uses a racial slur in a reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136431080324386945",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136431043767079162",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 3:57 AM PT",
+      "snippet": "Uses an anti-Indian slur in a reply.",
+      "url": "https://x.com/murasaki291096/status/2136431043767079162",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136428703349436556",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:47 AM PT",
+      "snippet": "Insults a group as animals.",
+      "url": "https://x.com/JoeBran77444517/status/2136428703349436556",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136428303682556170",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:46 AM PT",
+      "snippet": "Accuses someone of insurance fraud.",
+      "url": "https://x.com/JoeBran77444517/status/2136428303682556170",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136427393921220987",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 3:42 AM PT",
+      "snippet": "Calls a group disgusting demons.",
+      "url": "https://x.com/chainspectr89/status/2136427393921220987",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136424995286859777",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:33 AM PT",
+      "snippet": "Short reply saying someone is a man.",
+      "url": "https://x.com/JoeBran77444517/status/2136424995286859777",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136423941191193038",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:28 AM PT",
+      "snippet": "Insult directed at a Filipina.",
+      "url": "https://x.com/JoeBran77444517/status/2136423941191193038",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136423006712815844",
+      "handle": "chainspectr89",
+      "at": "Dec 25, 2026, 3:25 AM PT",
+      "snippet": "Says a group was taken from the jungle into society.",
+      "url": "https://x.com/chainspectr89/status/2136423006712815844",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136422940321235414",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:24 AM PT",
+      "snippet": "Calls for deporting people described as animals.",
+      "url": "https://x.com/JoeBran77444517/status/2136422940321235414",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136422668127572342",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:23 AM PT",
+      "snippet": "Insults another user.",
+      "url": "https://x.com/JoeBran77444517/status/2136422668127572342",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136422511604531558",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:23 AM PT",
+      "snippet": "Short reply about robbery or murder.",
+      "url": "https://x.com/JoeBran77444517/status/2136422511604531558",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136422218426888493",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:22 AM PT",
+      "snippet": "Emoji-only reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136422218426888493",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136422208776052921",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 3:22 AM PT",
+      "snippet": "Calls for Beijing to invade Indonesia.",
+      "url": "https://x.com/DaoistFart/status/2136422208776052921",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136421420171411571",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 3:18 AM PT",
+      "snippet": "Criticizes Hindus portrayed as saviors of Muslim women.",
+      "url": "https://x.com/_zarda/status/2136421420171411571",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136421413963891112",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 3:18 AM PT",
+      "snippet": "Says Hindus would exploit abusive Muslim households for attention.",
+      "url": "https://x.com/_zarda/status/2136421413963891112",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136421408863654240",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 3:18 AM PT",
+      "snippet": "Criticizes expecting Hindus to check on divorced Muslim women.",
+      "url": "https://x.com/_zarda/status/2136421408863654240",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136420979823763694",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:17 AM PT",
+      "snippet": "Insults a European leader.",
+      "url": "https://x.com/JoeBran77444517/status/2136420979823763694",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136420482610008295",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:15 AM PT",
+      "snippet": "Calls another user a pedophile.",
+      "url": "https://x.com/JoeBran77444517/status/2136420482610008295",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136419958917579258",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:13 AM PT",
+      "snippet": "Insults a police account.",
+      "url": "https://x.com/JoeBran77444517/status/2136419958917579258",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136419815933845924",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:12 AM PT",
+      "snippet": "Accuses someone of threats and child marriage.",
+      "url": "https://x.com/JoeBran77444517/status/2136419815933845924",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136419259530019172",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:10 AM PT",
+      "snippet": "Insults someone as a Hindu.",
+      "url": "https://x.com/JoeBran77444517/status/2136419259530019172",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136418838174404756",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 3:08 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/zotbea/status/2136418838174404756",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136418365044609497",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 3:06 AM PT",
+      "snippet": "Remarks on the number of Jewish people.",
+      "url": "https://x.com/VenVonahbl/status/2136418365044609497",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136418284199149892",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:06 AM PT",
+      "snippet": "Insults another user's name.",
+      "url": "https://x.com/JoeBran77444517/status/2136418284199149892",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136417891230581020",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 3:04 AM PT",
+      "snippet": "Insults a politician.",
+      "url": "https://x.com/JoeBran77444517/status/2136417891230581020",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136417076952867303",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 3:01 AM PT",
+      "snippet": "Blames women as a common factor.",
+      "url": "https://x.com/VenVonahbl/status/2136417076952867303",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136416204478992608",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 2:58 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/rafin478/status/2136416204478992608",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136415427891019896",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 2:55 AM PT",
+      "snippet": "Chinese-language expression of sadness about a leopard.",
+      "url": "https://x.com/fengxingfa/status/2136415427891019896",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136415334823256152",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:54 AM PT",
+      "snippet": "Uses a racial slur in a reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136415334823256152",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136414921277805025",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 2:53 AM PT",
+      "snippet": "Chinese-language insult aimed at Democrats.",
+      "url": "https://x.com/zotbea/status/2136414921277805025",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136414879150162249",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 2:52 AM PT",
+      "snippet": "Chinese-language comment that Europe is finished.",
+      "url": "https://x.com/fengxingfa/status/2136414879150162249",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136414371383566788",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:50 AM PT",
+      "snippet": "Uses an anti-Indian slur and sanitation insults.",
+      "url": "https://x.com/alex3473437/status/2136414371383566788",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136414304601825463",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 2:50 AM PT",
+      "snippet": "Wishes humiliation on people in a thread.",
+      "url": "https://x.com/_zarda/status/2136414304601825463",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136414302626251064",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 2:50 AM PT",
+      "snippet": "Wishes exposure on abusive influencers and followers.",
+      "url": "https://x.com/_zarda/status/2136414302626251064",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136414157411176876",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 2:50 AM PT",
+      "snippet": "Short Chinese-language sigh.",
+      "url": "https://x.com/fengxingfa/status/2136414157411176876",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136413980050776493",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 2:49 AM PT",
+      "snippet": "Chinese-language comment on appearance, with media.",
+      "url": "https://x.com/fengxingfa/status/2136413980050776493",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136413969703457041",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:49 AM PT",
+      "snippet": "Short hostile reply.",
+      "url": "https://x.com/alex3473437/status/2136413969703457041",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136413748583878905",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:48 AM PT",
+      "snippet": "Denies being Indian and insults another user, with media.",
+      "url": "https://x.com/alex3473437/status/2136413748583878905",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136412437465223659",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:43 AM PT",
+      "snippet": "Sexual insult.",
+      "url": "https://x.com/JoeBran77444517/status/2136412437465223659",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136412319643279644",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 2:42 AM PT",
+      "snippet": "Chinese-language reply mentioning North Korea.",
+      "url": "https://x.com/fengxingfa/status/2136412319643279644",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136412157268951322",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:42 AM PT",
+      "snippet": "Calls someone a pedophile.",
+      "url": "https://x.com/JoeBran77444517/status/2136412157268951322",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136411954944069841",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:41 AM PT",
+      "snippet": "Insults people about Christmas.",
+      "url": "https://x.com/JoeBran77444517/status/2136411954944069841",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136411612714000883",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:39 AM PT",
+      "snippet": "Short reply saying to open their minds.",
+      "url": "https://x.com/JoeBran77444517/status/2136411612714000883",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136410931487711527",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:37 AM PT",
+      "snippet": "Says someone was named after Hitler.",
+      "url": "https://x.com/JoeBran77444517/status/2136410931487711527",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136410803708268896",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:36 AM PT",
+      "snippet": "Mocks another user by saying these are their people.",
+      "url": "https://x.com/JoeBran77444517/status/2136410803708268896",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136410234273100133",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 25, 2026, 2:34 AM PT",
+      "snippet": "Holiday greeting variant.",
+      "url": "https://x.com/HanyuDaze_707/status/2136410234273100133",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409861772746981",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:32 AM PT",
+      "snippet": "Encourages Albanians to act.",
+      "url": "https://x.com/VenVonahbl/status/2136409861772746981",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409701042753891",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:32 AM PT",
+      "snippet": "Says to marry only virgins.",
+      "url": "https://x.com/VenVonahbl/status/2136409701042753891",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409685720797267",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:32 AM PT",
+      "snippet": "Racist generalization about Black people.",
+      "url": "https://x.com/JoeBran77444517/status/2136409685720797267",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409650488840661",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:32 AM PT",
+      "snippet": "Says to marry only virgins.",
+      "url": "https://x.com/VenVonahbl/status/2136409650488840661",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409359047426155",
+      "handle": "FoundingSpirit0",
+      "at": "Dec 25, 2026, 2:30 AM PT",
+      "snippet": "Hostile remark about transgender people.",
+      "url": "https://x.com/FoundingSpirit0/status/2136409359047426155",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136409229171044462",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:30 AM PT",
+      "snippet": "Says ugly people should not have children.",
+      "url": "https://x.com/VenVonahbl/status/2136409229171044462",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136408527153295722",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:27 AM PT",
+      "snippet": "Tells someone they should be in Africa.",
+      "url": "https://x.com/JoeBran77444517/status/2136408527153295722",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136407781301498053",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:24 AM PT",
+      "snippet": "Says manga artists can be replaced by AI.",
+      "url": "https://x.com/VenVonahbl/status/2136407781301498053",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136407392510455968",
+      "handle": "imkokeshi07",
+      "at": "Dec 25, 2026, 2:23 AM PT",
+      "snippet": "Uses an anti-Indian slur while mocking India's fighter program.",
+      "url": "https://x.com/imkokeshi07/status/2136407392510455968",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136407385707266559",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 2:23 AM PT",
+      "snippet": "Sarcastic reply about older men.",
+      "url": "https://x.com/VenVonahbl/status/2136407385707266559",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406942738210975",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:21 AM PT",
+      "snippet": "Says someone claimed to be gay and persecuted.",
+      "url": "https://x.com/JoeBran77444517/status/2136406942738210975",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406773250875525",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 2:20 AM PT",
+      "snippet": "Insults the Arab world.",
+      "url": "https://x.com/DaoistFart/status/2136406773250875525",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406610662560080",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:20 AM PT",
+      "snippet": "Short nickname reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136406610662560080",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406561740198134",
+      "handle": "FoundingSpirit0",
+      "at": "Dec 25, 2026, 2:19 AM PT",
+      "snippet": "Insults an Arsenal fan.",
+      "url": "https://x.com/FoundingSpirit0/status/2136406561740198134",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406392713957860",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:19 AM PT",
+      "snippet": "Short joke reply with emojis.",
+      "url": "https://x.com/JoeBran77444517/status/2136406392713957860",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406236715454487",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 2:18 AM PT",
+      "snippet": "Mocks someone for commenting while in Africa, with media.",
+      "url": "https://x.com/rafin478/status/2136406236715454487",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406122726592578",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 2:18 AM PT",
+      "snippet": "Quote post saying an action only hurts women.",
+      "url": "https://x.com/sirwinsalot8/status/2136406122726592578",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136406044217684298",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:17 AM PT",
+      "snippet": "Uses an anti-Indian slur and an ableist insult.",
+      "url": "https://x.com/JoeBran77444517/status/2136406044217684298",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136404669660291569",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:12 AM PT",
+      "snippet": "Claims petition signatures are fake.",
+      "url": "https://x.com/JoeBran77444517/status/2136404669660291569",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136404266340266447",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:10 AM PT",
+      "snippet": "Makes an abuse accusation in a reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136404266340266447",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136403436765622761",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:07 AM PT",
+      "snippet": "Blames Muslims for an incident.",
+      "url": "https://x.com/JoeBran77444517/status/2136403436765622761",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136403436564631950",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:07 AM PT",
+      "snippet": "Media-only reply quoting another post.",
+      "url": "https://x.com/alex3473437/status/2136403436564631950",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136403041003937874",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:05 AM PT",
+      "snippet": "Uses an anti-Indian slur and says the targets are all the same.",
+      "url": "https://x.com/alex3473437/status/2136403041003937874",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136402923760558238",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:05 AM PT",
+      "snippet": "Makes a hostile generalization about Indians abroad.",
+      "url": "https://x.com/alex3473437/status/2136402923760558238",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136402638925168784",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:04 AM PT",
+      "snippet": "Laughing reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136402638925168784",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136402355704771014",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:03 AM PT",
+      "snippet": "Insults people as ugly demons.",
+      "url": "https://x.com/JoeBran77444517/status/2136402355704771014",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136402240675938733",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:02 AM PT",
+      "snippet": "Mocks someone with a nickname.",
+      "url": "https://x.com/JoeBran77444517/status/2136402240675938733",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136402178810281995",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:02 AM PT",
+      "snippet": "Crude reply.",
+      "url": "https://x.com/alex3473437/status/2136402178810281995",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136402037176963187",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:01 AM PT",
+      "snippet": "Insults the Hindu deity Vishnu.",
+      "url": "https://x.com/alex3473437/status/2136402037176963187",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136401932088668603",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:01 AM PT",
+      "snippet": "Short reply saying someone is a man.",
+      "url": "https://x.com/alex3473437/status/2136401932088668603",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136401931249578157",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 2:01 AM PT",
+      "snippet": "Blames theft on people described as third-world.",
+      "url": "https://x.com/JoeBran77444517/status/2136401931249578157",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136401797078294627",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 2:00 AM PT",
+      "snippet": "Short reply saying same picture.",
+      "url": "https://x.com/alex3473437/status/2136401797078294627",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136400720202989871",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 1:56 AM PT",
+      "snippet": "Quote post calling something trash, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136400720202989871",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136400579211526154",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:56 AM PT",
+      "snippet": "Uses a racial slur in a reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136400579211526154",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136400445669003499",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:55 AM PT",
+      "snippet": "Asks which Jewish groups were involved.",
+      "url": "https://x.com/JoeBran77444517/status/2136400445669003499",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136399976095789136",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:53 AM PT",
+      "snippet": "Sarcastic reply about war criminals.",
+      "url": "https://x.com/JoeBran77444517/status/2136399976095789136",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136399110181699784",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:50 AM PT",
+      "snippet": "Emoji-only reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136399110181699784",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136398833449861228",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:49 AM PT",
+      "snippet": "Uses a racial slur in a reply.",
+      "url": "https://x.com/JoeBran77444517/status/2136398833449861228",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136397735255236661",
+      "handle": "JoeBran77444517",
+      "at": "Dec 25, 2026, 1:44 AM PT",
+      "snippet": "Speculates that a suspect is Muslim.",
+      "url": "https://x.com/JoeBran77444517/status/2136397735255236661",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136397357801496640",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 1:43 AM PT",
+      "snippet": "Calls someone a legend.",
+      "url": "https://x.com/sirwinsalot8/status/2136397357801496640",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136395866256843193",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 1:37 AM PT",
+      "snippet": "Chinese-language comment about saving money in Japan.",
+      "url": "https://x.com/fengxingfa/status/2136395866256843193",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136395259311788488",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 1:34 AM PT",
+      "snippet": "Uses an anti-Indian slur and accuses Indians of thinking about rape.",
+      "url": "https://x.com/alex3473437/status/2136395259311788488",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136394876673720511",
+      "handle": "alex3473437",
+      "at": "Dec 25, 2026, 1:33 AM PT",
+      "snippet": "Uses an anti-Indian slur in a reply.",
+      "url": "https://x.com/alex3473437/status/2136394876673720511",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136390975606137211",
+      "handle": "murasaki291096",
+      "at": "Dec 25, 2026, 1:17 AM PT",
+      "snippet": "Uses an anti-Indian slur in a reply.",
+      "url": "https://x.com/murasaki291096/status/2136390975606137211",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136389323658334374",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 1:11 AM PT",
+      "snippet": "Complains about an autism cutoff.",
+      "url": "https://x.com/sirwinsalot8/status/2136389323658334374",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136388647373152325",
+      "handle": "rafin478",
+      "at": "Dec 25, 2026, 1:08 AM PT",
+      "snippet": "Uses an anti-Indian slur and mocks cow worship.",
+      "url": "https://x.com/rafin478/status/2136388647373152325",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136387754477105630",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 1:05 AM PT",
+      "snippet": "Chinese-language insult using a cow-dung stereotype.",
+      "url": "https://x.com/zotbea/status/2136387754477105630",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136385581382803517",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:56 AM PT",
+      "snippet": "Quote post about racism, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136385581382803517",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136385388742574407",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:55 AM PT",
+      "snippet": "Calls something a barely disguised fetish.",
+      "url": "https://x.com/sirwinsalot8/status/2136385388742574407",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136383534344405165",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:48 AM PT",
+      "snippet": "Insults a British Indian account as filthy in a reply about NHS deaths.",
+      "url": "https://x.com/sirwinsalot8/status/2136383534344405165",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136382827201450062",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:45 AM PT",
+      "snippet": "Christmas post joking about driving into a family, using anti-Indian and anti-Muslim slurs.",
+      "url": "https://x.com/sirwinsalot8/status/2136382827201450062",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136382659899392417",
+      "handle": "HustleRoch69878",
+      "at": "Dec 25, 2026, 12:44 AM PT",
+      "snippet": "Insults a city and a mayor.",
+      "url": "https://x.com/HustleRoch69878/status/2136382659899392417",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136382632443224257",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:44 AM PT",
+      "snippet": "Quote post saying someone is in the wrong country.",
+      "url": "https://x.com/sirwinsalot8/status/2136382632443224257",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136381663521452349",
+      "handle": "fengxingfa",
+      "at": "Dec 25, 2026, 12:40 AM PT",
+      "snippet": "Chinese-language comparison of poverty and rice prices.",
+      "url": "https://x.com/fengxingfa/status/2136381663521452349",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136381612409401729",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:40 AM PT",
+      "snippet": "Posts a yearly reminder, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2136381612409401729",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136380388192719208",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:35 AM PT",
+      "snippet": "Threatens violence and theft.",
+      "url": "https://x.com/sirwinsalot8/status/2136380388192719208",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136380133736845644",
+      "handle": "sirwinsalot8",
+      "at": "Dec 25, 2026, 12:34 AM PT",
+      "snippet": "Uses a racial slur in a dismissive reply.",
+      "url": "https://x.com/sirwinsalot8/status/2136380133736845644",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136377209430646911",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 12:23 AM PT",
+      "snippet": "Complains about Arabs in Indonesia.",
+      "url": "https://x.com/DaoistFart/status/2136377209430646911",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136375983393632434",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 12:18 AM PT",
+      "snippet": "Says AI robots should have taken certain jobs.",
+      "url": "https://x.com/VenVonahbl/status/2136375983393632434",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136375401995989046",
+      "handle": "DaoistFart",
+      "at": "Dec 25, 2026, 12:16 AM PT",
+      "snippet": "Says China should tear down European buildings.",
+      "url": "https://x.com/DaoistFart/status/2136375401995989046",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136375158965457342",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 12:15 AM PT",
+      "snippet": "Calls for Indian drivers to be shot, using sanitation insults.",
+      "url": "https://x.com/_zarda/status/2136375158965457342",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136374427667554457",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 12:12 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/zotbea/status/2136374427667554457",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136374114118173004",
+      "handle": "zotbea",
+      "at": "Dec 25, 2026, 12:10 AM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/zotbea/status/2136374114118173004",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136373416701911338",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 12:08 AM PT",
+      "snippet": "Warns about an Indian man and tells Albanians to keep such people out.",
+      "url": "https://x.com/_zarda/status/2136373416701911338",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136372048222159336",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 12:02 AM PT",
+      "snippet": "Dismisses Indian fans as bots.",
+      "url": "https://x.com/VenVonahbl/status/2136372048222159336",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136372023609950253",
+      "handle": "VenVonahbl",
+      "at": "Dec 25, 2026, 12:02 AM PT",
+      "snippet": "Dismisses Indian fans as bots.",
+      "url": "https://x.com/VenVonahbl/status/2136372023609950253",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136371642679058905",
+      "handle": "_zarda",
+      "at": "Dec 25, 2026, 12:01 AM PT",
+      "snippet": "Generalizes that Indians are bad drivers who run people over.",
+      "url": "https://x.com/_zarda/status/2136371642679058905",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136370845941633221",
+      "handle": "zotbea",
+      "at": "Dec 24, 2026, 11:57 PM PT",
+      "snippet": "Chinese-language reply saying something can be used.",
+      "url": "https://x.com/zotbea/status/2136370845941633221",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136370399353114996",
+      "handle": "zotbea",
+      "at": "Dec 24, 2026, 11:56 PM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/zotbea/status/2136370399353114996",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136369555580850483",
+      "handle": "zotbea",
+      "at": "Dec 24, 2026, 11:52 PM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/zotbea/status/2136369555580850483",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136369532503785598",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 11:52 PM PT",
+      "snippet": "Says Japan is seeing a large influx of Indians and Pakistanis.",
+      "url": "https://x.com/_zarda/status/2136369532503785598",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136367983819923840",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 11:46 PM PT",
+      "snippet": "Tells someone to go back to India.",
+      "url": "https://x.com/_zarda/status/2136367983819923840",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136367749697843684",
+      "handle": "fengxingfa",
+      "at": "Dec 24, 2026, 11:45 PM PT",
+      "snippet": "Chinese-language reply using a racial slur.",
+      "url": "https://x.com/fengxingfa/status/2136367749697843684",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136366966323728803",
+      "handle": "_zarda",
+      "at": "Dec 24, 2026, 11:42 PM PT",
+      "snippet": "Says Indians who bring ethnic rivalries abroad should be deported or kill each other.",
+      "url": "https://x.com/_zarda/status/2136366966323728803",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136366622189473892",
+      "handle": "DislocatedTaco",
+      "at": "Dec 24, 2026, 11:41 PM PT",
+      "snippet": "Says violence against a man's wife is not acceptable.",
+      "url": "https://x.com/DislocatedTaco/status/2136366622189473892",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136364673796911505",
+      "handle": "DislocatedTaco",
+      "at": "Dec 24, 2026, 11:33 PM PT",
+      "snippet": "Short encouraging reply.",
+      "url": "https://x.com/DislocatedTaco/status/2136364673796911505",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136363542332772863",
+      "handle": "hottea2026",
+      "at": "Dec 24, 2026, 11:28 PM PT",
+      "snippet": "Uses an anti-Indian slur in a reply.",
+      "url": "https://x.com/hottea2026/status/2136363542332772863",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136361757383831843",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 11:21 PM PT",
+      "snippet": "Says a group tried to invade India.",
+      "url": "https://x.com/Copeharder999/status/2136361757383831843",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136361373496176876",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 11:20 PM PT",
+      "snippet": "Insults a senator.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136361373496176876",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136360660640616658",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 11:17 PM PT",
+      "snippet": "Uses antisemitic and homophobic slurs.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136360660640616658",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136360381316841957",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 11:16 PM PT",
+      "snippet": "Says they are Muslim Americans.",
+      "url": "https://x.com/Copeharder999/status/2136360381316841957",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359912133562660",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 11:14 PM PT",
+      "snippet": "Short reply with media.",
+      "url": "https://x.com/Copeharder999/status/2136359912133562660",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359902008516773",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 11:14 PM PT",
+      "snippet": "Sarcastic reply about prevented crimes.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136359902008516773",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359732965417150",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 11:13 PM PT",
+      "snippet": "Calls a nation weak and poor.",
+      "url": "https://x.com/Copeharder999/status/2136359732965417150",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359674022936826",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 11:13 PM PT",
+      "snippet": "Insults a former president.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136359674022936826",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359530296750211",
+      "handle": "DislocatedTaco",
+      "at": "Dec 24, 2026, 11:12 PM PT",
+      "snippet": "Insults a woman's prospects in relationships.",
+      "url": "https://x.com/DislocatedTaco/status/2136359530296750211",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136359128322986488",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 11:11 PM PT",
+      "snippet": "Short reply saying beast mode.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136359128322986488",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136358859472310339",
+      "handle": "fengxingfa",
+      "at": "Dec 24, 2026, 11:10 PM PT",
+      "snippet": "Laughing reply.",
+      "url": "https://x.com/fengxingfa/status/2136358859472310339",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136357618436440412",
+      "handle": "fengxingfa",
+      "at": "Dec 24, 2026, 11:05 PM PT",
+      "snippet": "Chinese-language post calling white people race traitors and using a racial slur.",
+      "url": "https://x.com/fengxingfa/status/2136357618436440412",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136356177047064983",
+      "handle": "fengxingfa",
+      "at": "Dec 24, 2026, 10:59 PM PT",
+      "snippet": "Chinese-language reply calling someone the dirtiest people on earth.",
+      "url": "https://x.com/fengxingfa/status/2136356177047064983",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136356146038677990",
+      "handle": "fokker1138",
+      "at": "Dec 24, 2026, 10:59 PM PT",
+      "snippet": "Media-only reply on the source NY Post thread.",
+      "url": "https://x.com/fokker1138/status/2136356146038677990",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136355036724912526",
+      "handle": "rafin478",
+      "at": "Dec 24, 2026, 10:55 PM PT",
+      "snippet": "Media-only reply.",
+      "url": "https://x.com/rafin478/status/2136355036724912526",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136351465904210276",
+      "handle": "rafin478",
+      "at": "Dec 24, 2026, 10:40 PM PT",
+      "snippet": "Bengali-language insult.",
+      "url": "https://x.com/rafin478/status/2136351465904210276",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136350846418088100",
+      "handle": "HustleRoch69878",
+      "at": "Dec 24, 2026, 10:38 PM PT",
+      "snippet": "Complains about a game's character design.",
+      "url": "https://x.com/HustleRoch69878/status/2136350846418088100",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136349579721502792",
+      "handle": "DislocatedTaco",
+      "at": "Dec 24, 2026, 10:33 PM PT",
+      "snippet": "Asks whether something is true.",
+      "url": "https://x.com/DislocatedTaco/status/2136349579721502792",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136347859972960499",
+      "handle": "DaxterNgrH8r",
+      "at": "Dec 24, 2026, 10:26 PM PT",
+      "snippet": "Uses racial slurs and calls a group parasites.",
+      "url": "https://x.com/DaxterNgrH8r/status/2136347859972960499",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136347769719923161",
+      "handle": "DislocatedTaco",
+      "at": "Dec 24, 2026, 10:26 PM PT",
+      "snippet": "Joke about a celebrity.",
+      "url": "https://x.com/DislocatedTaco/status/2136347769719923161",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136346325050659309",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 10:20 PM PT",
+      "snippet": "Questions why Chinese people emigrate if China is great.",
+      "url": "https://x.com/Copeharder999/status/2136346325050659309",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136346182880551363",
+      "handle": "rafin478",
+      "at": "Dec 24, 2026, 10:19 PM PT",
+      "snippet": "Insults another user as unserious.",
+      "url": "https://x.com/rafin478/status/2136346182880551363",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136341225628414335",
+      "handle": "rafin478",
+      "at": "Dec 24, 2026, 10:00 PM PT",
+      "snippet": "Bengali-language reply.",
+      "url": "https://x.com/rafin478/status/2136341225628414335",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136340879359287578",
+      "handle": "Copeharder999",
+      "at": "Dec 24, 2026, 9:58 PM PT",
+      "snippet": "Mocks Ethiopia over electricity and toilets.",
+      "url": "https://x.com/Copeharder999/status/2136340879359287578",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136338596118544808",
+      "handle": "Michael32240952",
+      "at": "Dec 24, 2026, 9:49 PM PT",
+      "snippet": "Complains about an AI product.",
+      "url": "https://x.com/Michael32240952/status/2136338596118544808",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136334978904711675",
+      "handle": "hfj810375",
+      "at": "Dec 24, 2026, 9:35 PM PT",
+      "snippet": "Identifies someone as Hindu and uses a sanitation insult.",
+      "url": "https://x.com/hfj810375/status/2136334978904711675",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136334912567509198",
+      "handle": "fengxingfa",
+      "at": "Dec 24, 2026, 9:35 PM PT",
+      "snippet": "Chinese-language reply using a racial slur.",
+      "url": "https://x.com/fengxingfa/status/2136334912567509198",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136334877452898706",
+      "handle": "fokker1138",
+      "at": "Dec 24, 2026, 9:35 PM PT",
+      "snippet": "Joke about a video.",
+      "url": "https://x.com/fokker1138/status/2136334877452898706",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136334573697192411",
+      "handle": "hfj810375",
+      "at": "Dec 24, 2026, 9:33 PM PT",
+      "snippet": "Uses sanitation insults aimed at Indians.",
+      "url": "https://x.com/hfj810375/status/2136334573697192411",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2136334420986692032",
+      "handle": "hottea2026",
+      "at": "Dec 24, 2026, 9:33 PM PT",
+      "snippet": "Comments on a show getting a second season.",
+      "url": "https://x.com/hottea2026/status/2136334420986692032",
+      "continuingAntiIndian": false
+    },
     {
       "id": "2136254929043935395",
       "handle": "sirwinsalot8",

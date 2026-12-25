@@ -2,13 +2,14 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 25, 2026, 1:45 PM PT",
+    "lastChecked": "Dec 25, 2026, 2:05 PM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
     "repostsObserved": 453,
     "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself.",
-    "profileDataChecked": "Dec 25, 2026, 1:50 PM PT"
+    "profileDataChecked": "Dec 25, 2026, 1:50 PM PT",
+    "locationSourceNote": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback."
   },
   "severeAccounts": [
     {
@@ -40,7 +41,9 @@
         "following": 164,
         "posts": 1505,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -78,7 +81,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -86,7 +89,9 @@
           "2136537130411450552"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "DonFuture666",
@@ -111,7 +116,9 @@
         "following": 560,
         "posts": 764,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -177,7 +184,9 @@
           "2135684540408717468"
         ],
         "note": "Three sampled replies were cricket banter aimed at Pakistani players and were not counted."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "chainspectr89",
@@ -208,7 +217,9 @@
         "following": 2921,
         "posts": 1926,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -240,13 +251,15 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Chudlychud",
@@ -277,7 +290,9 @@
         "following": 84,
         "posts": 2978,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -313,13 +328,15 @@
       "hateFocus": {
         "sampledPosts": 24,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 21, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "HanyuDaze_707",
@@ -350,7 +367,9 @@
         "following": 444,
         "posts": 19756,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -386,13 +405,15 @@
       "hateFocus": {
         "sampledPosts": 6,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": "Only 6 authored posts were returned in the recent timeline."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "McTrilliams4",
@@ -423,7 +444,9 @@
         "following": 171,
         "posts": 1828,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -461,7 +484,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 2,
-        "antiIndiaPct": 8.0,
+        "antiIndiaPct": 8,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -470,7 +493,9 @@
           "2136108163816694035"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "fokker1138",
@@ -501,7 +526,9 @@
         "following": 338,
         "posts": 15989,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -533,13 +560,15 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "5epkinD",
@@ -564,7 +593,9 @@
         "following": 214,
         "posts": 3756,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -612,7 +643,9 @@
           "2135822510524624920"
         ],
         "note": "Includes one reply endorsing alleged racist remarks about Indian people as telling 'the truth', and one reply celebrating the death of an Indian person."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "waduhek241",
@@ -643,7 +676,9 @@
         "following": 3,
         "posts": 615,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -688,7 +723,9 @@
           "2133146097405047186"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "JohnHaha9999",
@@ -711,7 +748,9 @@
         "followers": null,
         "following": null,
         "posts": null,
-        "protected": null
+        "protected": null,
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "suspended",
@@ -746,7 +785,9 @@
         "sampleTo": null,
         "countedPostIds": [],
         "note": "Timeline unavailable because the account is suspended."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "murasaki291096",
@@ -777,7 +818,9 @@
         "following": 160,
         "posts": 965,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -813,7 +856,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 5,
-        "antiIndiaPct": 20.0,
+        "antiIndiaPct": 20,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 21, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -825,7 +868,9 @@
           "2136124056378442102"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "zholj2",
@@ -854,7 +899,9 @@
         "followers": null,
         "following": null,
         "posts": null,
-        "protected": null
+        "protected": null,
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "suspended",
@@ -889,7 +936,9 @@
         "sampleTo": null,
         "countedPostIds": [],
         "note": "Timeline unavailable because the account is suspended."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "alex3473437",
@@ -920,7 +969,9 @@
         "following": 4,
         "posts": 688,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -958,7 +1009,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 15,
-        "antiIndiaPct": 60.0,
+        "antiIndiaPct": 60,
         "hateFocusLabel": "Mostly Anti-India Hate",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -980,7 +1031,9 @@
           "2136247024421077126"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "arsenalhenryj",
@@ -1005,7 +1058,9 @@
         "following": 38,
         "posts": 7222,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1037,7 +1092,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 4,
-        "antiIndiaPct": 16.0,
+        "antiIndiaPct": 16,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Nov 25, 2026",
         "sampleTo": "Dec 24, 2026",
@@ -1048,7 +1103,9 @@
           "2125828151888814431"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Pr98316267",
@@ -1079,7 +1136,9 @@
         "following": 27,
         "posts": 1625,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1115,7 +1174,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 10,
-        "antiIndiaPct": 40.0,
+        "antiIndiaPct": 40,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1132,7 +1191,9 @@
           "2136079374038536428"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Copeharder999",
@@ -1163,7 +1224,9 @@
         "following": 23,
         "posts": 342,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1201,13 +1264,15 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 21, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": "Recent sample is mostly hostile toward Pakistan, Brazil and other countries, and includes posts defending India; none of the 25 sampled posts was anti-India."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "FidelTrudoh",
@@ -1232,7 +1297,9 @@
         "following": 34,
         "posts": 1187,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -1268,7 +1335,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 7,
-        "antiIndiaPct": 28.0,
+        "antiIndiaPct": 28,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 18, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1282,7 +1349,9 @@
           "2135119856265773559"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "VenVonahbl",
@@ -1313,7 +1382,9 @@
         "following": 3,
         "posts": 1045,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1351,7 +1422,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 8,
-        "antiIndiaPct": 32.0,
+        "antiIndiaPct": 32,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1366,7 +1437,9 @@
           "2136303193432936808"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "DislocatedTaco",
@@ -1397,7 +1470,9 @@
         "following": 855,
         "posts": 47536,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -1429,7 +1504,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1437,7 +1512,9 @@
           "2136109221670523192"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "AngryFrogsWar",
@@ -1468,7 +1545,9 @@
         "following": 475,
         "posts": 1313,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -1504,7 +1583,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 8,
-        "antiIndiaPct": 32.0,
+        "antiIndiaPct": 32,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1519,7 +1598,9 @@
           "2136202384334315724"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "HustleRoch69878",
@@ -1550,7 +1631,9 @@
         "following": 35,
         "posts": 7487,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1582,13 +1665,15 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 25, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Mr_ZerooGG",
@@ -1619,7 +1704,9 @@
         "following": 750,
         "posts": 14251,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -1651,7 +1738,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 16,
-        "antiIndiaPct": 64.0,
+        "antiIndiaPct": 64,
         "hateFocusLabel": "Mostly Anti-India Hate",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 24, 2026",
@@ -1674,7 +1761,9 @@
           "2136148355361526087"
         ],
         "note": "12 of the counted posts repeat the same anti-Indian copypasta; 4 more are mocking replies ('saar', a stereotyped name, a scam accusation) in the same exchange with Indian users. Short fragments of a split sentence were not counted."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "FoundingSpirit0",
@@ -1705,7 +1794,9 @@
         "following": 1,
         "posts": 325,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1741,7 +1832,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1749,7 +1840,9 @@
           "2136102636005081497"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "rafin478",
@@ -1780,7 +1873,9 @@
         "following": 79,
         "posts": 5175,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1816,7 +1911,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 3,
-        "antiIndiaPct": 12.0,
+        "antiIndiaPct": 12,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1826,7 +1921,9 @@
           "2135997494559670291"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "roxen2389762190",
@@ -1857,7 +1954,9 @@
         "following": 667,
         "posts": 128782,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -1889,13 +1988,15 @@
       "hateFocus": {
         "sampledPosts": 1,
         "antiIndiaPosts": 0,
-        "antiIndiaPct": 0.0,
+        "antiIndiaPct": 0,
         "hateFocusLabel": "Limited sample",
         "sampleFrom": "Dec 25, 2026",
         "sampleTo": "Dec 25, 2026",
         "countedPostIds": [],
         "note": "Only 1 authored post in the recent timeline; the other 24 recent items were reposts, which were excluded."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "imkokeshi07",
@@ -1926,7 +2027,9 @@
         "following": 50,
         "posts": 258,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -1962,7 +2065,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 6,
-        "antiIndiaPct": 24.0,
+        "antiIndiaPct": 24,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 21, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -1975,7 +2078,9 @@
           "2135394686605119546"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "hottea2026",
@@ -2006,7 +2111,9 @@
         "following": 11,
         "posts": 4304,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2044,7 +2151,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 5,
-        "antiIndiaPct": 20.0,
+        "antiIndiaPct": 20,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2056,7 +2163,9 @@
           "2136101708237344854"
         ],
         "note": "Includes one reply endorsing alleged racist remarks about Indian people."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Boppity_Bop_",
@@ -2087,7 +2196,9 @@
         "following": 70,
         "posts": 4780,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2119,7 +2230,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 24, 2026",
@@ -2127,7 +2238,9 @@
           "2136128006485868668"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "17Pistonbolt",
@@ -2152,7 +2265,9 @@
         "following": 32,
         "posts": 378,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2188,7 +2303,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 3,
-        "antiIndiaPct": 12.0,
+        "antiIndiaPct": 12,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Nov 15, 2026",
         "sampleTo": "Dec 24, 2026",
@@ -2198,7 +2313,9 @@
           "2133899051456487535"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "BizDevGrow",
@@ -2229,7 +2346,9 @@
         "following": 80,
         "posts": 4613,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -2237,8 +2356,8 @@
         "display": "Texas",
         "label": "Texas, USA",
         "country": "United States",
-        "lat": 31.0,
-        "lng": -99.0
+        "lat": 31,
+        "lng": -99
       },
       "accountAge": {
         "createdAt": "2025-08-27T19:40:08.000Z",
@@ -2261,7 +2380,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 6,
-        "antiIndiaPct": 24.0,
+        "antiIndiaPct": 24,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2274,7 +2393,9 @@
           "2136193044554875032"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "_zarda",
@@ -2305,7 +2426,9 @@
         "following": 92,
         "posts": 13285,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -2337,7 +2460,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 14,
-        "antiIndiaPct": 56.0,
+        "antiIndiaPct": 56,
         "hateFocusLabel": "Mostly Anti-India Hate",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2358,7 +2481,9 @@
           "2136207194693742609"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "sleepiestneet",
@@ -2389,7 +2514,9 @@
         "following": 5,
         "posts": 121,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "non_geographic",
@@ -2429,7 +2556,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 25, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2437,7 +2564,9 @@
           "2136572211180003667"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "DaoistFart",
@@ -2468,7 +2597,9 @@
         "following": 34,
         "posts": 216,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2506,7 +2637,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 4,
-        "antiIndiaPct": 16.0,
+        "antiIndiaPct": 16,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 20, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2517,7 +2648,9 @@
           "2135568013424464246"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "sirwinsalot8",
@@ -2548,7 +2681,9 @@
         "following": 67,
         "posts": 33886,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -2580,7 +2715,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 3,
-        "antiIndiaPct": 12.0,
+        "antiIndiaPct": 12,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2590,7 +2725,9 @@
           "2136382827201450062"
         ],
         "note": "Includes one reply endorsing alleged racist remarks about Indian people."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "alekafund",
@@ -2615,7 +2752,9 @@
         "following": 533,
         "posts": 1104,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2647,7 +2786,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 3,
-        "antiIndiaPct": 12.0,
+        "antiIndiaPct": 12,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 15, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2657,7 +2796,9 @@
           "2135878534631465102"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "nick_alldag",
@@ -2688,7 +2829,9 @@
         "following": 810,
         "posts": 16087,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2720,7 +2863,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 2,
-        "antiIndiaPct": 8.0,
+        "antiIndiaPct": 8,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2729,7 +2872,9 @@
           "2136234452774985800"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "fengxingfa",
@@ -2760,7 +2905,9 @@
         "following": 226,
         "posts": 1076,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2798,7 +2945,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 4,
-        "antiIndiaPct": 16.0,
+        "antiIndiaPct": 16,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2809,7 +2956,9 @@
           "2136173664064446853"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "zotbea",
@@ -2840,7 +2989,9 @@
         "following": 238,
         "posts": 1068,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2878,7 +3029,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 2,
-        "antiIndiaPct": 8.0,
+        "antiIndiaPct": 8,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 24, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2887,7 +3038,9 @@
           "2136150060291502184"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Michael32240952",
@@ -2918,7 +3071,9 @@
         "following": 127,
         "posts": 3483,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -2950,7 +3105,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 2,
-        "antiIndiaPct": 8.0,
+        "antiIndiaPct": 8,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 22, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -2959,7 +3114,9 @@
           "2135789998326620382"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "FVNightlock",
@@ -2990,7 +3147,9 @@
         "following": 268,
         "posts": 7443,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -3022,7 +3181,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 1,
-        "antiIndiaPct": 4.0,
+        "antiIndiaPct": 4,
         "hateFocusLabel": "Isolated / Low Share",
         "sampleFrom": "Dec 19, 2026",
         "sampleTo": "Dec 24, 2026",
@@ -3030,7 +3189,9 @@
           "2136087426473050401"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "JoeBran77444517",
@@ -3061,7 +3222,9 @@
         "following": 85,
         "posts": 6582,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -3093,7 +3256,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 3,
-        "antiIndiaPct": 12.0,
+        "antiIndiaPct": 12,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 25, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -3103,7 +3266,9 @@
           "2136462814361301260"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Devvgjha",
@@ -3134,7 +3299,9 @@
         "following": 2365,
         "posts": 2408,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -3166,7 +3333,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 11,
-        "antiIndiaPct": 44.0,
+        "antiIndiaPct": 44,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -3184,7 +3351,9 @@
           "2135972912775700540"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "hfj810375",
@@ -3215,7 +3384,9 @@
         "following": 60,
         "posts": 3666,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "mappable",
@@ -3267,7 +3438,9 @@
           "2126755236815794180"
         ],
         "note": "Only 13 authored posts were returned in the recent timeline."
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "OShajib27289",
@@ -3298,7 +3471,9 @@
         "following": 497,
         "posts": 2019,
         "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "accountBasedIn": null,
+        "connectedFrom": null
       },
       "locationInfo": {
         "category": "unlisted",
@@ -3334,7 +3509,7 @@
       "hateFocus": {
         "sampledPosts": 25,
         "antiIndiaPosts": 6,
-        "antiIndiaPct": 24.0,
+        "antiIndiaPct": 24,
         "hateFocusLabel": "Mixed / Recurring",
         "sampleFrom": "Dec 23, 2026",
         "sampleTo": "Dec 25, 2026",
@@ -3347,7 +3522,9 @@
           "2135953026791907524"
         ],
         "note": null
-      }
+      },
+      "accountBasedIn": null,
+      "connectedFrom": null
     }
   ],
   "subsequentActivity": [
@@ -5656,7 +5833,9 @@
       "policy": "Borderline / Hateful Conduct",
       "summary": "Endorsed @murasaki291096's abuse with an obscene gesture at the Indian flag while mentioning you.",
       "replyUrl": "https://x.com/KidKobun/status/2136161238719844518",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "jayet_normomom",
@@ -5665,7 +5844,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Replied to your list request blaming 'typical behaviour of Indians' abroad; also posted '1 imported loser'.",
       "replyUrl": "https://x.com/jayet_normomom/status/2136198838952366304",
-      "extraReplyUrl": "https://x.com/jayet_normomom/status/2136199070578585892"
+      "extraReplyUrl": "https://x.com/jayet_normomom/status/2136199070578585892",
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Jsmful",
@@ -5674,7 +5855,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Replied to you: 'Everyone hates Indians. Everyone.'",
       "replyUrl": "https://x.com/Jsmful/status/2136193731527065878",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "BilltheChud",
@@ -5683,7 +5866,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Replied to you claiming 'mentally ill' and 'Indian' are redundant.",
       "replyUrl": "https://x.com/BilltheChud/status/2136191802839552078",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "MarvinFTL",
@@ -5692,7 +5877,9 @@
       "policy": "Mocking / Stereotyping",
       "summary": "Replied to you mocking with 'saar' stereotype.",
       "replyUrl": "https://x.com/MarvinFTL/status/2136143918232457234",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "orc_wiper",
@@ -5701,7 +5888,9 @@
       "policy": "Stereotyping",
       "summary": "Posts 'They call him curry-fury.'",
       "replyUrl": "https://x.com/orc_wiper/status/2136276516178739528",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "renz88x1",
@@ -5710,7 +5899,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Asks 'Why's it always blacks or Indians?'",
       "replyUrl": "https://x.com/renz88x1/status/2136275564503892102",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "occidentanth",
@@ -5719,7 +5910,9 @@
       "policy": "Mocking / Stereotyping",
       "summary": "Mocks Indians 'trying to reincarnate as anything but Indian'.",
       "replyUrl": "https://x.com/occidentanth/status/2136274238478925847",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "SteveTygo",
@@ -5728,7 +5921,9 @@
       "policy": "Stereotyping",
       "summary": "Asks NY Post if it likes 'the smell of India'.",
       "replyUrl": "https://x.com/SteveTygo/status/2136252123998544326",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "sixsevenabuser",
@@ -5737,7 +5932,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Writes 'Indians should be banned.'",
       "replyUrl": "https://x.com/sixsevenabuser/status/2136238717635568069",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "kronika_2008",
@@ -5746,7 +5943,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says no country should import Indians.",
       "replyUrl": "https://x.com/kronika_2008/status/2136231989405749601",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "exJumon",
@@ -5755,7 +5954,9 @@
       "policy": "Stereotyping",
       "summary": "Mocks Indian driving with a derogatory emoji.",
       "replyUrl": "https://x.com/exJumon/status/2136210010371706993",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "afreenfacts",
@@ -5764,7 +5965,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says Indian drivers should be banned in Canada.",
       "replyUrl": "https://x.com/afreenfacts/status/2136186925312868831",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "ArsalinoF",
@@ -5773,7 +5976,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says Hindu Indians should never be allowed to drive.",
       "replyUrl": "https://x.com/ArsalinoF/status/2136166531147166190",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "r3yu111",
@@ -5782,7 +5987,9 @@
       "policy": "Hostility",
       "summary": "Writes 'Can't wait for AI to replace all these Indians.'",
       "replyUrl": "https://x.com/r3yu111/status/2136163660993032354",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Ambreendbibi",
@@ -5791,7 +5998,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Writes 'Indian drivers should be banned.'",
       "replyUrl": "https://x.com/Ambreendbibi/status/2136159185385763231",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Fhalei",
@@ -5800,7 +6009,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'Always Indian.'",
       "replyUrl": "https://x.com/Fhalei/status/2136156722599190793",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "phogmelter",
@@ -5809,7 +6020,9 @@
       "policy": "Stereotyping",
       "summary": "Calls Indian bus drivers in Kuala Lumpur psychopaths.",
       "replyUrl": "https://x.com/phogmelter/status/2136154765541466432",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "David86612093",
@@ -5818,7 +6031,9 @@
       "policy": "Stereotyping",
       "summary": "Generalizes Indians as horrible drivers.",
       "replyUrl": "https://x.com/David86612093/status/2136144547151560898",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "celtoidRN",
@@ -5827,7 +6042,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Calls India 'the rape capital of the world' (2 replies).",
       "replyUrl": "https://x.com/celtoidRN/status/2136142611631231332",
-      "extraReplyUrl": "https://x.com/celtoidRN/status/2136223503510806744"
+      "extraReplyUrl": "https://x.com/celtoidRN/status/2136223503510806744",
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "bodeaniex",
@@ -5836,7 +6053,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'An Indian doing Indian things.'",
       "replyUrl": "https://x.com/bodeaniex/status/2136141909341184099",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "DefofFailure",
@@ -5845,7 +6064,9 @@
       "policy": "Stereotyping",
       "summary": "Claims Indians in the comments only care about 'preserving izzat'.",
       "replyUrl": "https://x.com/DefofFailure/status/2136136194320666900",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "ChattyNate49521",
@@ -5854,7 +6075,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'Normal Indian driving behavior.'",
       "replyUrl": "https://x.com/ChattyNate49521/status/2136132770762285530",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "tbsV3noobzbedol",
@@ -5863,7 +6086,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'Indians again.'",
       "replyUrl": "https://x.com/tbsV3noobzbedol/status/2136117144341594402",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Davethedoveusa",
@@ -5872,7 +6097,9 @@
       "policy": "Hostility",
       "summary": "Calls Indians 'a migraine for the world'.",
       "replyUrl": "https://x.com/Davethedoveusa/status/2136109449240870970",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "HKYNGTBWY",
@@ -5881,7 +6108,9 @@
       "policy": "Mocking / Dehumanizing",
       "summary": "Mocks the driver reincarnating as an insect.",
       "replyUrl": "https://x.com/HKYNGTBWY/status/2136097414977069253",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Bruhgger1",
@@ -5890,7 +6119,9 @@
       "policy": "Stereotyping",
       "summary": "Asks if Christmas makes 'brown people blow a fuse'.",
       "replyUrl": "https://x.com/Bruhgger1/status/2136094266501791759",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "terrillchavez48",
@@ -5899,7 +6130,9 @@
       "policy": "Harassment / Insult",
       "summary": "Calls another user an 'indian cuckold'.",
       "replyUrl": "https://x.com/terrillchavez48/status/2136092669759934847",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "raycalio",
@@ -5908,7 +6141,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'What's with Indians and crashing out during Christmas.'",
       "replyUrl": "https://x.com/raycalio/status/2136087169630716409",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "brodon_bikepack",
@@ -5917,7 +6152,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'Indian again and again.'",
       "replyUrl": "https://x.com/brodon_bikepack/status/2136084952869458236",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Your442681",
@@ -5926,7 +6163,9 @@
       "policy": "Hostility",
       "summary": "Posts profane frustration targeting Indians ('Indian again?').",
       "replyUrl": "https://x.com/Your442681/status/2136081369612845339",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Gotthar84907670",
@@ -5935,7 +6174,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says Indians should be banned from travelling and mocks host countries with a Ganges comparison.",
       "replyUrl": "https://x.com/Gotthar84907670/status/2136058123748053490",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "dark_garbaggio",
@@ -5944,7 +6185,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says Indians should be banned from driving trucks outside India.",
       "replyUrl": "https://x.com/dark_garbaggio/status/2136050972891697293",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "IX_Division",
@@ -5953,7 +6196,9 @@
       "policy": "Mocking / Stereotyping",
       "summary": "Mocks Indians with 'saar' stereotypes.",
       "replyUrl": "https://x.com/IX_Division/status/2136207023838785839",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "iodineisthecure",
@@ -5962,7 +6207,9 @@
       "policy": "Mocking / Stereotyping",
       "summary": "Mocks Indian accents with 'DO NOT REDEEM SAAAAAAR' (2 replies).",
       "replyUrl": "https://x.com/iodineisthecure/status/2136167249723748498",
-      "extraReplyUrl": "https://x.com/iodineisthecure/status/2136167228454457511"
+      "extraReplyUrl": "https://x.com/iodineisthecure/status/2136167228454457511",
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "BeedleB",
@@ -5971,7 +6218,9 @@
       "policy": "Mocking / Stereotyping",
       "summary": "Mocks Indian accents over the shooting ('Saar Saar... no shooty-shooty').",
       "replyUrl": "https://x.com/BeedleB/status/2136050624416657828",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "greentrader4",
@@ -5980,7 +6229,9 @@
       "policy": "Xenophobic hostility",
       "summary": "Blames allowing 'stupid useless immigrants'.",
       "replyUrl": "https://x.com/greentrader4/status/2136264915317047463",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Alan__Wins",
@@ -5989,7 +6240,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Writes 'Import from India, become India.'",
       "replyUrl": "https://x.com/Alan__Wins/status/2136149917882110403",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "kingofusa1st1",
@@ -5998,7 +6251,9 @@
       "policy": "Stereotyping",
       "summary": "Claims Indian men commit crimes everywhere.",
       "replyUrl": "https://x.com/kingofusa1st1/status/2136118961171562554",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "blues_essence",
@@ -6007,7 +6262,9 @@
       "policy": "Stereotyping",
       "summary": "Posts sarcastic remark about Indian drivers being 'world famous'.",
       "replyUrl": "https://x.com/blues_essence/status/2136154471315185868",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Viper19863",
@@ -6016,7 +6273,9 @@
       "policy": "Hostility",
       "summary": "Tells the UK, Canada, and US 'that's how you discipline Indians'.",
       "replyUrl": "https://x.com/Viper19863/status/2136049047018598717",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "SharpBlobeo",
@@ -6025,7 +6284,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says to ban Indian drivers even in India, with a mocking jab.",
       "replyUrl": "https://x.com/SharpBlobeo/status/2136064230843646201",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "complaint21396",
@@ -6034,7 +6295,9 @@
       "policy": "Religious/national hostility",
       "summary": "Writes 'Hindu terrorist shot dead.'",
       "replyUrl": "https://x.com/complaint21396/status/2136038396045017313",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "KaliRandipy3yx",
@@ -6043,7 +6306,9 @@
       "policy": "Religious/national hostility",
       "summary": "Writes 'One Less Bhagwa Hindu Supporter.'",
       "replyUrl": "https://x.com/KaliRandipy3yx/status/2136046060992876622",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "ThreadLock123",
@@ -6052,7 +6317,9 @@
       "policy": "Religious/national hostility",
       "summary": "Alleges links to 'Indian hindutva terrorism'.",
       "replyUrl": "https://x.com/ThreadLock123/status/2136155804676108609",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "keeramakoora",
@@ -6061,7 +6328,9 @@
       "policy": "National hostility",
       "summary": "Calls India a rogue state exporting terrorists.",
       "replyUrl": "https://x.com/keeramakoora/status/2136055217477017658",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Bdolfshitler88",
@@ -6070,7 +6339,9 @@
       "policy": "Religious/national hostility",
       "summary": "Writes 'Hindu terrorism.'",
       "replyUrl": "https://x.com/Bdolfshitler88/status/2136061835111448882",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "calvinle",
@@ -6079,7 +6350,9 @@
       "policy": "Exclusionary hostility",
       "summary": "Says Indians are about to be region-blocked from East and Southeast Asia.",
       "replyUrl": "https://x.com/calvinle/status/2136120187984236657",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "xlyxth",
@@ -6088,7 +6361,9 @@
       "policy": "Hostility / Insult",
       "summary": "Tells an Indian user it's normal 'for the shit hole you are in'.",
       "replyUrl": "https://x.com/xlyxth/status/2136128093311946849",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Sogtasticsog",
@@ -6097,7 +6372,9 @@
       "policy": "Hostility / Stereotyping",
       "summary": "Claims India has a bigger 'pedo problem'.",
       "replyUrl": "https://x.com/Sogtasticsog/status/2136218172751597637",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     },
     {
       "handle": "Jojojosh2000000",
@@ -6106,7 +6383,9 @@
       "policy": "Stereotyping",
       "summary": "Writes 'Indians every where.'",
       "replyUrl": "https://x.com/Jojojosh2000000/status/2136081193732821071",
-      "extraReplyUrl": null
+      "extraReplyUrl": null,
+      "accountBasedIn": null,
+      "connectedFrom": null
     }
   ],
   "analytics": {
@@ -6114,7 +6393,7 @@
     "profileSource": "Live X API profile lookups by numeric account ID and each account's recent authored posts (reposts excluded), fetched Dec 25, 2026 around 1:43 PM PT.",
     "locations": {
       "title": "Self-Reported X Profile Locations",
-      "caption": "Based solely on public self-reported X profile locations (unverified). Accounts with blank or non-geographic locations are shown in the breakdown.",
+      "caption": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback.",
       "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
       "counts": {
         "mappable": 8,
@@ -6185,7 +6464,8 @@
           "label": "Canada",
           "count": 1
         }
-      ]
+      ],
+      "sourceOfTruthPolicy": "Prefers X 'Account based in' / 'Connected from' when available; currently null across all accounts because X's API does not expose those fields, falling back to self-reported profile locations."
     },
     "throwaway": {
       "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
@@ -6207,5 +6487,905 @@
       },
       "mostlyCount": 5
     }
+  },
+  "outletRageBait": {
+    "meta": {
+      "outlet": "@nypost",
+      "scannedCount": 241,
+      "flaggedCount": 30,
+      "dateRangePT": "Feb 2, 2024 – Dec 24, 2026",
+      "lastScannedPT": "Dec 25, 2026, 2:05 PM PT",
+      "note": "Full-archive X API scan of @nypost India-related posts, separating sensationalized or outrage-framed posts that act as anti-India hostility magnets from routine straight-news coverage."
+    },
+    "posts": [
+      {
+        "id": "2046739098157654379",
+        "url": "https://x.com/nypost/status/2046739098157654379",
+        "at": "Apr 21, 2026, 4:53 PM PT",
+        "isoDate": "2026-04-21T23:53:22.000Z",
+        "outlet": "@nypost",
+        "headline": "Top MAGA influencer revealed to be AI created by a man in India who profited off lonely men online",
+        "category": "Scams & Fraud",
+        "likes": 15011,
+        "replies": 1418,
+        "reposts": 2950,
+        "quotes": 1317,
+        "impressions": 4126493,
+        "whyFlagged": "Sensationalized framing pairing political deception with India-based online scamming, driving 1,400+ replies and widespread anti-Indian stereotyping."
+      },
+      {
+        "id": "2049196594763891066",
+        "url": "https://x.com/nypost/status/2049196594763891066",
+        "at": "Apr 28, 2026, 11:38 AM PT",
+        "isoDate": "2026-04-28T18:38:35.000Z",
+        "outlet": "@nypost",
+        "headline": "Indian villager digs up sister's corpse and carries her to bank to withdraw $211 from her account",
+        "category": "Crime & Viral Incidents",
+        "likes": 15194,
+        "replies": 838,
+        "reposts": 3812,
+        "quotes": 806,
+        "impressions": 1552036,
+        "whyFlagged": "Shock-tabloid viral crime headline spotlighting nationality ('Indian villager') that predictably triggers dehumanizing and anti-India reply storms."
+      },
+      {
+        "id": "2062930221620162720",
+        "url": "https://x.com/nypost/status/2062930221620162720",
+        "at": "Jun 5, 2026, 9:11 AM PT",
+        "isoDate": "2026-06-05T16:11:06.000Z",
+        "outlet": "@nypost",
+        "headline": "Trump's crackdown on H-1B visa abuse sends Dallas home prices way down",
+        "category": "Immigration & Visas",
+        "likes": 13286,
+        "replies": 701,
+        "reposts": 1628,
+        "quotes": 399,
+        "impressions": 1962664,
+        "whyFlagged": "Frames H-1B visa holders (overwhelmingly Indian tech workers) as 'abuse' driving up local housing costs, generating heavy anti-Indian backlash."
+      },
+      {
+        "id": "2033612823318680049",
+        "url": "https://x.com/nypost/status/2033612823318680049",
+        "at": "Mar 16, 2026, 11:34 AM PT",
+        "isoDate": "2026-03-16T18:34:14.000Z",
+        "outlet": "@nypost",
+        "headline": "Illegal immigrants from Africa, India and China are voting in US elections — here's how they're doing it",
+        "category": "Immigration & Visas",
+        "likes": 10362,
+        "replies": 411,
+        "reposts": 4730,
+        "quotes": 483,
+        "impressions": 1005823,
+        "whyFlagged": "Inflammatory election-integrity framing singling out Indian immigrants as unlawful voters, fueling xenophobic and deportation-call replies."
+      },
+      {
+        "id": "1942973710991847740",
+        "url": "https://x.com/nypost/status/1942973710991847740",
+        "at": "Jul 9, 2025, 8:46 AM PT",
+        "isoDate": "2025-07-09T15:46:46.000Z",
+        "outlet": "@nypost",
+        "headline": "Citi employee sues after being fired for allegedly saying it was a 'nightmare' to work with Indians",
+        "category": "Culture & Stereotypes",
+        "likes": 11754,
+        "replies": 476,
+        "reposts": 795,
+        "quotes": 249,
+        "impressions": 1011127,
+        "whyFlagged": "Amplifies a sweeping workplace generalization about Indians in the headline, inviting waves of anti-Indian workplace hostility in replies."
+      },
+      {
+        "id": "2124899093021356079",
+        "url": "https://x.com/nypost/status/2124899093021356079",
+        "at": "Nov 23, 2026, 8:13 AM PT",
+        "isoDate": "2026-11-23T16:13:17.000Z",
+        "outlet": "@nypost",
+        "headline": "Kroger axes 3,000 US corporate jobs while hiring for dozens of positions in India",
+        "category": "Immigration & Visas",
+        "likes": 5567,
+        "replies": 1002,
+        "reposts": 2009,
+        "quotes": 528,
+        "impressions": 934456,
+        "whyFlagged": "Contrasts US layoffs directly against India hiring in an outrage-framed headline that drew over 1,000 replies blaming Indian workers."
+      },
+      {
+        "id": "2044052625499238898",
+        "url": "https://x.com/nypost/status/2044052625499238898",
+        "at": "Apr 14, 2026, 6:58 AM PT",
+        "isoDate": "2026-04-14T13:58:17.000Z",
+        "outlet": "@nypost",
+        "headline": "Indian passenger accused of raping woman on flight to Australia",
+        "category": "Crime & Viral Incidents",
+        "likes": 6190,
+        "replies": 727,
+        "reposts": 1732,
+        "quotes": 447,
+        "impressions": 1194746,
+        "whyFlagged": "Leads with nationality ('Indian passenger') on a sensationalized international crime story, acting as a magnet for collective anti-Indian hate."
+      },
+      {
+        "id": "2136020021461602716",
+        "url": "https://x.com/nypost/status/2136020021461602716",
+        "at": "Dec 24, 2026, 12:43 AM PT",
+        "isoDate": "2026-12-24T08:43:53.000Z",
+        "outlet": "@nypost",
+        "headline": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
+        "category": "Crime & Viral Incidents",
+        "likes": 6802,
+        "replies": 375,
+        "reposts": 829,
+        "quotes": 201,
+        "impressions": 678437,
+        "whyFlagged": "Origin thread of this audit: leading with 'Indian bus driver' drew 44 severe anti-India/anti-Hindu hate accounts and 51 additional hostile replies."
+      },
+      {
+        "id": "2095548237784449187",
+        "url": "https://x.com/nypost/status/2095548237784449187",
+        "at": "Sep 3, 2026, 9:23 AM PT",
+        "isoDate": "2026-09-03T16:23:27.000Z",
+        "outlet": "@nypost",
+        "headline": "Green Card wait for most Indian immigrants is now 179 years after tough limits",
+        "category": "Immigration & Visas",
+        "likes": 5750,
+        "replies": 490,
+        "reposts": 450,
+        "quotes": 140,
+        "impressions": 395563,
+        "whyFlagged": "Provocative framing of Indian immigration backlogs that routinely draws celebratory deportation and anti-Indian exclusion replies."
+      },
+      {
+        "id": "1982539732744573179",
+        "url": "https://x.com/nypost/status/1982539732744573179",
+        "at": "Oct 26, 2025, 1:08 PM PT",
+        "isoDate": "2025-10-26T20:08:00.000Z",
+        "outlet": "@nypost",
+        "headline": "YouTuber Tyler Oliveira branded 'racist' after filming Indian village's messy festival",
+        "category": "Culture & Stereotypes",
+        "likes": 5283,
+        "replies": 749,
+        "reposts": 419,
+        "quotes": 299,
+        "impressions": 9606303,
+        "whyFlagged": "Tabloid coverage amplifying a viral video exploiting hygiene stereotypes about India, attracting 749 replies filled with dehumanizing tropes."
+      },
+      {
+        "id": "1998172295001518280",
+        "url": "https://x.com/nypost/status/1998172295001518280",
+        "at": "Dec 8, 2025, 3:26 PM PT",
+        "isoDate": "2025-12-08T23:26:14.000Z",
+        "outlet": "@nypost",
+        "headline": "Nick Fuentes relies on Nigeria and India to fuel his online 'popularity'",
+        "category": "Politics & Policy",
+        "likes": 4508,
+        "replies": 983,
+        "reposts": 350,
+        "quotes": 147,
+        "impressions": 800406,
+        "whyFlagged": "Outrage-bait framing linking India to an extremist's online engagement, triggering nearly 1,000 replies mocking and disparaging Indians."
+      },
+      {
+        "id": "2074645285888799197",
+        "url": "https://x.com/nypost/status/2074645285888799197",
+        "at": "Jul 7, 2026, 5:02 PM PT",
+        "isoDate": "2026-07-08T00:02:35.000Z",
+        "outlet": "@nypost",
+        "headline": "Murderous Indian terror gangs used California as a cash register while trafficking guns and drugs: feds",
+        "category": "Crime & Viral Incidents",
+        "likes": 3883,
+        "replies": 271,
+        "reposts": 1092,
+        "quotes": 154,
+        "impressions": 533356,
+        "whyFlagged": "Sensationalized crime headline ('Murderous Indian terror gangs') generalizing criminal activity by nationality and sparking anti-Indian hostility."
+      },
+      {
+        "id": "1957446489011040656",
+        "url": "https://x.com/nypost/status/1957446489011040656",
+        "at": "Aug 18, 2025, 7:16 AM PT",
+        "isoDate": "2025-08-18T14:16:25.000Z",
+        "outlet": "@nypost",
+        "headline": "Illegal migrant suspect in deadly Florida crash was allowed to stay after claiming fear of returning to India",
+        "category": "Immigration & Visas",
+        "likes": 3782,
+        "replies": 422,
+        "reposts": 717,
+        "quotes": 146,
+        "impressions": 259854,
+        "whyFlagged": "Links a fatal crash directly to Indian asylum claims in outrage framing, driving 422 replies attacking Indian immigrants broadly."
+      },
+      {
+        "id": "2111021413373009967",
+        "url": "https://x.com/nypost/status/2111021413373009967",
+        "at": "Oct 16, 2026, 2:08 AM PT",
+        "isoDate": "2026-10-16T09:08:20.000Z",
+        "outlet": "@nypost",
+        "headline": "FBI returns 'Most Wanted' fraudster to US after India arrest in alleged $600K SNAP food stamp scheme",
+        "category": "Scams & Fraud",
+        "likes": 3822,
+        "replies": 157,
+        "reposts": 746,
+        "quotes": 105,
+        "impressions": 170321,
+        "whyFlagged": "Highlights welfare fraud tied to an India arrest, feeding recurring anti-Indian 'scammer' and public-benefit stereotypes."
+      },
+      {
+        "id": "1952780453301158164",
+        "url": "https://x.com/nypost/status/1952780453301158164",
+        "at": "Aug 5, 2025, 10:15 AM PT",
+        "isoDate": "2025-08-05T17:15:15.000Z",
+        "outlet": "@nypost",
+        "headline": "Major hotel chain faces backlash for allegedly outsourcing check-ins to India",
+        "category": "Immigration & Visas",
+        "likes": 3063,
+        "replies": 341,
+        "reposts": 374,
+        "quotes": 249,
+        "impressions": 2510333,
+        "whyFlagged": "Outrage framing around outsourcing customer-facing jobs to India, prompting 341 replies mocking Indian accents and workers."
+      },
+      {
+        "id": "1873080820547657802",
+        "url": "https://x.com/nypost/status/1873080820547657802",
+        "at": "Dec 28, 2024, 10:57 AM PT",
+        "isoDate": "2024-12-28T18:57:22.000Z",
+        "outlet": "@nypost",
+        "headline": "Trump supports immigration visas backed by Musk: 'I have many H-1B visas on my properties'",
+        "category": "Immigration & Visas",
+        "likes": 1485,
+        "replies": 523,
+        "reposts": 329,
+        "quotes": 388,
+        "impressions": 948942,
+        "whyFlagged": "High-heat H-1B flashpoint post (523 replies, 388 quotes) that served as a major staging ground for anti-Indian visa hostility."
+      },
+      {
+        "id": "1898796161021988984",
+        "url": "https://x.com/nypost/status/1898796161021988984",
+        "at": "Mar 9, 2025, 11:00 AM PT",
+        "isoDate": "2025-03-09T18:00:57.000Z",
+        "outlet": "@nypost",
+        "headline": "Air India flight forced to return to US over clogged toilets in 10-hour debacle",
+        "category": "Culture & Stereotypes",
+        "likes": 1833,
+        "replies": 239,
+        "reposts": 227,
+        "quotes": 195,
+        "impressions": 495313,
+        "whyFlagged": "Sensationalized sanitation story about India's flag carrier that predictably triggered waves of anti-Indian hygiene slurs in replies."
+      },
+      {
+        "id": "2079922271720706540",
+        "url": "https://x.com/nypost/status/2079922271720706540",
+        "at": "Jul 22, 2026, 6:31 AM PT",
+        "isoDate": "2026-07-22T13:31:27.000Z",
+        "outlet": "@nypost",
+        "headline": "Illegal Indian migrant with legal California driver's license in ICE custody after $3M drug bust",
+        "category": "Crime & Viral Incidents",
+        "likes": 1555,
+        "replies": 38,
+        "reposts": 511,
+        "quotes": 32,
+        "impressions": 25378,
+        "whyFlagged": "Combines 'Illegal Indian migrant' with a California license and narcotics arrest to maximize partisan and xenophobic outrage."
+      },
+      {
+        "id": "2115895443716551039",
+        "url": "https://x.com/nypost/status/2115895443716551039",
+        "at": "Oct 29, 2026, 12:55 PM PT",
+        "isoDate": "2026-10-29T19:55:59.000Z",
+        "outlet": "@nypost",
+        "headline": "California neighbors go ballistic at huge Hindu temple after recording secret footage",
+        "category": "Culture & Stereotypes",
+        "likes": 635,
+        "replies": 123,
+        "reposts": 127,
+        "quotes": 42,
+        "impressions": 205414,
+        "whyFlagged": "Inflammatory framing ('go ballistic', 'secret footage') targeting a Hindu house of worship, attracting anti-Hindu and anti-Indian replies."
+      },
+      {
+        "id": "2133227952561123424",
+        "url": "https://x.com/nypost/status/2133227952561123424",
+        "at": "Dec 16, 2026, 7:49 AM PT",
+        "isoDate": "2026-12-16T15:49:12.000Z",
+        "outlet": "@nypost",
+        "headline": "California cops bust two illegal Indian nationals in $200M Nvidia chip heist",
+        "category": "Crime & Viral Incidents",
+        "likes": 569,
+        "replies": 89,
+        "reposts": 167,
+        "quotes": 33,
+        "impressions": 52769,
+        "whyFlagged": "High-engagement crime headline foregrounding 'illegal Indian nationals' in a tech heist, fueling anti-Indian tech-theft tropes."
+      },
+      {
+        "id": "2054695292033733065",
+        "url": "https://x.com/nypost/status/2054695292033733065",
+        "at": "May 13, 2026, 3:48 PM PT",
+        "isoDate": "2026-05-13T22:48:26.000Z",
+        "outlet": "@nypost",
+        "headline": "Founder of 'Punjabi Devils' outlaw biker gang who tried to flee to India learns fate after massive bust",
+        "category": "Crime & Viral Incidents",
+        "likes": 508,
+        "replies": 83,
+        "reposts": 106,
+        "quotes": 16,
+        "impressions": 37961,
+        "whyFlagged": "Sensationalized ethnic-gang framing tying crime to India and drawing xenophobic replies."
+      },
+      {
+        "id": "1985383399872143444",
+        "url": "https://x.com/nypost/status/1985383399872143444",
+        "at": "Nov 3, 2025, 8:27 AM PT",
+        "isoDate": "2025-11-03T16:27:43.000Z",
+        "outlet": "@nypost",
+        "headline": "Inside the South Asian political machine accused of using foreign influence in NYC race",
+        "category": "Politics & Policy",
+        "likes": 450,
+        "replies": 71,
+        "reposts": 126,
+        "quotes": 30,
+        "impressions": 183782,
+        "whyFlagged": "Conspiratorial framing ('South Asian political machine', 'foreign influence') stoking suspicion toward South Asian civic participation."
+      },
+      {
+        "id": "2086334707935899857",
+        "url": "https://x.com/nypost/status/2086334707935899857",
+        "at": "Aug 8, 2026, 11:12 PM PT",
+        "isoDate": "2026-08-09T06:12:11.000Z",
+        "outlet": "@nypost",
+        "headline": "Indian national allegedly killed Arizona girlfriend, arrested at Germany airport",
+        "category": "Crime & Viral Incidents",
+        "likes": 466,
+        "replies": 25,
+        "reposts": 70,
+        "quotes": 12,
+        "impressions": 56918,
+        "whyFlagged": "Foregrounds 'Indian national' in a violent crime headline, drawing collective ethnic generalizations in replies."
+      },
+      {
+        "id": "2105567977403801998",
+        "url": "https://x.com/nypost/status/2105567977403801998",
+        "at": "Oct 1, 2026, 12:58 AM PT",
+        "isoDate": "2026-10-01T07:58:20.000Z",
+        "outlet": "@nypost",
+        "headline": "Trump's $100,000 fee for new H-1B worker visas blocked by second judge",
+        "category": "Immigration & Visas",
+        "likes": 214,
+        "replies": 141,
+        "reposts": 80,
+        "quotes": 34,
+        "impressions": 40757,
+        "whyFlagged": "Flashpoint H-1B policy headline generating high reply-to-like ratios dominated by anti-Indian visa resentment."
+      },
+      {
+        "id": "2057391673542336547",
+        "url": "https://x.com/nypost/status/2057391673542336547",
+        "at": "May 21, 2026, 2:22 AM PT",
+        "isoDate": "2026-05-21T09:22:54.000Z",
+        "outlet": "@nypost",
+        "headline": "Illegal immigrant truck driver from India arrested in deadly California hit-and-run after Biden release",
+        "category": "Crime & Viral Incidents",
+        "likes": 327,
+        "replies": 33,
+        "reposts": 104,
+        "quotes": 5,
+        "impressions": 13954,
+        "whyFlagged": "Outrage framing linking a fatal crash to an Indian migrant and border policy, driving anti-Indian deportation rhetoric."
+      },
+      {
+        "id": "2122053071685517625",
+        "url": "https://x.com/nypost/status/2122053071685517625",
+        "at": "Nov 15, 2026, 11:44 AM PT",
+        "isoDate": "2026-11-15T19:44:12.000Z",
+        "outlet": "@nypost",
+        "headline": "LA's streets turn into third-world dumping ground due to soaring trash fees: 'Worse than India'",
+        "category": "Culture & Stereotypes",
+        "likes": 209,
+        "replies": 23,
+        "reposts": 53,
+        "quotes": 6,
+        "impressions": 21969,
+        "whyFlagged": "Uses 'Worse than India' as a punchline for urban filth, reinforcing derogatory hygiene and 'third-world' stereotypes."
+      },
+      {
+        "id": "2122817535590465824",
+        "url": "https://x.com/nypost/status/2122817535590465824",
+        "at": "Nov 17, 2026, 2:21 PM PT",
+        "isoDate": "2026-11-17T22:21:55.000Z",
+        "outlet": "@nypost",
+        "headline": "Illegal Indian migrant learns fate for $7M SoCal cargo theft scheme",
+        "category": "Scams & Fraud",
+        "likes": 145,
+        "replies": 15,
+        "reposts": 45,
+        "quotes": 3,
+        "impressions": 17831,
+        "whyFlagged": "Pairs 'Illegal Indian migrant' with organized theft to reinforce anti-Indian crime and fraud narratives."
+      },
+      {
+        "id": "2133315735963181108",
+        "url": "https://x.com/nypost/status/2133315735963181108",
+        "at": "Dec 16, 2026, 1:38 PM PT",
+        "isoDate": "2026-12-16T21:38:01.000Z",
+        "outlet": "@nypost",
+        "headline": "New details emerge about illegal Indians' $200M Nvidia chip heist sparking national security fears",
+        "category": "Crime & Viral Incidents",
+        "likes": 137,
+        "replies": 14,
+        "reposts": 36,
+        "quotes": 2,
+        "impressions": 17662,
+        "whyFlagged": "Follow-up outrage headline escalating the California chip theft to 'national security fears' tied to 'illegal Indians'."
+      },
+      {
+        "id": "1928192303136489865",
+        "url": "https://x.com/nypost/status/1928192303136489865",
+        "at": "May 29, 2025, 1:50 PM PT",
+        "isoDate": "2025-05-29T20:50:43.000Z",
+        "outlet": "@nypost",
+        "headline": "Indian couple's extravagant wedding parade shuts down Wall Street",
+        "category": "Culture & Stereotypes",
+        "likes": 82,
+        "replies": 44,
+        "reposts": 14,
+        "quotes": 4,
+        "impressions": 35425,
+        "whyFlagged": "Framed around public disruption ('shuts down Wall Street') by an Indian cultural celebration, provoking resentment-filled replies."
+      },
+      {
+        "id": "1987580530297086021",
+        "url": "https://x.com/nypost/status/1987580530297086021",
+        "at": "Nov 9, 2025, 9:58 AM PT",
+        "isoDate": "2025-11-09T17:58:20.000Z",
+        "outlet": "@nypost",
+        "headline": "NYC real estate could turn 'into Mumbai' under Zohran Mamdani, investor warns",
+        "category": "Politics & Policy",
+        "likes": 82,
+        "replies": 26,
+        "reposts": 23,
+        "quotes": 7,
+        "impressions": 19889,
+        "whyFlagged": "Uses an Indian megacity ('turn into Mumbai') as a fear-mongering shorthand for urban decline."
+      }
+    ]
+  },
+  "dailyXScan": {
+    "meta": {
+      "dateLabel": "Dec 25, 2026",
+      "windowPT": "Dec 25, 2026, 12:00 AM – 2:05 PM PT",
+      "startTimeUTC": "2026-12-25T08:00:00Z",
+      "lastScannedPT": "Dec 25, 2026, 2:05 PM PT",
+      "candidatePostsScanned": 272,
+      "uniqueAuthorsScanned": 209,
+      "topPostsCount": 10,
+      "topAccountsCount": 10,
+      "likelyThrowawayInTop10": 2,
+      "alreadyTrackedInTop10": 0,
+      "newlySpottedInTop10": 10,
+      "note": "Live X API search across anti-India, anti-Indian, and anti-Hindu hostility queries since midnight PT. Counter-speech, straight news, and unrelated posts are excluded; summaries are neutral with no verbatim slurs."
+    },
+    "topPosts": [
+      {
+        "rank": 1,
+        "id": "2136509329360511467",
+        "url": "https://x.com/has_uncle/status/2136509329360511467",
+        "conversationId": "2136509329360511467",
+        "handle": "has_uncle",
+        "authorId": "1835050589169831936",
+        "at": "Dec 25, 2026, 9:08 AM PT",
+        "isoDate": "2026-12-25T17:08:13.000Z",
+        "summary": "Explicitly declares blanket hatred toward all Indians in a standalone post.",
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "likes": 73,
+        "replies": 3,
+        "reposts": 1,
+        "quotes": 0,
+        "impressions": 7992,
+        "totalEngagement": 77,
+        "reportUrl": "https://x.com/has_uncle/status/2136509329360511467"
+      },
+      {
+        "rank": 2,
+        "id": "2136501093358088337",
+        "url": "https://x.com/BingBongUrGone/status/2136501093358088337",
+        "conversationId": "2136501093358088337",
+        "handle": "BingBongUrGone",
+        "authorId": "1776242256187387905",
+        "at": "Dec 25, 2026, 8:35 AM PT",
+        "isoDate": "2026-12-25T16:35:29.000Z",
+        "summary": "Labels H-1B visas an 'enormous scam' exploited by Indians and demands rescinding the entire program.",
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "likes": 45,
+        "replies": 0,
+        "reposts": 4,
+        "quotes": 0,
+        "impressions": 247,
+        "totalEngagement": 49,
+        "reportUrl": "https://x.com/BingBongUrGone/status/2136501093358088337"
+      },
+      {
+        "rank": 3,
+        "id": "2136470363253141528",
+        "url": "https://x.com/Badopinions4/status/2136470363253141528",
+        "conversationId": "2136470363253141528",
+        "handle": "Badopinions4",
+        "authorId": "1938729796877352960",
+        "at": "Dec 25, 2026, 6:33 AM PT",
+        "isoDate": "2026-12-25T14:33:22.000Z",
+        "summary": "Reply to @nypost calling to ban Indians from the country and describing them as a 'literal net negative wherever they go.'",
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "likes": 34,
+        "replies": 2,
+        "reposts": 2,
+        "quotes": 0,
+        "impressions": 484,
+        "totalEngagement": 38,
+        "reportUrl": "https://x.com/Badopinions4/status/2136470363253141528"
+      },
+      {
+        "rank": 4,
+        "id": "2136502135390908546",
+        "url": "https://x.com/BengiSubZero/status/2136502135390908546",
+        "conversationId": "2136502135390908546",
+        "handle": "BengiSubZero",
+        "authorId": "1811519848939421697",
+        "at": "Dec 25, 2026, 8:39 AM PT",
+        "isoDate": "2026-12-25T16:39:38.000Z",
+        "summary": "Demands banning Indians from every country.",
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "likes": 34,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 4969,
+        "totalEngagement": 35,
+        "reportUrl": "https://x.com/BengiSubZero/status/2136502135390908546"
+      },
+      {
+        "rank": 5,
+        "id": "2136409749813915771",
+        "url": "https://x.com/michael727r/status/2136409749813915771",
+        "conversationId": "2136409749813915771",
+        "handle": "michael727r",
+        "authorId": "2108767898189672448",
+        "at": "Dec 25, 2026, 2:32 AM PT",
+        "isoDate": "2026-12-25T10:32:31.000Z",
+        "summary": "Uses dehumanizing animal comparison against Indians and disparages India.",
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "likes": 9,
+        "replies": 0,
+        "reposts": 1,
+        "quotes": 0,
+        "impressions": 486,
+        "totalEngagement": 10,
+        "reportUrl": "https://x.com/michael727r/status/2136409749813915771"
+      },
+      {
+        "rank": 6,
+        "id": "2136389697970545087",
+        "url": "https://x.com/awaken9393/status/2136389697970545087",
+        "conversationId": "2136389697970545087",
+        "handle": "awaken9393",
+        "authorId": "1888454331877244928",
+        "at": "Dec 25, 2026, 1:12 AM PT",
+        "isoDate": "2026-12-25T09:12:50.000Z",
+        "summary": "Part of a 20-post anti-Indian copy-paste reply campaign today accusing 'Indian scammers' of fabricating news to deflect anti-Indian hostility.",
+        "policy": "Abuse/Harassment",
+        "theme": "Stereotyping/Hygiene",
+        "likes": 6,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 92,
+        "totalEngagement": 6,
+        "reportUrl": "https://x.com/awaken9393/status/2136389697970545087"
+      },
+      {
+        "rank": 7,
+        "id": "2136447860648693987",
+        "url": "https://x.com/DSilvaTy1/status/2136447860648693987",
+        "conversationId": "2136211860680806823",
+        "handle": "DSilvaTy1",
+        "authorId": "1586484732833169408",
+        "at": "Dec 25, 2026, 5:03 AM PT",
+        "isoDate": "2026-12-25T13:03:57.000Z",
+        "summary": "Directs anti-Indian slurs and derogatory hygiene epithets at Indian users.",
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "likes": 0,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1176,
+        "totalEngagement": 4,
+        "reportUrl": "https://x.com/DSilvaTy1/status/2136447860648693987"
+      },
+      {
+        "rank": 8,
+        "id": "2136467556135469316",
+        "url": "https://x.com/Lincontrna/status/2136467556135469316",
+        "conversationId": "2136467556135469316",
+        "handle": "Lincontrna",
+        "authorId": "2090548054868787200",
+        "at": "Dec 25, 2026, 6:22 AM PT",
+        "isoDate": "2026-12-25T14:22:13.000Z",
+        "summary": "Calls to deport a Hindu/Indian individual using dehumanizing animal comparisons and anti-Hindu hostility.",
+        "policy": "Hateful Conduct",
+        "theme": "Anti-Hindu",
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 36,
+        "totalEngagement": 3,
+        "reportUrl": "https://x.com/Lincontrna/status/2136467556135469316"
+      },
+      {
+        "rank": 9,
+        "id": "2136430705811046673",
+        "url": "https://x.com/Ahmadmelhem01/status/2136430705811046673",
+        "conversationId": "2136430705811046673",
+        "handle": "Ahmadmelhem01",
+        "authorId": "397926008",
+        "at": "Dec 25, 2026, 3:55 AM PT",
+        "isoDate": "2026-12-25T11:55:47.000Z",
+        "summary": "Calls for all countries to ban Indians and labels Indians 'leeches.'",
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "likes": 2,
+        "replies": 0,
+        "reposts": 1,
+        "quotes": 0,
+        "impressions": 25,
+        "totalEngagement": 3,
+        "reportUrl": "https://x.com/Ahmadmelhem01/status/2136430705811046673"
+      },
+      {
+        "rank": 10,
+        "id": "2136457626271568268",
+        "url": "https://x.com/SoulSparkX/status/2136457626271568268",
+        "conversationId": "2136235199092641813",
+        "handle": "SoulSparkX",
+        "authorId": "2122812487254831105",
+        "at": "Dec 25, 2026, 5:42 AM PT",
+        "isoDate": "2026-12-25T13:42:46.000Z",
+        "summary": "Declares 'Everyone hates Indians' and directs dehumanizing filth insults at Indian users.",
+        "policy": "Hateful Conduct",
+        "theme": "Stereotyping/Hygiene",
+        "likes": 1,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 9,
+        "totalEngagement": 3,
+        "reportUrl": "https://x.com/SoulSparkX/status/2136457626271568268"
+      }
+    ],
+    "topAccounts": [
+      {
+        "rank": 1,
+        "id": "1835050589169831936",
+        "handle": "has_uncle",
+        "followers": 2165,
+        "totalPosts": 61859,
+        "createdAt": "2024-09-14T20:19:00.000Z",
+        "accountAgeLabel": "2.3 yr old",
+        "location": "الطائف, المملكة العربية السعود",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 1,
+        "todayTotalEngagement": 77,
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "topPostUrl": "https://x.com/has_uncle/status/2136509329360511467",
+        "topPostSummary": "Explicitly declares blanket hatred toward all Indians.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 2,
+        "id": "1776242256187387905",
+        "handle": "BingBongUrGone",
+        "followers": 890,
+        "totalPosts": 1518,
+        "createdAt": "2024-04-05T13:35:54.000Z",
+        "accountAgeLabel": "2.7 yr old",
+        "location": null,
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 1,
+        "todayTotalEngagement": 49,
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "topPostUrl": "https://x.com/BingBongUrGone/status/2136501093358088337",
+        "topPostSummary": "Claims H-1B visas are an 'enormous scam' exploited by Indians and demands rescinding the program.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 3,
+        "id": "1938729796877352960",
+        "handle": "Badopinions4",
+        "followers": 1236,
+        "totalPosts": 19527,
+        "createdAt": "2025-06-27T22:43:04.000Z",
+        "accountAgeLabel": "1.5 yr old",
+        "location": "Florida, USA",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 1,
+        "todayTotalEngagement": 38,
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "topPostUrl": "https://x.com/Badopinions4/status/2136470363253141528",
+        "topPostSummary": "Replies to @nypost calling to ban Indians from the country and labeling them a 'literal net negative.'",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 4,
+        "id": "1811519848939421697",
+        "handle": "BengiSubZero",
+        "followers": 109,
+        "totalPosts": 30558,
+        "createdAt": "2024-07-11T21:56:15.000Z",
+        "accountAgeLabel": "2.5 yr old",
+        "location": "United Kingdom",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 1,
+        "todayTotalEngagement": 35,
+        "policy": "Hateful Conduct",
+        "theme": "Immigration/H-1B",
+        "topPostUrl": "https://x.com/BengiSubZero/status/2136502135390908546",
+        "topPostSummary": "Calls to ban Indians from every country.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 5,
+        "id": "1888454331877244928",
+        "handle": "awaken9393",
+        "followers": 486,
+        "totalPosts": 48297,
+        "createdAt": "2025-02-09T05:06:27.000Z",
+        "accountAgeLabel": "1.9 yr old",
+        "location": "Earth",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 20,
+        "todayTotalEngagement": 19,
+        "policy": "Abuse/Harassment",
+        "theme": "Stereotyping/Hygiene",
+        "topPostUrl": "https://x.com/awaken9393/status/2136389697970545087",
+        "topPostSummary": "Posted 20 repetitive anti-Indian replies today accusing 'Indian scammers' of faking news to deflect hostility.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 6,
+        "id": "2108767898189672448",
+        "handle": "michael727r",
+        "followers": 3,
+        "totalPosts": 1112,
+        "createdAt": "2026-10-10T03:54:48.000Z",
+        "accountAgeLabel": "3 mo old",
+        "location": null,
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": true,
+        "throwawayReasons": [
+          "Created Oct 2026 (3 mo old)",
+          "3 followers"
+        ],
+        "todayHatePosts": 1,
+        "todayTotalEngagement": 10,
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "topPostUrl": "https://x.com/michael727r/status/2136409749813915771",
+        "topPostSummary": "Uses dehumanizing animal comparison against Indians and disparages India.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 7,
+        "id": "1869802233615003649",
+        "handle": "GodEmper0rDoom",
+        "followers": 7,
+        "totalPosts": 114,
+        "createdAt": "2024-12-19T17:49:34.000Z",
+        "accountAgeLabel": "2 yr old",
+        "location": "Dhaka, Bangladesh",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": true,
+        "throwawayReasons": [
+          "7 followers",
+          "114 total posts"
+        ],
+        "todayHatePosts": 3,
+        "todayTotalEngagement": 7,
+        "policy": "Hateful Conduct",
+        "theme": "Anti-Hindu",
+        "topPostUrl": "https://x.com/GodEmper0rDoom/status/2136493990245790156",
+        "topPostSummary": "Posted 3 hostile anti-Indian replies today claiming near-universal hatred of Indians and directing profanity at Indians.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 8,
+        "id": "1586484732833169408",
+        "handle": "DSilvaTy1",
+        "followers": 517,
+        "totalPosts": 23224,
+        "createdAt": "2022-10-29T22:27:25.000Z",
+        "accountAgeLabel": "4.2 yr old",
+        "location": "Non-geographic (self-reported)",
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 2,
+        "todayTotalEngagement": 6,
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "topPostUrl": "https://x.com/DSilvaTy1/status/2136447860648693987",
+        "topPostSummary": "Posted multiple replies today using anti-Indian slurs, animal insults, and hygiene tropes.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 9,
+        "id": "1702657581750136833",
+        "handle": "Gasparukh",
+        "followers": 31,
+        "totalPosts": 4424,
+        "createdAt": "2023-09-15T12:16:38.000Z",
+        "accountAgeLabel": "3.3 yr old",
+        "location": null,
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [
+          "31 followers"
+        ],
+        "todayHatePosts": 4,
+        "todayTotalEngagement": 5,
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "topPostUrl": "https://x.com/Gasparukh/status/2136466003697561871",
+        "topPostSummary": "Posted 4 slur-laden anti-Indian replies today mocking Indian history and people.",
+        "alreadyTracked": false
+      },
+      {
+        "rank": 10,
+        "id": "1997097532007370755",
+        "handle": "oopsrrrr",
+        "followers": 248,
+        "totalPosts": 8724,
+        "createdAt": "2025-12-06T00:15:47.000Z",
+        "accountAgeLabel": "1.1 yr old",
+        "location": null,
+        "accountBasedIn": null,
+        "connectedFrom": null,
+        "likelyThrowaway": false,
+        "throwawayReasons": [],
+        "todayHatePosts": 2,
+        "todayTotalEngagement": 4,
+        "policy": "Hateful Conduct",
+        "theme": "Dehumanization/Slurs",
+        "topPostUrl": "https://x.com/oopsrrrr/status/2136420743785107961",
+        "topPostSummary": "Posted multiple anti-Indian slur replies today accusing Indians broadly of violence.",
+        "alreadyTracked": false
+      }
+    ]
   }
 }

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anti-India X Accounts: Reporting &amp; Monitoring Dashboard</title>
-  <meta name="description" content="Public dashboard tracking 44 severe anonymous anti-India hate accounts from the Dec 24, 2026 NY Post thread, with direct post links for X Rules reporting, live account status, later activity, a map of self-reported profile locations, likely throwaway flags, and anti-India hate share.">
+  <meta name="description" content="44 tracked accounts (2 suspended, 42 active) · Today's Top 10 X anti-India hate posts & accounts (Dec 25, 2026) · 30 @nypost rage-bait posts flagged (241 scanned) · Direct X report links.">
   <link rel="canonical" href="https://sathegde.github.io/anti-india-x-monitor/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Anti-India X Monitor">
   <meta property="og:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
-  <meta property="og:description" content="44 accounts tracked · 2 suspended · 42 active · 8 mappable self-reported locations · 12 likely throwaway · 5 mostly anti-India hate · 287 subsequent posts. Direct post links for X Rules reporting.">
+  <meta property="og:description" content="44 tracked accounts (2 suspended, 42 active) · Today's Top 10 X anti-India hate posts & accounts (Dec 25, 2026) · 30 @nypost rage-bait posts flagged (241 scanned) · Direct X report links.">
   <meta property="og:url" content="https://sathegde.github.io/anti-india-x-monitor/">
   <meta property="og:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
   <meta property="og:image:secure_url" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
@@ -21,7 +21,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
-  <meta name="twitter:description" content="44 accounts tracked · 2 suspended · 42 active · 8 mappable self-reported locations · 12 likely throwaway · 5 mostly anti-India hate · 287 subsequent posts. Direct post links for X Rules reporting.">
+  <meta name="twitter:description" content="44 tracked accounts (2 suspended, 42 active) · Today's Top 10 X anti-India hate posts & accounts (Dec 25, 2026) · 30 @nypost rage-bait posts flagged (241 scanned) · Direct X report links.">
   <meta name="twitter:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
   <meta name="twitter:image:alt" content="Dashboard preview with live counts and a note that direct post links support fast X Rules reporting.">
 
@@ -324,6 +324,25 @@
       .facts { grid-template-columns: 1fr; }
       #locMap { height: 320px; }
     }
+
+    .tab-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tab-btn { appearance: none; border: 1px solid var(--border); background: var(--surface-2, rgba(255,255,255,.04)); color: var(--text); padding: 8px 14px; border-radius: 10px; font-weight: 600; font-size: 14px; cursor: pointer; transition: all .15s ease; }
+    .tab-btn[aria-selected="true"] { background: rgba(249,115,22,.18); border-color: #f97316; color: #fdba74; }
+    .scan-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; margin-top: 14px; }
+    .scan-card { background: rgba(255,255,255,.025); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .scan-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .rank-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 24px; padding: 0 7px; border-radius: 999px; background: rgba(249,115,22,.2); color: #fdba74; font-weight: 700; font-size: 12px; }
+    .metrics-row { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--muted); }
+    .metric-chip { background: rgba(255,255,255,.04); border: 1px solid var(--border); border-radius: 8px; padding: 3px 8px; }
+    .metric-chip b { color: var(--text); font-weight: 600; }
+    .pill.newspot { background: rgba(56,189,248,.16); color: #7dd3fc; border-color: rgba(56,189,248,.35); }
+    .pill.cat { background: rgba(168,85,247,.16); color: #d8b4fe; border-color: rgba(168,85,247,.35); }
+    .why-note { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .scan-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.06); flex-wrap: wrap; }
+    .quick-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .quick-nav a { font-size: 13px; color: #93c5fd; text-decoration: none; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: rgba(255,255,255,.03); }
+    .quick-nav a:hover { border-color: #60a5fa; color: #dbeafe; }
+    @media (max-width: 600px) { .scan-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -342,6 +361,14 @@
         <span class="step">Report post</span>
         <span class="arrow">→</span>
         <span class="step">Violent Speech or Hateful Conduct</span>
+        <nav class="quick-nav" aria-label="Dashboard sections">
+          <a href="#dailyX">Today's Top 10 X Hate</a>
+          <a href="#nypostRageBait">NY Post Rage-Bait Archive</a>
+          <a href="#locations">Location Map</a>
+          <a href="#spotlights">Throwaway &amp; Hate Share</a>
+          <a href="#severe">44 Tracked Accounts</a>
+          <a href="#activity">Subsequent Activity</a>
+        </nav>
       </div>
     </header>
 
@@ -363,7 +390,7 @@
 
       <section class="panel section" id="locations">
         <h2>Self-Reported X Profile Locations</h2>
-        <p class="caption" id="locCaption">Based solely on public self-reported X profile locations (unverified). Accounts with blank or non-geographic locations are shown in the breakdown.</p>
+        <p class="caption" id="locCaption">X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback.</p>
         <div class="map-layout">
           <div>
             <div id="locMap" role="img" aria-label="World map of self-reported X profile locations"></div>
@@ -397,6 +424,54 @@
           <h3 style="margin:14px 0 4px;font-size:14px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;">Recent-sample breakdown</h3>
           <div id="hateBreakdown"></div>
         </div>
+      </section>
+
+      <section class="panel section" id="dailyX">
+        <h2>Today's X-Wide Anti-India Hate (<span id="dailyXDate">Dec 25, 2026</span>)</h2>
+        <p class="caption" id="dailyXCaption">Live X API scan of anti-India, anti-Indian, and anti-Hindu hostility posts since midnight PT. Filterable by policy area, theme, throwaway status, or keyword.</p>
+        <div class="tab-row" role="tablist" aria-label="Today's X Hate views">
+          <button class="tab-btn" type="button" role="tab" id="tabDailyPosts" data-tab="posts" aria-selected="true">Top 10 Posts / Threads</button>
+          <button class="tab-btn" type="button" role="tab" id="tabDailyAccounts" data-tab="accounts" aria-selected="false">Top 10 Hate Accounts</button>
+        </div>
+        <div class="toolbar">
+          <input id="dailySearch" type="search" placeholder="Search handle, theme, policy, or summary" aria-label="Search today's X hate scan">
+          <div class="chips" id="dailyFilters" role="group" aria-label="Filter today's X hate scan">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="Hateful Conduct" aria-pressed="false">Hateful Conduct</button>
+            <button class="chip" type="button" data-filter="Abuse/Harassment" aria-pressed="false">Abuse/Harassment</button>
+            <button class="chip" type="button" data-filter="Dehumanization/Slurs" aria-pressed="false">Dehumanization/Slurs</button>
+            <button class="chip" type="button" data-filter="Immigration/H-1B" aria-pressed="false">Immigration/H-1B</button>
+            <button class="chip" type="button" data-filter="Anti-Hindu" aria-pressed="false">Anti-Hindu</button>
+            <button class="chip" type="button" data-filter="Stereotyping/Hygiene" aria-pressed="false">Stereotyping/Hygiene</button>
+            <button class="chip" type="button" data-filter="throwaway" aria-pressed="false">Likely Throwaway</button>
+          </div>
+        </div>
+        <div class="count" id="dailyCount"></div>
+        <div class="scan-grid" id="dailyList"></div>
+      </section>
+
+      <section class="panel section" id="nypostRageBait">
+        <h2>NY Post Anti-India Rage-Bait Archive</h2>
+        <p class="caption" id="nypCaption">Full-archive X API scan of @nypost India-related posts, flagging sensationalized or outrage-framed posts that act as anti-India hostility magnets.</p>
+        <div class="toolbar">
+          <input id="nypSearch" type="search" placeholder="Search headline, category, or reason" aria-label="Search NY Post rage-bait archive">
+          <div class="chips" id="nypFilters" role="group" aria-label="Filter NY Post rage-bait by category">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="Crime &amp; Viral Incidents" aria-pressed="false">Crime &amp; Viral</button>
+            <button class="chip" type="button" data-filter="Immigration &amp; Visas" aria-pressed="false">Immigration &amp; Visas</button>
+            <button class="chip" type="button" data-filter="Culture &amp; Stereotypes" aria-pressed="false">Culture &amp; Stereotypes</button>
+            <button class="chip" type="button" data-filter="Politics &amp; Policy" aria-pressed="false">Politics &amp; Policy</button>
+            <button class="chip" type="button" data-filter="Scams &amp; Fraud" aria-pressed="false">Scams &amp; Fraud</button>
+          </div>
+          <select id="nypSort" class="sort-select" aria-label="Sort NY Post rage-bait posts">
+            <option value="replies">Sort: Most Replies</option>
+            <option value="likes">Sort: Most Likes</option>
+            <option value="engagement">Sort: Total Engagement</option>
+            <option value="newest">Sort: Newest First</option>
+          </select>
+        </div>
+        <div class="count" id="nypCount"></div>
+        <div class="scan-grid" id="nypList"></div>
       </section>
 
       <section class="panel section" id="severe">
@@ -452,7 +527,13 @@
   </div>
 
   <script>
-    const state = { data: null, severeFilter: "all", severeQuery: "", severeSort: "default", activityQuery: "", otherQuery: "" };
+    const state = { data: null, severeFilter: "all", severeQuery: "", severeSort: "default", activityQuery: "", otherQuery: "",
+      dailyTab: "posts",
+      dailyFilter: "all",
+      dailyQuery: "",
+      nypFilter: "all",
+      nypQuery: "",
+      nypSort: "replies" };
 
     function esc(value) {
       return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
@@ -502,6 +583,11 @@
     function tw(a) { return a.throwaway || null; }
 
     function locationText(a) {
+      const based = a.accountBasedIn || (a.profile && a.profile.accountBasedIn);
+      const conn = a.connectedFrom || (a.profile && a.profile.connectedFrom);
+      if (based || conn) {
+        return [based ? "Based in: " + based : "", conn ? "Connected from: " + conn : ""].filter(Boolean).join(" · ");
+      }
       const l = li(a);
       if (!l) return "Not checked yet";
       if (l.category === "mappable") return l.display + (l.label && l.label !== l.display ? " → " + l.label : "");
@@ -550,7 +636,7 @@
       }
       return '<div class="acct-top" style="margin-top:8px;">' + throwBadge + hateBadge + "</div>" +
         '<div class="facts">' +
-        '<div class="fact"><span class="k">Self-reported location</span><span class="v">' + esc(locationText(a)) + "</span></div>" +
+        '<div class="fact"><span class="k">' + ((a.accountBasedIn || a.connectedFrom) ? "Account based in / Connected from" : "Location (self-reported fallback)") + '</span><span class="v">' + esc(locationText(a)) + "</span></div>" +
         '<div class="fact"><span class="k">Account created</span><span class="v">' + esc(age.createdLabel || "—") + (age.ageDays != null ? " · " + esc(age.ageLabel) : "") + "</span></div>" +
         '<div class="fact"><span class="k">Followers · total posts</span><span class="v">' + esc(typeof followers === "number" ? followers.toLocaleString() : followers) + " · " + esc(typeof posts === "number" ? posts.toLocaleString() : posts) + esc(following) + "</span></div>" +
         "</div>" + sigs + bar;
@@ -816,6 +902,160 @@
       }).join("") : '<p class="empty">No accounts match this search.</p>';
     }
 
+    function renderDailyX() {
+      const scan = state.data && state.data.dailyXScan;
+      if (!scan) return;
+      const m = scan.meta || {};
+      document.getElementById("dailyXDate").textContent = m.dateLabel || "Today";
+      document.getElementById("dailyXCaption").textContent =
+        (m.windowPT ? m.windowPT + " · " : "") +
+        (m.candidatePostsScanned || 0) + " candidate posts reviewed across " + (m.uniqueAuthorsScanned || 0) + " accounts · " +
+        (m.likelyThrowawayInTop10 || 0) + " of Top 10 accounts flagged as likely throwaway (" + (m.newlySpottedInTop10 || 0) + " newly spotted). " +
+        (m.note || "");
+
+      const q = (state.dailyQuery || "").trim().toLowerCase();
+      const f = state.dailyFilter || "all";
+
+      if (state.dailyTab === "posts") {
+        const rows = (scan.topPosts || []).filter((p) => {
+          if (f !== "all") {
+            if (f === "throwaway") {
+              const acct = (scan.topAccounts || []).find((a) => a.id === p.authorId);
+              if (!acct || !acct.likelyThrowaway) return false;
+            } else if (p.policy !== f && p.theme !== f) {
+              return false;
+            }
+          }
+          if (q) {
+            const hay = [p.handle, p.policy, p.theme, p.summary, p.at].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+        document.getElementById("dailyCount").textContent = "Showing " + rows.length + " of " + (scan.topPosts || []).length + " top anti-India hate posts/threads today";
+        document.getElementById("dailyList").innerHTML = rows.length ? rows.map((p) =>
+          '<article class="scan-card">' +
+            '<div class="scan-top">' +
+              '<div><span class="rank-badge">#' + esc(p.rank) + '</span> <a class="handle" href="https://x.com/' + esc(p.handle) + '" target="_blank" rel="noopener noreferrer">@' + esc(p.handle) + '</a> <span class="uid">' + esc(p.at) + '</span></div>' +
+              '<div style="display:flex;gap:6px;flex-wrap:wrap;"><span class="pill">' + esc(p.policy) + '</span><span class="pill cat">' + esc(p.theme) + '</span></div>' +
+            '</div>' +
+            '<div class="summary">' + esc(p.summary) + '</div>' +
+            '<div class="metrics-row">' +
+              '<span class="metric-chip"><b>' + Number(p.likes || 0).toLocaleString() + '</b> likes</span>' +
+              '<span class="metric-chip"><b>' + Number(p.reposts || 0).toLocaleString() + '</b> reposts</span>' +
+              '<span class="metric-chip"><b>' + Number(p.replies || 0).toLocaleString() + '</b> replies</span>' +
+              '<span class="metric-chip"><b>' + Number(p.quotes || 0).toLocaleString() + '</b> quotes</span>' +
+            '</div>' +
+            '<div class="scan-actions">' +
+              '<span class="uid">Post ID ' + esc(p.id) + '</span>' +
+              '<a class="btn primary" href="' + esc(p.reportUrl || p.url) + '" target="_blank" rel="noopener noreferrer">Report on X ↗</a>' +
+            '</div>' +
+          '</article>'
+        ).join("") : '<div class="empty">No posts match the current filter.</div>';
+      } else {
+        const rows = (scan.topAccounts || []).filter((a) => {
+          if (f !== "all") {
+            if (f === "throwaway") {
+              if (!a.likelyThrowaway) return false;
+            } else if (a.policy !== f && a.theme !== f) {
+              return false;
+            }
+          }
+          if (q) {
+            const hay = [a.handle, a.id, a.policy, a.theme, a.topPostSummary, a.location || "", (a.throwawayReasons || []).join(" ")].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+        document.getElementById("dailyCount").textContent = "Showing " + rows.length + " of " + (scan.topAccounts || []).length + " top anti-India hate accounts today";
+        document.getElementById("dailyList").innerHTML = rows.length ? rows.map((a) => {
+          const locDisp = a.accountBasedIn || a.connectedFrom || a.location || "Not listed";
+          return '<article class="scan-card">' +
+            '<div class="scan-top">' +
+              '<div><span class="rank-badge">#' + esc(a.rank) + '</span> <a class="handle" href="https://x.com/' + esc(a.handle) + '" target="_blank" rel="noopener noreferrer">@' + esc(a.handle) + '</a> <span class="uid">ID ' + esc(a.id) + '</span></div>' +
+              '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                (a.alreadyTracked ? '<span class="pill">Tracked (44)</span>' : '<span class="pill newspot">Newly Spotted</span>') +
+                (a.likelyThrowaway ? '<span class="pill throw">Likely Throwaway</span>' : '') +
+              '</div>' +
+            '</div>' +
+            '<div style="display:flex;gap:6px;flex-wrap:wrap;"><span class="pill">' + esc(a.policy) + '</span><span class="pill cat">' + esc(a.theme) + '</span></div>' +
+            '<div class="summary">' + esc(a.topPostSummary) + '</div>' +
+            '<div class="metrics-row">' +
+              '<span class="metric-chip"><b>' + esc(a.todayHatePosts) + '</b> hate post' + (a.todayHatePosts === 1 ? '' : 's') + ' today</span>' +
+              '<span class="metric-chip"><b>' + Number(a.todayTotalEngagement || 0).toLocaleString() + '</b> eng. today</span>' +
+              '<span class="metric-chip"><b>' + Number(a.followers || 0).toLocaleString() + '</b> followers</span>' +
+              '<span class="metric-chip"><b>' + Number(a.totalPosts || 0).toLocaleString() + '</b> total posts</span>' +
+              '<span class="metric-chip">' + esc(a.accountAgeLabel || "—") + '</span>' +
+            '</div>' +
+            '<div class="why-note">Location (self-reported fallback): ' + esc(locDisp) +
+              ((a.throwawayReasons && a.throwawayReasons.length) ? ' · Signals: ' + esc(a.throwawayReasons.join(", ")) : '') +
+            '</div>' +
+            '<div class="scan-actions">' +
+              '<a class="btn" href="https://x.com/' + esc(a.handle) + '" target="_blank" rel="noopener noreferrer">Profile ↗</a>' +
+              '<a class="btn primary" href="' + esc(a.topPostUrl) + '" target="_blank" rel="noopener noreferrer">Report on X ↗</a>' +
+            '</div>' +
+          '</article>';
+        }).join("") : '<div class="empty">No accounts match the current filter.</div>';
+      }
+    }
+
+    function renderNypostRageBait() {
+      const nyp = state.data && state.data.outletRageBait;
+      if (!nyp) return;
+      const m = nyp.meta || {};
+      document.getElementById("nypCaption").textContent =
+        (m.flaggedCount || 0) + " anti-India rage-bait / hostility-magnet posts flagged out of " + (m.scannedCount || 0) +
+        " unique India-related " + (m.outlet || "@nypost") + " posts scanned (" + (m.dateRangePT || "") + "). " + (m.note || "");
+
+      const q = (state.nypQuery || "").trim().toLowerCase();
+      const f = state.nypFilter || "all";
+      const sort = state.nypSort || "replies";
+
+      let rows = (nyp.posts || []).filter((p) => {
+        if (f !== "all" && p.category !== f) return false;
+        if (q) {
+          const hay = [p.headline, p.category, p.whyFlagged, p.at].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      rows = rows.slice().sort((a, b) => {
+        if (sort === "likes") return (b.likes || 0) - (a.likes || 0);
+        if (sort === "engagement") {
+          const ea = (a.likes || 0) + (a.replies || 0) + (a.reposts || 0) + (a.quotes || 0);
+          const eb = (b.likes || 0) + (b.replies || 0) + (b.reposts || 0) + (b.quotes || 0);
+          return eb - ea;
+        }
+        if (sort === "newest") return (b.isoDate || "").localeCompare(a.isoDate || "");
+        return (b.replies || 0) - (a.replies || 0);
+      });
+
+      document.getElementById("nypCount").textContent =
+        "Showing " + rows.length + " of " + (nyp.posts || []).length + " flagged @nypost posts (" + (m.scannedCount || 0) + " total India-related posts scanned)";
+
+      document.getElementById("nypList").innerHTML = rows.length ? rows.map((p) =>
+        '<article class="scan-card">' +
+          '<div class="scan-top">' +
+            '<span class="pill cat">' + esc(p.category) + '</span>' +
+            '<span class="uid">' + esc(p.at) + '</span>' +
+          '</div>' +
+          '<div class="summary"><strong>' + esc(p.headline) + '</strong></div>' +
+          '<div class="why-note">' + esc(p.whyFlagged) + '</div>' +
+          '<div class="metrics-row">' +
+            '<span class="metric-chip"><b>' + Number(p.replies || 0).toLocaleString() + '</b> replies</span>' +
+            '<span class="metric-chip"><b>' + Number(p.likes || 0).toLocaleString() + '</b> likes</span>' +
+            '<span class="metric-chip"><b>' + Number(p.reposts || 0).toLocaleString() + '</b> reposts</span>' +
+            '<span class="metric-chip"><b>' + Number(p.quotes || 0).toLocaleString() + '</b> quotes</span>' +
+          '</div>' +
+          '<div class="scan-actions">' +
+            '<span class="uid">' + esc(p.outlet || "@nypost") + ' · ID ' + esc(p.id) + '</span>' +
+            '<a class="btn primary" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">Open on X ↗</a>' +
+          '</div>' +
+        '</article>'
+      ).join("") : '<div class="empty">No @nypost posts match the current filter.</div>';
+    }
+
     function renderHeader(data) {
       document.getElementById("title").textContent = data.meta.title;
       document.getElementById("scope").textContent = data.meta.scope;
@@ -853,6 +1093,45 @@
         state.otherQuery = e.target.value;
         renderOther();
       });
+      document.querySelectorAll("#dailyX .tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.dailyTab = btn.dataset.tab;
+          document.querySelectorAll("#dailyX .tab-btn").forEach((b) => {
+            b.setAttribute("aria-selected", b === btn ? "true" : "false");
+          });
+          renderDailyX();
+        });
+      });
+      document.getElementById("dailySearch").addEventListener("input", (e) => {
+        state.dailyQuery = e.target.value;
+        renderDailyX();
+      });
+      document.getElementById("dailyFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        state.dailyFilter = btn.dataset.filter;
+        document.querySelectorAll("#dailyFilters .chip").forEach((chip) => {
+          chip.setAttribute("aria-pressed", chip === btn ? "true" : "false");
+        });
+        renderDailyX();
+      });
+      document.getElementById("nypSearch").addEventListener("input", (e) => {
+        state.nypQuery = e.target.value;
+        renderNypostRageBait();
+      });
+      document.getElementById("nypFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        state.nypFilter = btn.dataset.filter;
+        document.querySelectorAll("#nypFilters .chip").forEach((chip) => {
+          chip.setAttribute("aria-pressed", chip === btn ? "true" : "false");
+        });
+        renderNypostRageBait();
+      });
+      document.getElementById("nypSort").addEventListener("change", (e) => {
+        state.nypSort = e.target.value;
+        renderNypostRageBait();
+      });
     }
 
     async function load() {
@@ -871,6 +1150,8 @@
         renderCharts(data);
         renderLocations(data);
         renderSpotlights(data);
+        renderDailyX();
+        renderNypostRageBait();
         renderSevere();
         renderActivity();
         renderOther();

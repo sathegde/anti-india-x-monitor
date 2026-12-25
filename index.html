@@ -4,26 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anti-India X Accounts: Reporting &amp; Monitoring Dashboard</title>
-  <meta name="description" content="Public dashboard tracking 44 severe anonymous anti-India hate accounts from the Dec 24, 2026 NY Post thread, with direct post links for X Rules reporting, live account status, and later activity.">
+  <meta name="description" content="Public dashboard tracking 44 severe anonymous anti-India hate accounts from the Dec 24, 2026 NY Post thread, with direct post links for X Rules reporting, live account status, later activity, a map of self-reported profile locations, likely throwaway flags, and anti-India hate share.">
   <link rel="canonical" href="https://sathegde.github.io/anti-india-x-monitor/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Anti-India X Monitor">
   <meta property="og:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
-  <meta property="og:description" content="44 accounts tracked · 2 suspended · 42 active · 9 Violent Speech · 35 Hateful Conduct · 287 subsequent posts. Direct post links for fast X Rules reporting. Updated daily.">
+  <meta property="og:description" content="44 accounts tracked · 2 suspended · 42 active · 8 mappable self-reported locations · 12 likely throwaway · 5 mostly anti-India hate · 287 subsequent posts. Direct post links for X Rules reporting.">
   <meta property="og:url" content="https://sathegde.github.io/anti-india-x-monitor/">
   <meta property="og:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
   <meta property="og:image:secure_url" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Dashboard preview: 44 accounts tracked, 2 suspended and 42 active, 9 Violent Speech and 35 Hateful Conduct, 287 subsequent posts.">
+  <meta property="og:image:alt" content="Dashboard preview: 44 accounts tracked, 2 suspended and 42 active, with a map of self-reported locations, 12 likely throwaway accounts and 5 mostly anti-India hate accounts.">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Anti-India X Accounts: Reporting &amp; Monitoring Dashboard">
-  <meta name="twitter:description" content="44 accounts tracked · 2 suspended · 42 active · 9 Violent Speech · 35 Hateful Conduct · 287 subsequent posts. Direct post links for fast X Rules reporting. Updated daily.">
+  <meta name="twitter:description" content="44 accounts tracked · 2 suspended · 42 active · 8 mappable self-reported locations · 12 likely throwaway · 5 mostly anti-India hate · 287 subsequent posts. Direct post links for X Rules reporting.">
   <meta name="twitter:image" content="https://sathegde.github.io/anti-india-x-monitor/og-preview.png">
   <meta name="twitter:image:alt" content="Dashboard preview with live counts and a note that direct post links support fast X Rules reporting.">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
   <style>
     :root {
@@ -250,6 +253,77 @@
       .activity tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
       .activity td { border: 0; padding: 3px 0; }
     }
+
+    /* ---- New analytics features ---- */
+    .kpi.hl-map { border-top: 3px solid #38bdf8; }
+    .kpi.hl-throw { border-top: 3px solid #fbbf24; }
+    .kpi.hl-hate { border-top: 3px solid #fb7185; }
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr); gap: 16px; margin-top: 12px; }
+    #locMap { height: 460px; border-radius: 14px; border: 1px solid var(--line); background: #0a101d; z-index: 0; }
+    .leaflet-container { font-family: inherit; background: #0a101d; }
+    .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #152038; color: #f4f7fb; border: 1px solid #2a3b5c; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+    .leaflet-popup-content { margin: 10px 12px; font-size: 13px; line-height: 1.4; }
+    .leaflet-popup-content h3 { margin: 0 0 6px; font-size: 15px; }
+    .pop-row { padding: 6px 0; border-top: 1px solid #2a3b5c; }
+    .pop-row .mini { display: inline-block; margin: 2px 4px 0 0; }
+    .leaflet-bar a { background: #152038; color: #f4f7fb; border-color: #2a3b5c; }
+    .leaflet-bar a:hover { background: #1b2944; }
+    .leaflet-control-attribution { background: rgba(11,18,32,.75) !important; color: #8ea0b8 !important; }
+    .leaflet-control-attribution a { color: #7dd3fc !important; }
+    .pin-wrap { background: transparent; border: 0; }
+    .pin { position: relative; display: flex; align-items: center; justify-content: center; border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #ffd7a8, #f97316 55%, #c2410c);
+      color: #1c0b02; font-weight: 800; border: 2px solid #fff7ed;
+      box-shadow: 0 0 0 6px rgba(249,115,22,.25), 0 0 22px 6px rgba(249,115,22,.55); }
+    .pin::after { content: ""; position: absolute; inset: -10px; border-radius: 50%; border: 2px solid rgba(249,115,22,.55); animation: pulse 2.2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(1.35); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pin::after { animation: none; } }
+    .map-fallback { padding: 18px; color: var(--muted); }
+    .loc-side h3 { margin: 12px 0 6px; font-size: 14px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+    .loc-side h3:first-child { margin-top: 0; }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; color: var(--muted); font-size: 13px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+    .swatch.pin-sw { border-radius: 50%; background: #f97316; box-shadow: 0 0 8px rgba(249,115,22,.8); }
+    .place-list { list-style: none; padding: 0; margin: 4px 0 0; display: grid; gap: 6px; }
+    .place-list li { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; padding: 6px 10px; background: #0d1628; border: 1px solid var(--line); border-radius: 10px; }
+    .place-list li span:last-child { color: var(--muted); text-align: right; }
+    .spot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+    .spot-list { display: grid; gap: 8px; margin-top: 10px; }
+    .spot-item { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+    .spot-item .row1 { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
+    .spot-item .why { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .criteria { margin: 8px 0 0; padding: 10px 12px; background: rgba(125,211,252,.07); border: 1px solid rgba(125,211,252,.25); border-radius: 12px; color: var(--muted); font-size: 13px; }
+    .criteria b { color: var(--text); }
+    .sortsel { background: #0d1628; color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font: inherit; font-size: 13px; }
+    .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+    .fact { background: #0d1628; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+    .fact .k { display: block; color: var(--faint); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+    .fact .v { color: #e5edf7; font-weight: 650; }
+    .pill.throw { background: rgba(251,191,36,.16); color: #fde68a; border-color: rgba(251,191,36,.45); }
+    .pill.mostly { background: rgba(251,113,133,.16); color: #fecdd3; border-color: rgba(251,113,133,.45); }
+    .pill.mixed { background: rgba(249,115,22,.14); color: #fdba74; border-color: rgba(249,115,22,.38); }
+    .pill.low { background: rgba(148,163,184,.12); color: #cbd5e1; border-color: rgba(148,163,184,.35); }
+    .pill.na { background: rgba(255,255,255,.04); color: var(--faint); border-color: var(--line); }
+    .sig { display: inline-flex; border-radius: 999px; padding: 1px 8px; font-size: 12px; background: rgba(251,191,36,.1); color: #fde68a; border: 1px solid rgba(251,191,36,.3); }
+    .hatebar { margin-top: 10px; }
+    .hatebar .hb-top { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); }
+    .hatebar .hb-top b { color: var(--text); }
+    .track { height: 9px; background: #0d1628; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin-top: 4px; position: relative; }
+    .fill { height: 100%; border-radius: 999px; }
+    .fill.mostly { background: linear-gradient(90deg, #fb7185, #f43f5e); }
+    .fill.mixed { background: linear-gradient(90deg, #fb923c, #f97316); }
+    .fill.low { background: #64748b; }
+    .thresh { position: absolute; top: -2px; bottom: -2px; width: 2px; background: rgba(255,255,255,.55); }
+    .hb-note { color: var(--faint); font-size: 12px; margin-top: 3px; }
+    @media (max-width: 860px) {
+      .map-layout, .spot-grid { grid-template-columns: 1fr; }
+      #locMap { height: 380px; }
+    }
+    @media (max-width: 560px) {
+      .facts { grid-template-columns: 1fr; }
+      #locMap { height: 320px; }
+    }
   </style>
 </head>
 <body>
@@ -287,17 +361,65 @@
         </div>
       </section>
 
+      <section class="panel section" id="locations">
+        <h2>Self-Reported X Profile Locations</h2>
+        <p class="caption" id="locCaption">Based solely on public self-reported X profile locations (unverified). Accounts with blank or non-geographic locations are shown in the breakdown.</p>
+        <div class="map-layout">
+          <div>
+            <div id="locMap" role="img" aria-label="World map of self-reported X profile locations"></div>
+            <div class="legend" aria-label="Map legend">
+              <span><i class="swatch pin-sw"></i> Self-reported location (pin shows number of accounts)</span>
+              <span>Hover or tap a pin to see the accounts there</span>
+            </div>
+          </div>
+          <div class="loc-side">
+            <h3>Location breakdown</h3>
+            <div id="locBreakdown"></div>
+            <h3>Listed locations</h3>
+            <ul class="place-list" id="placeList"></ul>
+          </div>
+        </div>
+        <p class="criteria" id="locNote"></p>
+      </section>
+
+      <section class="spot-grid" id="spotlights">
+        <div class="panel" id="throwSpot">
+          <h2>Likely Throwaway Accounts</h2>
+          <p class="caption" id="throwCaption"></p>
+          <p class="criteria" id="throwCriteria"></p>
+          <div class="spot-list" id="throwList"></div>
+        </div>
+        <div class="panel" id="hateSpot">
+          <h2>Mostly Anti-India Hate</h2>
+          <p class="caption" id="hateCaption"></p>
+          <p class="criteria" id="hateCriteria"></p>
+          <div class="spot-list" id="hateList"></div>
+          <h3 style="margin:14px 0 4px;font-size:14px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;">Recent-sample breakdown</h3>
+          <div id="hateBreakdown"></div>
+        </div>
+      </section>
+
       <section class="panel section" id="severe">
         <h2>44 Severe Accounts</h2>
         <p class="caption">Each <strong>Report on X ↗</strong> button opens the audited post. X still requires you to finish the report from the post menu while signed in.</p>
         <div class="toolbar">
-          <input id="severeSearch" type="search" placeholder="Search handle, ID, policy, or summary" aria-label="Search severe accounts">
+          <input id="severeSearch" type="search" placeholder="Search handle, ID, policy, location, or summary" aria-label="Search severe accounts">
           <div class="chips" id="severeFilters" role="group" aria-label="Filter severe accounts">
             <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
             <button class="chip" type="button" data-filter="Active" aria-pressed="false">Active</button>
             <button class="chip" type="button" data-filter="Suspended" aria-pressed="false">Suspended</button>
+            <button class="chip" type="button" data-filter="throwaway" aria-pressed="false">Likely Throwaway</button>
+            <button class="chip" type="button" data-filter="mostly" aria-pressed="false">Mostly Anti-India Hate</button>
+            <button class="chip" type="button" data-filter="located" aria-pressed="false">Has Location</button>
             <button class="chip" type="button" data-filter="violent" aria-pressed="false">Violent Speech</button>
             <button class="chip" type="button" data-filter="hateful" aria-pressed="false">Hateful Conduct</button>
+          <label class="uid" for="severeSort">Sort</label>
+          <select class="sortsel" id="severeSort" aria-label="Sort severe accounts">
+            <option value="default">Default order</option>
+            <option value="hate">Anti-India hate % (high to low)</option>
+            <option value="newest">Newest account</option>
+            <option value="followers">Fewest followers</option>
+          </select>
           </div>
         </div>
         <p class="countline" id="severeCount"></p>
@@ -330,7 +452,7 @@
   </div>
 
   <script>
-    const state = { data: null, severeFilter: "all", severeQuery: "", activityQuery: "", otherQuery: "" };
+    const state = { data: null, severeFilter: "all", severeQuery: "", severeSort: "default", activityQuery: "", otherQuery: "" };
 
     function esc(value) {
       return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
@@ -372,6 +494,172 @@
       return parts.filter(Boolean).join(" ").toLowerCase().includes(q);
     }
 
+    /* ---------- New analytics: locations, throwaway signals, hate share ---------- */
+    let locMapInstance = null;
+
+    function li(a) { return a.locationInfo || null; }
+    function hf(a) { return a.hateFocus || null; }
+    function tw(a) { return a.throwaway || null; }
+
+    function locationText(a) {
+      const l = li(a);
+      if (!l) return "Not checked yet";
+      if (l.category === "mappable") return l.display + (l.label && l.label !== l.display ? " → " + l.label : "");
+      return l.display;
+    }
+
+    function hateClass(label) {
+      if (label === "Mostly Anti-India Hate") return "mostly";
+      if (label === "Mixed / Recurring") return "mixed";
+      if (label === "Isolated / Low Share") return "low";
+      return "na";
+    }
+
+    function analyticsBlock(a) {
+      if (!li(a) && !hf(a) && !tw(a)) return "";
+      const age = a.accountAge || {};
+      const p = a.profile || {};
+      const t = tw(a) || {};
+      const h = hf(a) || {};
+      const suspended = a.status === "Suspended" || p.available === false;
+      const followers = suspended ? "Unavailable (suspended)" : (p.followers ?? a.followers);
+      const posts = suspended ? "Unavailable (suspended)" : (p.posts ?? "—");
+      const following = suspended || p.following == null ? "" : " · following " + Number(p.following).toLocaleString();
+      const throwBadge = t.likelyThrowaway
+        ? '<span class="pill throw" title="' + esc((t.reasons || []).join(" · ")) + '">Likely Throwaway</span>'
+        : "";
+      const hateBadge = h.hateFocusLabel ? '<span class="pill ' + hateClass(h.hateFocusLabel) + '">' + esc(h.hateFocusLabel) + "</span>" : "";
+      const sigs = (t.reasons || []).length && !suspended
+        ? '<div class="why" style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;">' +
+          (t.reasons || []).map((r) => '<span class="sig">' + esc(r) + "</span>").join("") +
+          (t.likelyThrowaway ? "" : '<span class="uid">(' + (t.signalCount || 0) + " of 3 throwaway signals)</span>") + "</div>"
+        : "";
+      let bar = "";
+      if (h.sampledPosts != null && h.sampledPosts > 0) {
+        const pct = h.antiIndiaPct ?? 0;
+        const cls = hateClass(h.hateFocusLabel);
+        bar = '<div class="hatebar"><div class="hb-top"><span>Anti-India hate share (recent sample)</span><b>' +
+          esc(pct) + "% (" + esc(h.antiIndiaPosts) + "/" + esc(h.sampledPosts) + " sampled posts)</b></div>" +
+          '<div class="track"><div class="fill ' + cls + '" style="width:' + Math.max(0, Math.min(100, pct)) + '%"></div><div class="thresh" style="left:50%" title="50% threshold"></div></div>' +
+          '<div class="hb-note">Sample: ' + esc(h.sampledPosts) + " recent authored posts/replies" +
+          (h.sampleFrom ? ", " + esc(h.sampleFrom) + " – " + esc(h.sampleTo) : "") + ". Marker = 50% threshold." +
+          (h.note ? " " + esc(h.note) : "") + "</div></div>";
+      } else if (h.hateFocusLabel) {
+        bar = '<div class="hatebar"><div class="hb-top"><span>Anti-India hate share (recent sample)</span><b>' + esc(h.hateFocusLabel) + "</b></div>" +
+          (h.note ? '<div class="hb-note">' + esc(h.note) + "</div>" : "") + "</div>";
+      }
+      return '<div class="acct-top" style="margin-top:8px;">' + throwBadge + hateBadge + "</div>" +
+        '<div class="facts">' +
+        '<div class="fact"><span class="k">Self-reported location</span><span class="v">' + esc(locationText(a)) + "</span></div>" +
+        '<div class="fact"><span class="k">Account created</span><span class="v">' + esc(age.createdLabel || "—") + (age.ageDays != null ? " · " + esc(age.ageLabel) : "") + "</span></div>" +
+        '<div class="fact"><span class="k">Followers · total posts</span><span class="v">' + esc(typeof followers === "number" ? followers.toLocaleString() : followers) + " · " + esc(typeof posts === "number" ? posts.toLocaleString() : posts) + esc(following) + "</span></div>" +
+        "</div>" + sigs + bar;
+    }
+
+    function renderLocations(data) {
+      const an = (data.analytics && data.analytics.locations) || null;
+      const severe = data.severeAccounts;
+      if (an && an.caption) document.getElementById("locCaption").textContent = an.caption;
+      if (an && an.note) document.getElementById("locNote").textContent = an.note + " Pins are placed at the approximate center of the listed country, state, or city.";
+      const cats = [
+        { key: "mappable", label: "Mappable location", color: "#f97316" },
+        { key: "unlisted", label: "No location listed", color: "#64748b" },
+        { key: "non_geographic", label: "Non-geographic / joke", color: "#c4b5fd" },
+        { key: "suspended", label: "Suspended (unavailable)", color: "#fb7185" }
+      ];
+      const counts = {};
+      cats.forEach((c) => { counts[c.key] = severe.filter((a) => li(a) && li(a).category === c.key).length; });
+      document.getElementById("locBreakdown").innerHTML = barChart(cats.map((c) => ({ label: c.label, value: counts[c.key], color: c.color })));
+
+      const groups = {};
+      severe.forEach((a) => {
+        const l = li(a);
+        if (!l || l.category !== "mappable") return;
+        const key = l.label;
+        if (!groups[key]) groups[key] = { label: key, country: l.country, lat: l.lat, lng: l.lng, accounts: [] };
+        groups[key].accounts.push(a);
+      });
+      const list = Object.values(groups).sort((x, y) => y.accounts.length - x.accounts.length || x.label.localeCompare(y.label));
+      const nonGeo = severe.filter((a) => li(a) && li(a).category === "non_geographic");
+      document.getElementById("placeList").innerHTML =
+        list.map((g) => "<li><span>" + esc(g.label) + "</span><span>" + g.accounts.map((a) => "@" + esc(a.handle)).join(", ") + "</span></li>").join("") +
+        (nonGeo.length ? '<li><span>Non-geographic text</span><span>' + nonGeo.map((a) => "@" + esc(a.handle) + " (“" + esc(li(a).display) + "”)").join(", ") + "</span></li>" : "");
+
+      const el = document.getElementById("locMap");
+      if (typeof L === "undefined") {
+        el.innerHTML = '<div class="map-fallback">The interactive map library could not be loaded. The listed locations are shown beside this panel.</div>';
+        return;
+      }
+      if (locMapInstance) { locMapInstance.remove(); locMapInstance = null; }
+      const map = L.map(el, { worldCopyJump: true, scrollWheelZoom: false, minZoom: 1 });
+      locMapInstance = map;
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+        attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ', maxZoom: 16
+      }).addTo(map);
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 16, pane: "overlayPane"
+      }).addTo(map);
+      const bounds = [];
+      list.forEach((g) => {
+        const size = 30 + Math.min(4, g.accounts.length - 1) * 8;
+        const icon = L.divIcon({ className: "pin-wrap", html: '<div class="pin" style="width:' + size + "px;height:" + size + 'px;font-size:' + Math.round(size * 0.45) + 'px;">' + g.accounts.length + "</div>", iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
+        const rows = g.accounts.map((a) => {
+          const h = hf(a) || {};
+          const t = tw(a) || {};
+          return '<div class="pop-row"><a href="https://x.com/' + esc(a.handle) + '" target="_blank" rel="noopener noreferrer"><b>@' + esc(a.handle) + "</b></a>" +
+            '<div><span class="pill mini ' + statusClass(a.status) + '">' + esc(a.status) + "</span>" +
+            (t.likelyThrowaway ? '<span class="pill mini throw">Likely Throwaway</span>' : "") +
+            (h.hateFocusLabel ? '<span class="pill mini ' + hateClass(h.hateFocusLabel) + '">' + esc(h.hateFocusLabel) + (h.antiIndiaPct != null ? " · " + esc(h.antiIndiaPct) + "%" : "") + "</span>" : "") +
+            "</div>" + '<div class="uid">Self-reported: “' + esc(li(a).display) + "”</div></div>";
+        }).join("");
+        L.marker([g.lat, g.lng], { icon, title: g.label })
+          .bindPopup("<h3>" + esc(g.label) + "</h3>" + rows, { maxWidth: 320 })
+          .addTo(map);
+        bounds.push([g.lat, g.lng]);
+      });
+      // Show the whole world so every self-reported location is visible at once.
+      const w = el.clientWidth || 700;
+      map.setView([22, 12], w < 560 ? 0 : 1);
+      setTimeout(() => map.invalidateSize(), 50);
+    }
+
+    function renderSpotlights(data) {
+      const severe = data.severeAccounts;
+      const an = data.analytics || {};
+      const ta = an.throwaway || {};
+      const throws = severe.filter((a) => tw(a) && tw(a).likelyThrowaway)
+        .sort((x, y) => (x.accountAge?.ageDays ?? 1e9) - (y.accountAge?.ageDays ?? 1e9));
+      document.getElementById("throwCaption").textContent = throws.length + " of " + (ta.evaluable ?? severe.length) + " accounts with available profiles match the likely-throwaway rule" +
+        (ta.suspendedNotEvaluable ? "; " + ta.suspendedNotEvaluable + " suspended accounts cannot be evaluated." : ".");
+      document.getElementById("throwCriteria").innerHTML = "<b>Criteria:</b> " + esc(ta.criteria || "") + (ta.caveat ? " " + esc(ta.caveat) : "");
+      document.getElementById("throwList").innerHTML = throws.map((a) => {
+        const t = tw(a);
+        return '<div class="spot-item"><div class="row1"><a class="handle" style="font-size:15px" href="https://x.com/' + esc(a.handle) + '" target="_blank" rel="noopener noreferrer">@' + esc(a.handle) + "</a>" +
+          '<span class="pill ' + statusClass(a.status) + '">' + esc(a.status) + "</span>" +
+          (hf(a) && hf(a).hateFocusLabel === "Mostly Anti-India Hate" ? '<span class="pill mostly">Mostly Anti-India Hate</span>' : "") +
+          '</div><div class="why">' + (t.reasons || []).map((r) => '<span class="sig">' + esc(r) + "</span>").join("") + "</div></div>";
+      }).join("");
+
+      const ha = an.hateFocus || {};
+      const mostly = severe.filter((a) => hf(a) && hf(a).hateFocusLabel === "Mostly Anti-India Hate")
+        .sort((x, y) => (hf(y).antiIndiaPct ?? 0) - (hf(x).antiIndiaPct ?? 0));
+      document.getElementById("hateCaption").textContent = mostly.length + " accounts had anti-India, anti-Indian, or anti-Hindu hostility in at least half of their recent sampled posts.";
+      document.getElementById("hateCriteria").innerHTML = "<b>How this is measured:</b> " + esc(ha.method || "") + " <b>Thresholds:</b> " + esc(ha.thresholds || "") + (ha.caveat ? " " + esc(ha.caveat) : "");
+      document.getElementById("hateList").innerHTML = mostly.map((a) => {
+        const h = hf(a);
+        return '<div class="spot-item"><div class="row1"><a class="handle" style="font-size:15px" href="https://x.com/' + esc(a.handle) + '" target="_blank" rel="noopener noreferrer">@' + esc(a.handle) + "</a>" +
+          '<span class="pill mostly">' + esc(h.antiIndiaPct) + "% (" + esc(h.antiIndiaPosts) + "/" + esc(h.sampledPosts) + ")</span>" +
+          (tw(a) && tw(a).likelyThrowaway ? '<span class="pill throw">Likely Throwaway</span>' : "") +
+          '</div><div class="track"><div class="fill mostly" style="width:' + h.antiIndiaPct + '%"></div><div class="thresh" style="left:50%"></div></div></div>';
+      }).join("");
+      const order = [
+        ["Mostly Anti-India Hate", "#fb7185"], ["Mixed / Recurring", "#f97316"], ["Isolated / Low Share", "#64748b"],
+        ["Limited sample", "#c4b5fd"], ["Unavailable (Suspended)", "#94a3b8"], ["Unavailable (Protected)", "#fbbf24"]
+      ];
+      const rows = order.map(([label, color]) => ({ label, value: severe.filter((a) => hf(a) && hf(a).hateFocusLabel === label).length, color })).filter((r) => r.value > 0);
+      document.getElementById("hateBreakdown").innerHTML = barChart(rows);
+    }
+
     function renderKpis(data) {
       const severe = data.severeAccounts;
       const active = severe.filter((a) => a.status === "Active").length;
@@ -383,10 +671,13 @@
         { value: String(severe.length), label: "Severe Accounts", detail: "Anonymous accounts from the NY Post thread audit" },
         { value: active + " Active / " + down + " Suspended", label: "Live status", detail: suspended + " suspended" + (removed ? ", " + removed + " removed" : "") + " · " + active + " active" },
         { value: reported + " / " + severe.length, label: "Reported", detail: "Report status recorded on this dashboard" },
-        { value: String(data.subsequentActivity.length), label: "Subsequent Posts", detail: "+ " + data.meta.repostsObserved + " reposts not itemized" }
+        { value: String(data.subsequentActivity.length), label: "Subsequent Posts", detail: "+ " + data.meta.repostsObserved + " reposts not itemized" },
+        { value: String(severe.filter((a) => a.locationInfo && a.locationInfo.category === "mappable").length), label: "Mappable Locations", detail: "Accounts with a mappable self-reported X location", cls: "hl-map" },
+        { value: String(severe.filter((a) => a.throwaway && a.throwaway.likelyThrowaway).length), label: "Likely Throwaway Accounts", detail: "Recent accounts with very few followers (see criteria below)", cls: "hl-throw" },
+        { value: String(severe.filter((a) => a.hateFocus && a.hateFocus.hateFocusLabel === "Mostly Anti-India Hate").length), label: "Mostly Anti-India Hate Accounts", detail: "At least 50% of recent sampled posts are hostile", cls: "hl-hate" }
       ];
       document.getElementById("kpis").innerHTML = cards.map((c) => `
-        <article class="kpi">
+        <article class="kpi ${c.cls || ""}">
           <div class="value">${esc(c.value)}</div>
           <div class="label">${esc(c.label)}</div>
           <div class="detail">${esc(c.detail)}</div>
@@ -430,6 +721,7 @@
               <span class="pill report">${esc(item.report)}</span>
             </div>
             <p class="summary">${esc(item.summary)}</p>
+            ${analyticsBlock(item)}
             ${latest}
           </div>
           <div class="actions">
@@ -446,8 +738,19 @@
         if (state.severeFilter === "Suspended" && item.status !== "Suspended") return false;
         if (state.severeFilter === "violent" && item.group !== "violent") return false;
         if (state.severeFilter === "hateful" && item.group !== "hateful") return false;
-        return matches(state.severeQuery, [item.handle, item.id, item.summary, item.policy, item.status, item.report, item.latest && item.latest.snippet]);
+        if (state.severeFilter === "throwaway" && !(item.throwaway && item.throwaway.likelyThrowaway)) return false;
+        if (state.severeFilter === "mostly" && !(item.hateFocus && item.hateFocus.hateFocusLabel === "Mostly Anti-India Hate")) return false;
+        if (state.severeFilter === "located" && !(item.locationInfo && item.locationInfo.category === "mappable")) return false;
+        return matches(state.severeQuery, [item.handle, item.id, item.summary, item.policy, item.status, item.report, item.latest && item.latest.snippet, item.locationInfo && item.locationInfo.display, item.locationInfo && item.locationInfo.label, item.hateFocus && item.hateFocus.hateFocusLabel]);
       });
+      const sort = state.severeSort || "default";
+      const num = (v, fallback) => (typeof v === "number" ? v : fallback);
+      if (sort === "hate") filtered.sort((a, b) => num(b.hateFocus && b.hateFocus.antiIndiaPct, -1) - num(a.hateFocus && a.hateFocus.antiIndiaPct, -1));
+      if (sort === "newest") filtered.sort((a, b) => num(a.accountAge && a.accountAge.ageDays, 1e9) - num(b.accountAge && b.accountAge.ageDays, 1e9));
+      if (sort === "followers") {
+        const fol = (a) => (a.profile && a.profile.available === false) ? 1e9 : num(a.profile && a.profile.followers, num(a.followers, 1e9));
+        filtered.sort((a, b) => fol(a) - fol(b));
+      }
       document.getElementById("severeCount").textContent = "Showing " + filtered.length + " of " + data.severeAccounts.length + " accounts.";
       document.getElementById("severeList").innerHTML = filtered.length
         ? filtered.map(severeCard).join("")
@@ -538,6 +841,10 @@
         });
         renderSevere();
       });
+      document.getElementById("severeSort").addEventListener("change", (e) => {
+        state.severeSort = e.target.value;
+        renderSevere();
+      });
       document.getElementById("activitySearch").addEventListener("input", (e) => {
         state.activityQuery = e.target.value;
         renderActivity();
@@ -558,9 +865,12 @@
           throw new Error("data.json is missing the expected account lists.");
         }
         state.data = data;
+        document.getElementById("app").hidden = false;
         renderHeader(data);
         renderKpis(data);
         renderCharts(data);
+        renderLocations(data);
+        renderSpotlights(data);
         renderSevere();
         renderActivity();
         renderOther();

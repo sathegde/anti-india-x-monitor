@@ -2,18 +2,19 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 25, 2026, 9:33 AM PT",
+    "lastChecked": "Dec 25, 2026, 1:45 PM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
     "repostsObserved": 453,
-    "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself."
+    "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself.",
+    "profileDataChecked": "Dec 25, 2026, 1:50 PM PT"
   },
   "severeAccounts": [
     {
       "handle": "DaxterNgrH8r",
       "id": "2105120024394657792",
-      "followers": 31,
+      "followers": 32,
       "status": "Active",
       "group": "violent",
       "aimedAtYou": false,
@@ -28,7 +29,64 @@
         "snippet": "Insults a senator.",
         "url": "https://x.com/DaxterNgrH8r/status/2136361373496176876"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-09-30T02:19:24.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 32,
+        "following": 164,
+        "posts": 1505,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-09-30T02:19:24.000Z",
+        "createdLabel": "Sep 30, 2026",
+        "ageDays": 86,
+        "ageLabel": "3 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Sep 2026 (3 mo old)",
+          "32 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136537130411450552"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "DonFuture666",
@@ -42,12 +100,89 @@
       "replyUrl": "https://x.com/DonFuture666/status/2136093408167182436",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-11-09T20:45:04.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 26,
+        "following": 560,
+        "posts": 764,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-11-09T20:45:04.000Z",
+        "createdLabel": "Nov 9, 2026",
+        "ageDays": 46,
+        "ageLabel": "46 days old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Nov 2026 (46 days old)",
+          "26 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 24,
+        "antiIndiaPosts": 21,
+        "antiIndiaPct": 87.5,
+        "hateFocusLabel": "Mostly Anti-India Hate",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136214845074649137",
+          "2136186471241728382",
+          "2136124234711920858",
+          "2136107935025762460",
+          "2136095883540443221",
+          "2136095786446544984",
+          "2136094797811364286",
+          "2136094589823992223",
+          "2136093582108905885",
+          "2136090381494465010",
+          "2136047225927082456",
+          "2136002199398580711",
+          "2136001896691413325",
+          "2135815561485726001",
+          "2135815068927590571",
+          "2135814695236055165",
+          "2135813748686553558",
+          "2135811580101374346",
+          "2135803041039462671",
+          "2135765213341426075",
+          "2135684540408717468"
+        ],
+        "note": "Three sampled replies were cricket banter aimed at Pakistani players and were not counted."
+      }
     },
     {
       "handle": "chainspectr89",
       "id": "1795271153499488256",
-      "followers": 326,
+      "followers": 327,
       "status": "Active",
       "group": "violent",
       "aimedAtYou": false,
@@ -62,7 +197,56 @@
         "snippet": "Laughing reaction.",
         "url": "https://x.com/chainspectr89/status/2136442996426199339"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-05-28T01:49:53.000Z",
+        "location": "Costa Rica",
+        "locationHasSlur": false,
+        "followers": 327,
+        "following": 2921,
+        "posts": 1926,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "Costa Rica",
+        "display": "Costa Rica",
+        "label": "Costa Rica",
+        "country": "Costa Rica",
+        "lat": 9.75,
+        "lng": -83.75
+      },
+      "accountAge": {
+        "createdAt": "2024-05-28T01:49:53.000Z",
+        "createdLabel": "May 28, 2024",
+        "ageDays": 941,
+        "ageLabel": "2.6 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": null
+      }
     },
     {
       "handle": "Chudlychud",
@@ -82,7 +266,60 @@
         "snippet": "Reply containing only account mentions.",
         "url": "https://x.com/Chudlychud/status/2136477127268544824"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-11-17T14:56:08.000Z",
+        "location": "blehh",
+        "locationHasSlur": false,
+        "followers": 48,
+        "following": 84,
+        "posts": 2978,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "blehh",
+        "display": "blehh",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-11-17T14:56:08.000Z",
+        "createdLabel": "Nov 17, 2024",
+        "ageDays": 768,
+        "ageLabel": "2.1 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "48 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 24,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 21, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": null
+      }
     },
     {
       "handle": "HanyuDaze_707",
@@ -102,12 +339,65 @@
         "snippet": "Repost of a comic panel with a holiday theme.",
         "url": "https://x.com/HanyuDaze_707/status/2136502499825926451"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2021-08-21T04:42:29.000Z",
+        "location": "US Embassy in Jakarta",
+        "locationHasSlur": false,
+        "followers": 0,
+        "following": 444,
+        "posts": 19756,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "US Embassy in Jakarta",
+        "display": "US Embassy in Jakarta",
+        "label": "Jakarta, Indonesia",
+        "country": "Indonesia",
+        "lat": -6.21,
+        "lng": 106.85
+      },
+      "accountAge": {
+        "createdAt": "2021-08-21T04:42:29.000Z",
+        "createdLabel": "Aug 21, 2021",
+        "ageDays": 1952,
+        "ageLabel": "5.3 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "0 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 6,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": "Only 6 authored posts were returned in the recent timeline."
+      }
     },
     {
       "handle": "McTrilliams4",
       "id": "2089362389128896512",
-      "followers": 45,
+      "followers": 44,
       "status": "Active",
       "group": "violent",
       "aimedAtYou": false,
@@ -122,12 +412,70 @@
         "snippet": "Uses a racial slur and insults a news account.",
         "url": "https://x.com/McTrilliams4/status/2136456983779971087"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-08-17T14:43:48.000Z",
+        "location": "The Deep State",
+        "locationHasSlur": false,
+        "followers": 44,
+        "following": 171,
+        "posts": 1828,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "The Deep State",
+        "display": "The Deep State",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-08-17T14:43:48.000Z",
+        "createdLabel": "Aug 17, 2026",
+        "ageDays": 130,
+        "ageLabel": "4 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Aug 2026 (4 mo old)",
+          "44 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 2,
+        "antiIndiaPct": 8.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136127693808873803",
+          "2136108163816694035"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "fokker1138",
       "id": "1232775349097811969",
-      "followers": 99,
+      "followers": 101,
       "status": "Active",
       "group": "violent",
       "aimedAtYou": false,
@@ -142,12 +490,61 @@
         "snippet": "Calls for removing immigrants described as invaders.",
         "url": "https://x.com/fokker1138/status/2136508359532822998"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2020-02-26T21:12:12.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 101,
+        "following": 338,
+        "posts": 15989,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2020-02-26T21:12:12.000Z",
+        "createdLabel": "Feb 26, 2020",
+        "ageDays": 2494,
+        "ageLabel": "6.8 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": null
+      }
     },
     {
       "handle": "5epkinD",
       "id": "193564442",
-      "followers": 119,
+      "followers": 118,
       "status": "Active",
       "group": "violent",
       "aimedAtYou": false,
@@ -156,7 +553,66 @@
       "replyUrl": "https://x.com/5epkinD/status/2136182334747779145",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2010-09-22T03:46:11.000Z",
+        "location": "NZ",
+        "locationHasSlur": false,
+        "followers": 118,
+        "following": 214,
+        "posts": 3756,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "NZ",
+        "display": "NZ",
+        "label": "New Zealand",
+        "country": "New Zealand",
+        "lat": -40.9,
+        "lng": 174.89
+      },
+      "accountAge": {
+        "createdAt": "2010-09-22T03:46:11.000Z",
+        "createdLabel": "Sep 22, 2010",
+        "ageDays": 5938,
+        "ageLabel": "16.3 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 24,
+        "antiIndiaPosts": 9,
+        "antiIndiaPct": 37.5,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136226003362197824",
+          "2136225777855397909",
+          "2136182704408506826",
+          "2136059043177451763",
+          "2136058685399130524",
+          "2136045391829471444",
+          "2135896545795113097",
+          "2135826955031494775",
+          "2135822510524624920"
+        ],
+        "note": "Includes one reply endorsing alleged racist remarks about Indian people as telling 'the truth', and one reply celebrating the death of an Indian person."
+      }
     },
     {
       "handle": "waduhek241",
@@ -176,7 +632,63 @@
         "snippet": "Short reply referring to a Somali person's skull.",
         "url": "https://x.com/waduhek241/status/2136483815245992322"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2019-01-07T20:23:54.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 14,
+        "following": 3,
+        "posts": 615,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2019-01-07T20:23:54.000Z",
+        "createdLabel": "Jan 7, 2019",
+        "ageDays": 2909,
+        "ageLabel": "8.0 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "14 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 24,
+        "antiIndiaPosts": 2,
+        "antiIndiaPct": 8.3,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 6, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2134619117470810485",
+          "2133146097405047186"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "JohnHaha9999",
@@ -190,7 +702,51 @@
       "replyUrl": "https://x.com/JohnHaha9999/status/2136170248751677709",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": false,
+        "reason": "Suspended",
+        "createdAt": null,
+        "location": null,
+        "followers": null,
+        "following": null,
+        "posts": null,
+        "protected": null
+      },
+      "locationInfo": {
+        "category": "suspended",
+        "raw": null,
+        "display": "Unavailable (suspended)",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": null,
+        "createdLabel": "Unavailable (suspended)",
+        "ageDays": null,
+        "ageLabel": "Unavailable (suspended)"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": false,
+        "signals": [],
+        "signalCount": null,
+        "reasons": [
+          "Profile unavailable because the account is suspended"
+        ]
+      },
+      "hateFocus": {
+        "sampledPosts": null,
+        "antiIndiaPosts": null,
+        "antiIndiaPct": null,
+        "hateFocusLabel": "Unavailable (Suspended)",
+        "sampleFrom": null,
+        "sampleTo": null,
+        "countedPostIds": [],
+        "note": "Timeline unavailable because the account is suspended."
+      }
     },
     {
       "handle": "murasaki291096",
@@ -210,7 +766,66 @@
         "snippet": "Insults another user, with media.",
         "url": "https://x.com/murasaki291096/status/2136444819631476819"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-05-02T15:08:46.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 15,
+        "following": 160,
+        "posts": 965,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-05-02T15:08:46.000Z",
+        "createdLabel": "May 2, 2024",
+        "ageDays": 967,
+        "ageLabel": "2.6 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "15 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 5,
+        "antiIndiaPct": 20.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 21, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136432150706868580",
+          "2136431588728827998",
+          "2136431043767079162",
+          "2136390975606137211",
+          "2136124056378442102"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "zholj2",
@@ -230,7 +845,51 @@
         "snippet": "Repost in Chinese about a neighbor criticizing a Christmas tree post.",
         "url": "https://x.com/zholj2/status/2136456962175045769"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": false,
+        "reason": "Suspended",
+        "createdAt": null,
+        "location": null,
+        "followers": null,
+        "following": null,
+        "posts": null,
+        "protected": null
+      },
+      "locationInfo": {
+        "category": "suspended",
+        "raw": null,
+        "display": "Unavailable (suspended)",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": null,
+        "createdLabel": "Unavailable (suspended)",
+        "ageDays": null,
+        "ageLabel": "Unavailable (suspended)"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": false,
+        "signals": [],
+        "signalCount": null,
+        "reasons": [
+          "Profile unavailable because the account is suspended"
+        ]
+      },
+      "hateFocus": {
+        "sampledPosts": null,
+        "antiIndiaPosts": null,
+        "antiIndiaPct": null,
+        "hateFocusLabel": "Unavailable (Suspended)",
+        "sampleFrom": null,
+        "sampleTo": null,
+        "countedPostIds": [],
+        "note": "Timeline unavailable because the account is suspended."
+      }
     },
     {
       "handle": "alex3473437",
@@ -250,7 +909,78 @@
         "snippet": "Uses an anti-Indian slur and sanitation insults.",
         "url": "https://x.com/alex3473437/status/2136414371383566788"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-11-18T00:48:28.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 2,
+        "following": 4,
+        "posts": 688,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-11-18T00:48:28.000Z",
+        "createdLabel": "Nov 18, 2026",
+        "ageDays": 37,
+        "ageLabel": "37 days old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Nov 2026 (37 days old)",
+          "2 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 15,
+        "antiIndiaPct": 60.0,
+        "hateFocusLabel": "Mostly Anti-India Hate",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136549215270801722",
+          "2136548768954933427",
+          "2136414371383566788",
+          "2136413969703457041",
+          "2136413748583878905",
+          "2136403041003937874",
+          "2136402923760558238",
+          "2136402037176963187",
+          "2136395259311788488",
+          "2136394876673720511",
+          "2136250951489212726",
+          "2136250142231826449",
+          "2136248385518911867",
+          "2136247175147577810",
+          "2136247024421077126"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "arsenalhenryj",
@@ -264,7 +994,61 @@
       "replyUrl": "https://x.com/arsenalhenryj/status/2136271728708067675",
       "extraReplyUrl": "https://x.com/arsenalhenryj/status/2136271661855101301",
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2023-08-07T04:07:36.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 60,
+        "following": 38,
+        "posts": 7222,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2023-08-07T04:07:36.000Z",
+        "createdLabel": "Aug 7, 2023",
+        "ageDays": 1236,
+        "ageLabel": "3.4 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 4,
+        "antiIndiaPct": 16.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Nov 25, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136275667553829204",
+          "2136271728708067675",
+          "2136271661855101301",
+          "2125828151888814431"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "Pr98316267",
@@ -284,12 +1068,76 @@
         "snippet": "Short approving reply.",
         "url": "https://x.com/Pr98316267/status/2136469463524401419"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2022-02-25T16:02:06.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 20,
+        "following": 27,
+        "posts": 1625,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2022-02-25T16:02:06.000Z",
+        "createdLabel": "Feb 25, 2022",
+        "ageDays": 1764,
+        "ageLabel": "4.8 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "20 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 10,
+        "antiIndiaPct": 40.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136458974748672215",
+          "2136458659500847578",
+          "2136456885876429005",
+          "2136450574480724177",
+          "2136448441202917861",
+          "2136444926124581118",
+          "2136442939773530251",
+          "2136081562760552834",
+          "2136080257610621329",
+          "2136079374038536428"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "Copeharder999",
       "id": "2084313313551306753",
-      "followers": 7,
+      "followers": 8,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -304,7 +1152,62 @@
         "snippet": "Says a group tried to invade India.",
         "url": "https://x.com/Copeharder999/status/2136361757383831843"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-08-03T16:21:03.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 8,
+        "following": 23,
+        "posts": 342,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-08-03T16:21:03.000Z",
+        "createdLabel": "Aug 3, 2026",
+        "ageDays": 144,
+        "ageLabel": "5 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Aug 2026 (5 mo old)",
+          "8 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 21, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": "Recent sample is mostly hostile toward Pakistan, Brazil and other countries, and includes posts defending India; none of the 25 sampled posts was anti-India."
+      }
     },
     {
       "handle": "FidelTrudoh",
@@ -318,7 +1221,68 @@
       "replyUrl": "https://x.com/FidelTrudoh/status/2136084646345781340",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-09-12T23:15:10.000Z",
+        "location": "Your wallet",
+        "locationHasSlur": false,
+        "followers": 38,
+        "following": 34,
+        "posts": 1187,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "Your wallet",
+        "display": "Your wallet",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-09-12T23:15:10.000Z",
+        "createdLabel": "Sep 12, 2024",
+        "ageDays": 833,
+        "ageLabel": "2.3 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "38 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 7,
+        "antiIndiaPct": 28.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 18, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136170055058788854",
+          "2136169679106556093",
+          "2136163171882975607",
+          "2136084646345781340",
+          "2136084327633142074",
+          "2135120493263085777",
+          "2135119856265773559"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "VenVonahbl",
@@ -338,12 +1302,76 @@
         "snippet": "Remarks on the number of Jewish people.",
         "url": "https://x.com/VenVonahbl/status/2136418365044609497"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-11-05T07:13:18.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 13,
+        "following": 3,
+        "posts": 1045,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-11-05T07:13:18.000Z",
+        "createdLabel": "Nov 5, 2026",
+        "ageDays": 50,
+        "ageLabel": "50 days old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Nov 2026 (50 days old)",
+          "13 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 8,
+        "antiIndiaPct": 32.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136409861772746981",
+          "2136372048222159336",
+          "2136372023609950253",
+          "2136312733662593490",
+          "2136312624229061106",
+          "2136308391140343866",
+          "2136307970585829855",
+          "2136303193432936808"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "DislocatedTaco",
       "id": "1025094283664084992",
-      "followers": 298,
+      "followers": 299,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -358,12 +1386,63 @@
         "snippet": "Sarcastic comment about a series reboot and racism.",
         "url": "https://x.com/DislocatedTaco/status/2136485079828549695"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2018-08-02T19:01:37.000Z",
+        "location": "Yet another liberal shithole",
+        "locationHasSlur": false,
+        "followers": 299,
+        "following": 855,
+        "posts": 47536,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "Yet another liberal shithole",
+        "display": "Yet another liberal shithole",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2018-08-02T19:01:37.000Z",
+        "createdLabel": "Aug 2, 2018",
+        "ageDays": 3067,
+        "ageLabel": "8.4 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136109221670523192"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "AngryFrogsWar",
       "id": "2113510454756536320",
-      "followers": 79,
+      "followers": 80,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -378,7 +1457,69 @@
         "snippet": "Mocks someone as having lost honor over soap.",
         "url": "https://x.com/AngryFrogsWar/status/2136482534359789605"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-10-23T06:07:08.000Z",
+        "location": "Appalachia, USA",
+        "locationHasSlur": false,
+        "followers": 80,
+        "following": 475,
+        "posts": 1313,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "Appalachia, USA",
+        "display": "Appalachia, USA",
+        "label": "Appalachia, USA",
+        "country": "United States",
+        "lat": 37.8,
+        "lng": -81.2
+      },
+      "accountAge": {
+        "createdAt": "2026-10-23T06:07:08.000Z",
+        "createdLabel": "Oct 23, 2026",
+        "ageDays": 63,
+        "ageLabel": "2 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "recent"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "Created Oct 2026 (2 mo old)"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 8,
+        "antiIndiaPct": 32.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136540039437767020",
+          "2136517649685254285",
+          "2136482534359789605",
+          "2136468979858231447",
+          "2136287706241958330",
+          "2136230226875257192",
+          "2136226660827750605",
+          "2136202384334315724"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "HustleRoch69878",
@@ -398,12 +1539,61 @@
         "snippet": "Insults a city and a mayor.",
         "url": "https://x.com/HustleRoch69878/status/2136382659899392417"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-03-19T16:21:28.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 440,
+        "following": 35,
+        "posts": 7487,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-03-19T16:21:28.000Z",
+        "createdLabel": "Mar 19, 2024",
+        "ageDays": 1011,
+        "ageLabel": "2.8 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 25, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": null
+      }
     },
     {
       "handle": "Mr_ZerooGG",
       "id": "1452591551704559617",
-      "followers": 345,
+      "followers": 344,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -418,7 +1608,73 @@
         "snippet": "Repost of a Christmas greeting.",
         "url": "https://x.com/Mr_ZerooGG/status/2136152074010386803"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2021-10-25T11:03:16.000Z",
+        "location": null,
+        "locationHasSlur": true,
+        "followers": 344,
+        "following": 750,
+        "posts": 14251,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": null,
+        "display": "Non-geographic (uses an anti-Indian slur)",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2021-10-25T11:03:16.000Z",
+        "createdLabel": "Oct 25, 2021",
+        "ageDays": 1887,
+        "ageLabel": "5.2 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 16,
+        "antiIndiaPct": 64.0,
+        "hateFocusLabel": "Mostly Anti-India Hate",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136149057274089566",
+          "2136149019361673363",
+          "2136148999556231390",
+          "2136148971097821222",
+          "2136148933374337285",
+          "2136148913157750834",
+          "2136148876889592072",
+          "2136148726569934993",
+          "2136148697214058982",
+          "2136148600786969013",
+          "2136148575935746165",
+          "2136148556474093692",
+          "2136148525423669728",
+          "2136148438136004979",
+          "2136148382544810248",
+          "2136148355361526087"
+        ],
+        "note": "12 of the counted posts repeat the same anti-Indian copypasta; 4 more are mocking replies ('saar', a stereotyped name, a scam accusation) in the same exchange with Indian users. Short fragments of a split sentence were not counted."
+      }
     },
     {
       "handle": "FoundingSpirit0",
@@ -438,7 +1694,62 @@
         "snippet": "Hostile remark about transgender people.",
         "url": "https://x.com/FoundingSpirit0/status/2136409359047426155"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2025-07-27T20:19:25.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 21,
+        "following": 1,
+        "posts": 325,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2025-07-27T20:19:25.000Z",
+        "createdLabel": "Jul 27, 2025",
+        "ageDays": 516,
+        "ageLabel": "17 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "21 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136102636005081497"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "rafin478",
@@ -458,7 +1769,64 @@
         "snippet": "Insults another user in an argument about Epstein and Bangladesh.",
         "url": "https://x.com/rafin478/status/2136510494928498842"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-07-18T03:54:22.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 29,
+        "following": 79,
+        "posts": 5175,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-07-18T03:54:22.000Z",
+        "createdLabel": "Jul 18, 2024",
+        "ageDays": 890,
+        "ageLabel": "2.4 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "29 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 3,
+        "antiIndiaPct": 12.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136388647373152325",
+          "2136108416657678845",
+          "2135997494559670291"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "roxen2389762190",
@@ -478,7 +1846,56 @@
         "snippet": "Repost of a report that a software company may cut tens of thousands of jobs.",
         "url": "https://x.com/roxen2389762190/status/2136514268661240201"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-09-28T12:30:35.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 330,
+        "following": 667,
+        "posts": 128782,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-09-28T12:30:35.000Z",
+        "createdLabel": "Sep 28, 2024",
+        "ageDays": 818,
+        "ageLabel": "2.2 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 1,
+        "antiIndiaPosts": 0,
+        "antiIndiaPct": 0.0,
+        "hateFocusLabel": "Limited sample",
+        "sampleFrom": "Dec 25, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [],
+        "note": "Only 1 authored post in the recent timeline; the other 24 recent items were reposts, which were excluded."
+      }
     },
     {
       "handle": "imkokeshi07",
@@ -498,7 +1915,67 @@
         "snippet": "Uses an anti-Indian slur while mocking India's fighter program.",
         "url": "https://x.com/imkokeshi07/status/2136407392510455968"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2020-05-02T16:11:48.000Z",
+        "location": "Twitter",
+        "locationHasSlur": false,
+        "followers": 5,
+        "following": 50,
+        "posts": 258,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "Twitter",
+        "display": "Twitter",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2020-05-02T16:11:48.000Z",
+        "createdLabel": "May 2, 2020",
+        "ageDays": 2428,
+        "ageLabel": "6.6 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "5 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 6,
+        "antiIndiaPct": 24.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 21, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136407392510455968",
+          "2136096205205541298",
+          "2135460862039142903",
+          "2135459501343936982",
+          "2135457328262734330",
+          "2135394686605119546"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "hottea2026",
@@ -518,7 +1995,68 @@
         "snippet": "Sarcastic remark about calorie limits.",
         "url": "https://x.com/hottea2026/status/2136486691971977403"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-02-04T19:45:59.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 30,
+        "following": 11,
+        "posts": 4304,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-02-04T19:45:59.000Z",
+        "createdLabel": "Feb 4, 2026",
+        "ageDays": 324,
+        "ageLabel": "11 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Feb 2026 (11 mo old)",
+          "30 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 5,
+        "antiIndiaPct": 20.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136480968181526555",
+          "2136363542332772863",
+          "2136318780825391417",
+          "2136102362049573148",
+          "2136101708237344854"
+        ],
+        "note": "Includes one reply endorsing alleged racist remarks about Indian people."
+      }
     },
     {
       "handle": "Boppity_Bop_",
@@ -538,7 +2076,58 @@
         "snippet": "Calls politicians domestic terrorists and says they should be hanged for treason.",
         "url": "https://x.com/Boppity_Bop_/status/2136253709474770982"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2022-04-18T03:16:27.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 72,
+        "following": 70,
+        "posts": 4780,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2022-04-18T03:16:27.000Z",
+        "createdLabel": "Apr 18, 2022",
+        "ageDays": 1712,
+        "ageLabel": "4.7 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136128006485868668"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "17Pistonbolt",
@@ -552,7 +2141,64 @@
       "replyUrl": "https://x.com/17Pistonbolt/status/2136203195122958621",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2021-10-18T05:06:59.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 6,
+        "following": 32,
+        "posts": 378,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2021-10-18T05:06:59.000Z",
+        "createdLabel": "Oct 18, 2021",
+        "ageDays": 1894,
+        "ageLabel": "5.2 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "6 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 3,
+        "antiIndiaPct": 12.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Nov 15, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136203195122958621",
+          "2134914943128616975",
+          "2133899051456487535"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "BizDevGrow",
@@ -572,7 +2218,63 @@
         "snippet": "Uses a racial slur in a short reply.",
         "url": "https://x.com/BizDevGrow/status/2136505119814594835"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2025-08-27T19:40:08.000Z",
+        "location": "Texas",
+        "locationHasSlur": false,
+        "followers": 148,
+        "following": 80,
+        "posts": 4613,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "Texas",
+        "display": "Texas",
+        "label": "Texas, USA",
+        "country": "United States",
+        "lat": 31.0,
+        "lng": -99.0
+      },
+      "accountAge": {
+        "createdAt": "2025-08-27T19:40:08.000Z",
+        "createdLabel": "Aug 27, 2025",
+        "ageDays": 485,
+        "ageLabel": "16 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 6,
+        "antiIndiaPct": 24.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136571703748943977",
+          "2136275213004521866",
+          "2136261553683038678",
+          "2136201136915026148",
+          "2136193426383331614",
+          "2136193044554875032"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "_zarda",
@@ -592,7 +2294,71 @@
         "snippet": "Repost arguing that a feminist man is a fraud.",
         "url": "https://x.com/_zarda/status/2136495284758933552"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2016-04-18T12:25:25.000Z",
+        "location": "India",
+        "locationHasSlur": false,
+        "followers": 81,
+        "following": 92,
+        "posts": 13285,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "India",
+        "display": "India",
+        "label": "India",
+        "country": "India",
+        "lat": 20.59,
+        "lng": 78.96
+      },
+      "accountAge": {
+        "createdAt": "2016-04-18T12:25:25.000Z",
+        "createdLabel": "Apr 18, 2016",
+        "ageDays": 3903,
+        "ageLabel": "10.7 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 14,
+        "antiIndiaPct": 56.0,
+        "hateFocusLabel": "Mostly Anti-India Hate",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136434328263688539",
+          "2136375158965457342",
+          "2136373416701911338",
+          "2136371642679058905",
+          "2136367983819923840",
+          "2136366966323728803",
+          "2136236270250869078",
+          "2136234940107018249",
+          "2136233218684907713",
+          "2136232282319122662",
+          "2136231150544896311",
+          "2136230305233322124",
+          "2136229155511669042",
+          "2136207194693742609"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "sleepiestneet",
@@ -612,7 +2378,66 @@
         "snippet": "Tells someone to leave and not come back, with a threat.",
         "url": "https://x.com/sleepiestneet/status/2136468511467962464"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-12-24T01:50:02.000Z",
+        "location": "Purgatory",
+        "locationHasSlur": false,
+        "followers": 0,
+        "following": 5,
+        "posts": 121,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "non_geographic",
+        "raw": "Purgatory",
+        "display": "Purgatory",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-12-24T01:50:02.000Z",
+        "createdLabel": "Dec 24, 2026",
+        "ageDays": 1,
+        "ageLabel": "1 day old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers",
+          "low_posts"
+        ],
+        "signalCount": 3,
+        "reasons": [
+          "Created Dec 2026 (1 day old)",
+          "0 followers",
+          "121 total posts"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": true
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 25, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136572211180003667"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "DaoistFart",
@@ -632,12 +2457,72 @@
         "snippet": "Compares an Indian city with Jakarta.",
         "url": "https://x.com/DaoistFart/status/2136491129990414694"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-11-27T04:47:06.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 13,
+        "following": 34,
+        "posts": 216,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-11-27T04:47:06.000Z",
+        "createdLabel": "Nov 27, 2026",
+        "ageDays": 28,
+        "ageLabel": "28 days old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Nov 2026 (28 days old)",
+          "13 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 4,
+        "antiIndiaPct": 16.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 20, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136192915399643275",
+          "2136066868914114684",
+          "2135655064702484731",
+          "2135568013424464246"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "sirwinsalot8",
       "id": "1046845622",
-      "followers": 236,
+      "followers": 237,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -652,12 +2537,65 @@
         "snippet": "Repost of a crude holiday joke with media.",
         "url": "https://x.com/sirwinsalot8/status/2136506183653466562"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2012-12-30T04:47:49.000Z",
+        "location": "Albion",
+        "locationHasSlur": false,
+        "followers": 237,
+        "following": 67,
+        "posts": 33886,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "Albion",
+        "display": "Albion",
+        "label": "Albion (Britain)",
+        "country": "United Kingdom",
+        "lat": 52.5,
+        "lng": -1.5
+      },
+      "accountAge": {
+        "createdAt": "2012-12-30T04:47:49.000Z",
+        "createdLabel": "Dec 30, 2012",
+        "ageDays": 5108,
+        "ageLabel": "14.0 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 3,
+        "antiIndiaPct": 12.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136397357801496640",
+          "2136383534344405165",
+          "2136382827201450062"
+        ],
+        "note": "Includes one reply endorsing alleged racist remarks about Indian people."
+      }
     },
     {
       "handle": "alekafund",
       "id": "1451951823078658051",
-      "followers": 70,
+      "followers": 71,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -666,7 +2604,60 @@
       "replyUrl": "https://x.com/alekafund/status/2136171891534549310",
       "extraReplyUrl": null,
       "latest": null,
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2021-10-23T16:41:14.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 71,
+        "following": 533,
+        "posts": 1104,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2021-10-23T16:41:14.000Z",
+        "createdLabel": "Oct 23, 2021",
+        "ageDays": 1889,
+        "ageLabel": "5.2 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 3,
+        "antiIndiaPct": 12.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 15, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136520226095399347",
+          "2136171891534549310",
+          "2135878534631465102"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "nick_alldag",
@@ -686,12 +2677,64 @@
         "snippet": "Repost questioning a former president's birth certificate.",
         "url": "https://x.com/nick_alldag/status/2136237674851873143"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2023-03-17T05:47:25.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 519,
+        "following": 810,
+        "posts": 16087,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2023-03-17T05:47:25.000Z",
+        "createdLabel": "Mar 17, 2023",
+        "ageDays": 1379,
+        "ageLabel": "3.8 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 2,
+        "antiIndiaPct": 8.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136280397973786629",
+          "2136234452774985800"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "fengxingfa",
       "id": "2111411643020439552",
-      "followers": 30,
+      "followers": 31,
       "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
@@ -706,7 +2749,67 @@
         "snippet": "Chinese-language comment about military strength.",
         "url": "https://x.com/fengxingfa/status/2136457768924246413"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-10-17T11:03:22.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 31,
+        "following": 226,
+        "posts": 1076,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-10-17T11:03:22.000Z",
+        "createdLabel": "Oct 17, 2026",
+        "ageDays": 69,
+        "ageLabel": "2 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Oct 2026 (2 mo old)",
+          "31 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 4,
+        "antiIndiaPct": 16.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136356177047064983",
+          "2136332886815187178",
+          "2136315471461056679",
+          "2136173664064446853"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "zotbea",
@@ -726,7 +2829,65 @@
         "snippet": "Repost in French alleging missing Ukraine aid.",
         "url": "https://x.com/zotbea/status/2136482737045348754"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-11-05T17:40:40.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 21,
+        "following": 238,
+        "posts": 1068,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2026-11-05T17:40:40.000Z",
+        "createdLabel": "Nov 5, 2026",
+        "ageDays": 50,
+        "ageLabel": "50 days old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Nov 2026 (50 days old)",
+          "21 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 2,
+        "antiIndiaPct": 8.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 24, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136387754477105630",
+          "2136150060291502184"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "Michael32240952",
@@ -746,7 +2907,59 @@
         "snippet": "Repost inviting people to hang out during the holiday.",
         "url": "https://x.com/Michael32240952/status/2136460606907556296"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2025-10-03T22:05:18.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 114,
+        "following": 127,
+        "posts": 3483,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2025-10-03T22:05:18.000Z",
+        "createdLabel": "Oct 3, 2025",
+        "ageDays": 447,
+        "ageLabel": "15 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 2,
+        "antiIndiaPct": 8.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 22, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136092137477624308",
+          "2135789998326620382"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "FVNightlock",
@@ -766,7 +2979,58 @@
         "snippet": "Repost about a New York Senate bill being terminated after a funeral.",
         "url": "https://x.com/FVNightlock/status/2136356291643601203"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2013-03-08T06:58:53.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 77,
+        "following": 268,
+        "posts": 7443,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2013-03-08T06:58:53.000Z",
+        "createdLabel": "Mar 8, 2013",
+        "ageDays": 5040,
+        "ageLabel": "13.8 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 4.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 19, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136087426473050401"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "JoeBran77444517",
@@ -786,7 +3050,60 @@
         "snippet": "Laughing reply with gift emoji.",
         "url": "https://x.com/JoeBran77444517/status/2136514100565786818"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2022-04-26T12:32:00.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 84,
+        "following": 85,
+        "posts": 6582,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2022-04-26T12:32:00.000Z",
+        "createdLabel": "Apr 26, 2022",
+        "ageDays": 1704,
+        "ageLabel": "4.7 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 3,
+        "antiIndiaPct": 12.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 25, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136575846630711485",
+          "2136519040612905019",
+          "2136462814361301260"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "Devvgjha",
@@ -806,7 +3123,68 @@
         "snippet": "Repost of a Christmas religious greeting.",
         "url": "https://x.com/Devvgjha/status/2136299526202003469"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2025-06-25T09:26:26.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 171,
+        "following": 2365,
+        "posts": 2408,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2025-06-25T09:26:26.000Z",
+        "createdLabel": "Jun 25, 2025",
+        "ageDays": 548,
+        "ageLabel": "18 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [],
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 11,
+        "antiIndiaPct": 44.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136214286330700161",
+          "2136185798215254260",
+          "2136185089260483069",
+          "2136158097278370035",
+          "2136151120271856030",
+          "2136149830372401463",
+          "2136149660968567064",
+          "2136136664405975222",
+          "2136122972507349358",
+          "2136012079333310794",
+          "2135972912775700540"
+        ],
+        "note": null
+      }
     },
     {
       "handle": "hfj810375",
@@ -826,7 +3204,70 @@
         "snippet": "Repost criticizing a sports body over Gaza.",
         "url": "https://x.com/hfj810375/status/2136512914857267224"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2026-03-07T21:49:19.000Z",
+        "location": "Canada",
+        "locationHasSlur": false,
+        "followers": 10,
+        "following": 60,
+        "posts": 3666,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "mappable",
+        "raw": "Canada",
+        "display": "Canada",
+        "label": "Canada",
+        "country": "Canada",
+        "lat": 56.13,
+        "lng": -106.35
+      },
+      "accountAge": {
+        "createdAt": "2026-03-07T21:49:19.000Z",
+        "createdLabel": "Mar 7, 2026",
+        "ageDays": 293,
+        "ageLabel": "10 mo old"
+      },
+      "throwaway": {
+        "likelyThrowaway": true,
+        "evaluable": true,
+        "signals": [
+          "recent",
+          "few_followers"
+        ],
+        "signalCount": 2,
+        "reasons": [
+          "Created Mar 2026 (10 mo old)",
+          "10 followers"
+        ],
+        "allSignals": {
+          "recentAccount": true,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 13,
+        "antiIndiaPosts": 7,
+        "antiIndiaPct": 53.8,
+        "hateFocusLabel": "Mostly Anti-India Hate",
+        "sampleFrom": "Nov 28, 2026",
+        "sampleTo": "Dec 24, 2026",
+        "countedPostIds": [
+          "2136334978904711675",
+          "2136334573697192411",
+          "2136320501413011529",
+          "2136320472661016713",
+          "2136186422440890427",
+          "2134004110341144957",
+          "2126755236815794180"
+        ],
+        "note": "Only 13 authored posts were returned in the recent timeline."
+      }
     },
     {
       "handle": "OShajib27289",
@@ -846,7 +3287,67 @@
         "snippet": "Mocks another user in an argument.",
         "url": "https://x.com/OShajib27289/status/2136497546738733276"
       },
-      "report": "Not yet reported"
+      "report": "Not yet reported",
+      "profile": {
+        "available": true,
+        "reason": null,
+        "createdAt": "2024-01-01T04:32:23.000Z",
+        "location": null,
+        "locationHasSlur": false,
+        "followers": 36,
+        "following": 497,
+        "posts": 2019,
+        "protected": false,
+        "fetchedAt": "Dec 25, 2026, 1:43 PM PT"
+      },
+      "locationInfo": {
+        "category": "unlisted",
+        "raw": null,
+        "display": "Not listed",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
+      },
+      "accountAge": {
+        "createdAt": "2024-01-01T04:32:23.000Z",
+        "createdLabel": "Jan 1, 2024",
+        "ageDays": 1089,
+        "ageLabel": "3.0 yr old"
+      },
+      "throwaway": {
+        "likelyThrowaway": false,
+        "evaluable": true,
+        "signals": [
+          "few_followers"
+        ],
+        "signalCount": 1,
+        "reasons": [
+          "36 followers"
+        ],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": true,
+          "lowPostCount": false
+        }
+      },
+      "hateFocus": {
+        "sampledPosts": 25,
+        "antiIndiaPosts": 6,
+        "antiIndiaPct": 24.0,
+        "hateFocusLabel": "Mixed / Recurring",
+        "sampleFrom": "Dec 23, 2026",
+        "sampleTo": "Dec 25, 2026",
+        "countedPostIds": [
+          "2136072935127544096",
+          "2136072511851045027",
+          "2136072287564800199",
+          "2136045751507791908",
+          "2136015685755249126",
+          "2135953026791907524"
+        ],
+        "note": null
+      }
     }
   ],
   "subsequentActivity": [
@@ -3607,5 +6108,104 @@
       "replyUrl": "https://x.com/Jojojosh2000000/status/2136081193732821071",
       "extraReplyUrl": null
     }
-  ]
+  ],
+  "analytics": {
+    "generatedAt": "Dec 25, 2026, 1:50 PM PT",
+    "profileSource": "Live X API profile lookups by numeric account ID and each account's recent authored posts (reposts excluded), fetched Dec 25, 2026 around 1:43 PM PT.",
+    "locations": {
+      "title": "Self-Reported X Profile Locations",
+      "caption": "Based solely on public self-reported X profile locations (unverified). Accounts with blank or non-geographic locations are shown in the breakdown.",
+      "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
+      "counts": {
+        "mappable": 8,
+        "unlisted": 27,
+        "non_geographic": 7,
+        "suspended": 2
+      },
+      "places": [
+        {
+          "label": "Costa Rica",
+          "count": 1
+        },
+        {
+          "label": "Jakarta, Indonesia",
+          "count": 1
+        },
+        {
+          "label": "New Zealand",
+          "count": 1
+        },
+        {
+          "label": "Appalachia, USA",
+          "count": 1
+        },
+        {
+          "label": "Texas, USA",
+          "count": 1
+        },
+        {
+          "label": "India",
+          "count": 1
+        },
+        {
+          "label": "Albion (Britain)",
+          "count": 1
+        },
+        {
+          "label": "Canada",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "label": "United States",
+          "count": 2
+        },
+        {
+          "label": "Costa Rica",
+          "count": 1
+        },
+        {
+          "label": "Indonesia",
+          "count": 1
+        },
+        {
+          "label": "New Zealand",
+          "count": 1
+        },
+        {
+          "label": "India",
+          "count": 1
+        },
+        {
+          "label": "United Kingdom",
+          "count": 1
+        },
+        {
+          "label": "Canada",
+          "count": 1
+        }
+      ]
+    },
+    "throwaway": {
+      "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
+      "caveat": "This is a heuristic based on public profile data, not proof that an account is disposable. Suspended accounts cannot be evaluated because their profiles are unavailable.",
+      "count": 12,
+      "evaluable": 42,
+      "suspendedNotEvaluable": 2
+    },
+    "hateFocus": {
+      "method": "For each active account, up to 25 of its most recent authored posts and replies were fetched live from X (reposts excluded) and each was reviewed for anti-India, anti-Indian or anti-Hindu hostility, using the post it replied to for context. The share is the number of hostile posts divided by the number sampled.",
+      "thresholds": "Mostly Anti-India Hate: at least 3 sampled posts and at least 50% hostile. Mixed / Recurring: 20% to under 50% hostile, or at least 2 hostile posts. Isolated / Low Share: otherwise. Limited sample: fewer than 3 authored posts. Suspended accounts: unavailable.",
+      "caveat": "Shares describe only the recent sample, not the account's entire history. Every one of the 44 accounts was included in the original audit for severe anti-India hostility.",
+      "labels": {
+        "Isolated / Low Share": 12,
+        "Mostly Anti-India Hate": 5,
+        "Mixed / Recurring": 24,
+        "Unavailable (Suspended)": 2,
+        "Limited sample": 1
+      },
+      "mostlyCount": 5
+    }
+  }
 }

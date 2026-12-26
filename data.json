@@ -1694,7 +1694,7 @@
       "connectedFrom": null
     },
     {
-      "handle": "PoopjeetSlayerX",
+      "handle": "PoopjeetSlayerZ",
       "id": "1452591551704559617",
       "followers": 344,
       "status": "Active",
@@ -1702,14 +1702,14 @@
       "aimedAtYou": false,
       "policy": "Hateful Conduct",
       "summary": "Uses anti-Indian slurs and derogatory insults; bio states ragebaiting Indians is addictive (2 replies).",
-      "replyUrl": "https://x.com/PoopjeetSlayerX/status/2136046259878363224",
-      "extraReplyUrl": "https://x.com/PoopjeetSlayerX/status/2136050146714722408",
+      "replyUrl": "https://x.com/PoopjeetSlayerZ/status/2136046259878363224",
+      "extraReplyUrl": "https://x.com/PoopjeetSlayerZ/status/2136050146714722408",
       "latest": {
         "id": "2136152074010386803",
         "at": "Dec 24, 2026, 9:28 AM PT",
         "kind": "repost",
         "snippet": "Repost of a Christmas greeting.",
-        "url": "https://x.com/PoopjeetSlayerX/status/2136152074010386803"
+        "url": "https://x.com/PoopjeetSlayerZ/status/2136152074010386803"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1783,7 +1783,8 @@
       "accountBasedIn": null,
       "connectedFrom": null,
       "previousHandles": [
-        "Mr_ZerooGG"
+        "Mr_ZerooGG",
+        "PoopjeetSlayerX"
       ]
     },
     {

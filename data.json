@@ -1694,7 +1694,7 @@
       "connectedFrom": null
     },
     {
-      "handle": "Mr_ZerooGG",
+      "handle": "PoopjeetSlayerX",
       "id": "1452591551704559617",
       "followers": 344,
       "status": "Active",
@@ -1702,14 +1702,14 @@
       "aimedAtYou": false,
       "policy": "Hateful Conduct",
       "summary": "Uses anti-Indian slurs and derogatory insults; bio states ragebaiting Indians is addictive (2 replies).",
-      "replyUrl": "https://x.com/Mr_ZerooGG/status/2136046259878363224",
-      "extraReplyUrl": "https://x.com/Mr_ZerooGG/status/2136050146714722408",
+      "replyUrl": "https://x.com/PoopjeetSlayerX/status/2136046259878363224",
+      "extraReplyUrl": "https://x.com/PoopjeetSlayerX/status/2136050146714722408",
       "latest": {
         "id": "2136152074010386803",
         "at": "Dec 24, 2026, 9:28 AM PT",
         "kind": "repost",
         "snippet": "Repost of a Christmas greeting.",
-        "url": "https://x.com/Mr_ZerooGG/status/2136152074010386803"
+        "url": "https://x.com/PoopjeetSlayerX/status/2136152074010386803"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1781,7 +1781,10 @@
         "note": "12 of the counted posts repeat the same anti-Indian copypasta; 4 more are mocking replies ('saar', a stereotyped name, a scam accusation) in the same exchange with Indian users. Short fragments of a split sentence were not counted."
       },
       "accountBasedIn": null,
-      "connectedFrom": null
+      "connectedFrom": null,
+      "previousHandles": [
+        "Mr_ZerooGG"
+      ]
     },
     {
       "handle": "FoundingSpirit0",

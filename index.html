@@ -801,6 +801,7 @@
           <div>
             <div class="acct-top">
               <a class="handle" href="https://x.com/${esc(item.handle)}" target="_blank" rel="noopener noreferrer">@${esc(item.handle)}</a>
+              ${item.previousHandles && item.previousHandles.length ? `<span class="uid">formerly @${esc(item.previousHandles.join(", @"))}</span>` : ""}
               <span class="uid">${esc(item.id)}</span>
               <span class="pill ${statusClass(item.status)}">${esc(item.status)}</span>
               <span class="pill ${item.group === "violent" ? "violent" : "hateful"}">${esc(item.policy)}</span>
@@ -827,7 +828,7 @@
         if (state.severeFilter === "throwaway" && !(item.throwaway && item.throwaway.likelyThrowaway)) return false;
         if (state.severeFilter === "mostly" && !(item.hateFocus && item.hateFocus.hateFocusLabel === "Mostly Anti-India Hate")) return false;
         if (state.severeFilter === "located" && !(item.locationInfo && item.locationInfo.category === "mappable")) return false;
-        return matches(state.severeQuery, [item.handle, item.id, item.summary, item.policy, item.status, item.report, item.latest && item.latest.snippet, item.locationInfo && item.locationInfo.display, item.locationInfo && item.locationInfo.label, item.hateFocus && item.hateFocus.hateFocusLabel]);
+        return matches(state.severeQuery, [item.handle, (item.previousHandles || []).join(" "), item.id, item.summary, item.policy, item.status, item.report, item.latest && item.latest.snippet, item.locationInfo && item.locationInfo.display, item.locationInfo && item.locationInfo.label, item.hateFocus && item.hateFocus.hateFocusLabel]);
       });
       const sort = state.severeSort || "default";
       const num = (v, fallback) => (typeof v === "number" ? v : fallback);

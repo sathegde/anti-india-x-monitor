@@ -2,7 +2,7 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 25, 2026, 6:11 PM PT",
+    "lastChecked": "Dec 27, 2026, 8:00 AM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
@@ -16,7 +16,7 @@
       "handle": "DaxterNgrH8r",
       "id": "2105120024394657792",
       "followers": 32,
-      "status": "Active",
+      "status": "Suspended",
       "group": "violent",
       "aimedAtYou": false,
       "policy": "Violent Speech, Hateful Conduct",
@@ -32,23 +32,21 @@
       },
       "report": "Not yet reported",
       "profile": {
-        "available": true,
-        "reason": null,
-        "createdAt": "2026-09-30T02:19:24.000Z",
+        "available": false,
+        "reason": "Suspended",
+        "createdAt": null,
         "location": null,
-        "locationHasSlur": false,
-        "followers": 32,
-        "following": 164,
-        "posts": 1505,
-        "protected": false,
-        "fetchedAt": "Dec 25, 2026, 1:43 PM PT",
+        "followers": null,
+        "following": null,
+        "posts": null,
+        "protected": null,
         "accountBasedIn": null,
         "connectedFrom": null
       },
       "locationInfo": {
-        "category": "unlisted",
+        "category": "suspended",
         "raw": null,
-        "display": "Not listed",
+        "display": "Unavailable (suspended)",
         "label": null,
         "country": null,
         "lat": null,
@@ -61,34 +59,23 @@
         "ageLabel": "3 mo old"
       },
       "throwaway": {
-        "likelyThrowaway": true,
-        "evaluable": true,
-        "signals": [
-          "recent",
-          "few_followers"
-        ],
-        "signalCount": 2,
+        "likelyThrowaway": false,
+        "evaluable": false,
+        "signals": [],
+        "signalCount": null,
         "reasons": [
-          "Created Sep 2026 (3 mo old)",
-          "32 followers"
-        ],
-        "allSignals": {
-          "recentAccount": true,
-          "fewFollowers": true,
-          "lowPostCount": false
-        }
+          "Profile unavailable because the account is suspended"
+        ]
       },
       "hateFocus": {
-        "sampledPosts": 25,
-        "antiIndiaPosts": 1,
-        "antiIndiaPct": 4,
-        "hateFocusLabel": "Isolated / Low Share",
-        "sampleFrom": "Dec 24, 2026",
-        "sampleTo": "Dec 25, 2026",
-        "countedPostIds": [
-          "2136537130411450552"
-        ],
-        "note": null
+        "sampledPosts": null,
+        "antiIndiaPosts": null,
+        "antiIndiaPct": null,
+        "hateFocusLabel": "Unavailable (Suspended)",
+        "sampleFrom": null,
+        "sampleTo": null,
+        "countedPostIds": [],
+        "note": "Timeline unavailable because the account is suspended."
       },
       "accountBasedIn": null,
       "connectedFrom": null
@@ -8201,9 +8188,9 @@
       "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
       "counts": {
         "mappable": 8,
-        "unlisted": 27,
+        "unlisted": 26,
         "non_geographic": 7,
-        "suspended": 2
+        "suspended": 3
       },
       "places": [
         {
@@ -8274,19 +8261,19 @@
     "throwaway": {
       "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
       "caveat": "This is a heuristic based on public profile data, not proof that an account is disposable. Suspended accounts cannot be evaluated because their profiles are unavailable.",
-      "count": 12,
-      "evaluable": 42,
-      "suspendedNotEvaluable": 2
+      "count": 11,
+      "evaluable": 41,
+      "suspendedNotEvaluable": 3
     },
     "hateFocus": {
       "method": "For each active account, up to 25 of its most recent authored posts and replies were fetched live from X (reposts excluded) and each was reviewed for anti-India, anti-Indian or anti-Hindu hostility, using the post it replied to for context. The share is the number of hostile posts divided by the number sampled.",
       "thresholds": "Mostly Anti-India Hate: at least 3 sampled posts and at least 50% hostile. Mixed / Recurring: 20% to under 50% hostile, or at least 2 hostile posts. Isolated / Low Share: otherwise. Limited sample: fewer than 3 authored posts. Suspended accounts: unavailable.",
       "caveat": "Shares describe only the recent sample, not the account's entire history. Every one of the 44 accounts was included in the original audit for severe anti-India hostility.",
       "labels": {
-        "Isolated / Low Share": 12,
+        "Isolated / Low Share": 11,
         "Mostly Anti-India Hate": 5,
         "Mixed / Recurring": 24,
-        "Unavailable (Suspended)": 2,
+        "Unavailable (Suspended)": 3,
         "Limited sample": 1
       },
       "mostlyCount": 5

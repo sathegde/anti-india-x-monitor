@@ -875,7 +875,7 @@
       "handle": "zholj2",
       "id": "1591374856813019136",
       "followers": 1583,
-      "status": "Suspended",
+      "status": "Active",
       "group": "hateful",
       "aimedAtYou": false,
       "policy": "Hateful Conduct",
@@ -883,58 +883,65 @@
       "replyUrl": "https://x.com/zholj2/status/2136047507209966008",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2136456962175045769",
-        "at": "Dec 25, 2026, 5:40 AM PT",
+        "id": "2137163315273150589",
+        "at": "Dec 27, 2026, 4:26 AM PT",
         "kind": "repost",
-        "snippet": "Repost in Chinese about a neighbor criticizing a Christmas tree post.",
-        "url": "https://x.com/zholj2/status/2136456962175045769"
+        "snippet": "Repost in Chinese about an economic analysis of China.",
+        "url": "https://x.com/zholj2/status/2137163315273150589"
       },
       "report": "Not yet reported",
       "profile": {
-        "available": false,
-        "reason": "Suspended",
-        "createdAt": null,
-        "location": null,
-        "followers": null,
-        "following": null,
-        "posts": null,
-        "protected": null,
+        "available": true,
+        "reason": null,
+        "createdAt": "2022-11-12T10:18:39.000Z",
+        "location": "中南海，北京",
+        "locationHasSlur": false,
+        "followers": 1583,
+        "following": 3730,
+        "posts": 24922,
+        "protected": false,
+        "fetchedAt": "Dec 27, 2026, 1:45 PM PT",
         "accountBasedIn": null,
         "connectedFrom": null
       },
       "locationInfo": {
-        "category": "suspended",
-        "raw": null,
-        "display": "Unavailable (suspended)",
-        "label": null,
-        "country": null,
-        "lat": null,
-        "lng": null
+        "category": "mappable",
+        "raw": "中南海，北京",
+        "display": "中南海，北京",
+        "label": "Beijing, China",
+        "country": "China",
+        "lat": 39.9,
+        "lng": 116.41
       },
       "accountAge": {
-        "createdAt": null,
-        "createdLabel": "Unavailable (suspended)",
-        "ageDays": null,
-        "ageLabel": "Unavailable (suspended)"
+        "createdAt": "2022-11-12T10:18:39.000Z",
+        "createdLabel": "Nov 12, 2022",
+        "ageDays": 1506,
+        "ageLabel": "4.1 yr old"
       },
       "throwaway": {
         "likelyThrowaway": false,
-        "evaluable": false,
+        "evaluable": true,
         "signals": [],
-        "signalCount": null,
-        "reasons": [
-          "Profile unavailable because the account is suspended"
-        ]
+        "signalCount": 0,
+        "reasons": [],
+        "allSignals": {
+          "recentAccount": false,
+          "fewFollowers": false,
+          "lowPostCount": false
+        }
       },
       "hateFocus": {
-        "sampledPosts": null,
-        "antiIndiaPosts": null,
-        "antiIndiaPct": null,
-        "hateFocusLabel": "Unavailable (Suspended)",
-        "sampleFrom": null,
-        "sampleTo": null,
-        "countedPostIds": [],
-        "note": "Timeline unavailable because the account is suspended."
+        "sampledPosts": 10,
+        "antiIndiaPosts": 1,
+        "antiIndiaPct": 10.0,
+        "hateFocusLabel": "Isolated / Low Share",
+        "sampleFrom": "Dec 25, 2026",
+        "sampleTo": "Dec 26, 2026",
+        "countedPostIds": [
+          "2136767735648677986"
+        ],
+        "note": "Only 10 authored posts were returned in the recent timeline."
       },
       "accountBasedIn": null,
       "connectedFrom": null
@@ -8676,6 +8683,14 @@
       "continuingAntiIndian": false
     },
     {
+      "id": "2136899858263052421",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 11:00 AM PT",
+      "snippet": "Replies in Chinese, using a slur for Chinese people and saying they accepted mass killings under Mao.",
+      "url": "https://x.com/zholj2/status/2136899858263052421",
+      "continuingAntiIndian": false
+    },
+    {
       "id": "2136899787131916622",
       "handle": "DislocatedTaco",
       "at": "Dec 26, 2026, 10:59 AM PT",
@@ -8825,6 +8840,14 @@
       "at": "Dec 26, 2026, 10:24 AM PT",
       "snippet": "Replies: All that money and all that drama, just for Mickey Mouse ring? Lakers fans have every right to be pissed",
       "url": "https://x.com/DislocatedTaco/status/2136890949783687667",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136890661479833654",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 10:23 AM PT",
+      "snippet": "Replies in Chinese with a short appeal invoking Mao.",
+      "url": "https://x.com/zholj2/status/2136890661479833654",
       "continuingAntiIndian": false
     },
     {
@@ -9852,6 +9875,38 @@
       "continuingAntiIndian": false
     },
     {
+      "id": "2136771904149057826",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 2:31 AM PT",
+      "snippet": "Replies to a holiday greeting with hostile claims about Black Americans and Democratic politicians.",
+      "url": "https://x.com/zholj2/status/2136771904149057826",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136768730377912388",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 2:18 AM PT",
+      "snippet": "Replies with a hostile remark suggesting Black people will murder the recipient.",
+      "url": "https://x.com/zholj2/status/2136768730377912388",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136768187203264750",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 2:16 AM PT",
+      "snippet": "Uses a racial slur and says Black people are not civilized.",
+      "url": "https://x.com/zholj2/status/2136768187203264750",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136767735648677986",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 2:15 AM PT",
+      "snippet": "Compares Indians to Black people using a racial slur and repeats demeaning stereotypes.",
+      "url": "https://x.com/zholj2/status/2136767735648677986",
+      "continuingAntiIndian": true
+    },
+    {
       "id": "2136765477464711253",
       "handle": "rafin478",
       "at": "Dec 26, 2026, 2:06 AM PT",
@@ -9889,6 +9944,14 @@
       "at": "Dec 26, 2026, 1:47 AM PT",
       "snippet": "Replies: 弄个开源大模型",
       "url": "https://x.com/zotbea/status/2136760866879995968",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136760270987067643",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 1:45 AM PT",
+      "snippet": "Replies to a crime story with hostile claims about Black voters and Democrats.",
+      "url": "https://x.com/zholj2/status/2136760270987067643",
       "continuingAntiIndian": false
     },
     {
@@ -10161,6 +10224,14 @@
       "at": "Dec 26, 2026, 12:02 AM PT",
       "snippet": "Replies: Deport all terrorists",
       "url": "https://x.com/JoeBran77444517/status/2136734328524509324",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136734298531344810",
+      "handle": "zholj2",
+      "at": "Dec 26, 2026, 12:02 AM PT",
+      "snippet": "Replies in Chinese criticizing Xi Jinping and China's economic direction.",
+      "url": "https://x.com/zholj2/status/2136734298531344810",
       "continuingAntiIndian": false
     },
     {
@@ -12377,6 +12448,14 @@
       "at": "Dec 25, 2026, 11:43 AM PT",
       "snippet": "Denies being Indian, insults the other user, and says Australia is being taken over by immigrants.",
       "url": "https://x.com/alex3473437/status/2136548358861033933",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2136545216383549867",
+      "handle": "zholj2",
+      "at": "Dec 25, 2026, 11:30 AM PT",
+      "snippet": "Replies to a report about two brothers killed in a shooting with hostile claims about Black Americans and Democrats.",
+      "url": "https://x.com/zholj2/status/2136545216383549867",
       "continuingAntiIndian": false
     },
     {
@@ -15855,10 +15934,10 @@
       "caption": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback.",
       "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
       "counts": {
-        "mappable": 8,
+        "mappable": 9,
         "unlisted": 26,
         "non_geographic": 7,
-        "suspended": 3
+        "suspended": 2
       },
       "places": [
         {
@@ -15892,6 +15971,10 @@
         {
           "label": "Canada",
           "count": 1
+        },
+        {
+          "label": "Beijing, China",
+          "count": 1
         }
       ],
       "countries": [
@@ -15922,6 +16005,10 @@
         {
           "label": "Canada",
           "count": 1
+        },
+        {
+          "label": "China",
+          "count": 1
         }
       ],
       "sourceOfTruthPolicy": "Prefers X 'Account based in' / 'Connected from' when available; currently null across all accounts because X's API does not expose those fields, falling back to self-reported profile locations."
@@ -15930,18 +16017,18 @@
       "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
       "caveat": "This is a heuristic based on public profile data, not proof that an account is disposable. Suspended accounts cannot be evaluated because their profiles are unavailable.",
       "count": 11,
-      "evaluable": 41,
-      "suspendedNotEvaluable": 3
+      "evaluable": 42,
+      "suspendedNotEvaluable": 2
     },
     "hateFocus": {
       "method": "For each active account, up to 25 of its most recent authored posts and replies were fetched live from X (reposts excluded) and each was reviewed for anti-India, anti-Indian or anti-Hindu hostility, using the post it replied to for context. The share is the number of hostile posts divided by the number sampled.",
       "thresholds": "Mostly Anti-India Hate: at least 3 sampled posts and at least 50% hostile. Mixed / Recurring: 20% to under 50% hostile, or at least 2 hostile posts. Isolated / Low Share: otherwise. Limited sample: fewer than 3 authored posts. Suspended accounts: unavailable.",
       "caveat": "Shares describe only the recent sample, not the account's entire history. Every one of the 44 accounts was included in the original audit for severe anti-India hostility.",
       "labels": {
-        "Isolated / Low Share": 11,
+        "Isolated / Low Share": 12,
         "Mostly Anti-India Hate": 5,
         "Mixed / Recurring": 24,
-        "Unavailable (Suspended)": 3,
+        "Unavailable (Suspended)": 2,
         "Limited sample": 1
       },
       "mostlyCount": 5

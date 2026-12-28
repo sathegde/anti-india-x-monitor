@@ -2,11 +2,11 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 27, 2026, 12:16 PM PT",
+    "lastChecked": "Dec 28, 2026, 9:38 AM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
-    "repostsObserved": 520,
+    "repostsObserved": 802,
     "disclaimer": "Policy labels are potential X Rules areas identified in the audit for review and reporting, not official X determinations. Snippets are neutral summaries and do not repeat slurs. Reports must be submitted on X itself.",
     "profileDataChecked": "Dec 25, 2026, 1:50 PM PT",
     "locationSourceNote": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback."
@@ -266,11 +266,11 @@
       "replyUrl": "https://x.com/Chudlychud/status/2136084058215969056",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137148886682603972",
-        "at": "Dec 27, 2026, 3:29 AM PT",
-        "kind": "reply",
-        "snippet": "Uses an anti-Indian slur in a comment about animals.",
-        "url": "https://x.com/Chudlychud/status/2137148886682603972"
+        "id": "2137567427734954323",
+        "at": "Dec 28, 2026, 7:12 AM PT",
+        "kind": "post",
+        "snippet": "Posts about Lucia from GTA 6, with media.",
+        "url": "https://x.com/Chudlychud/status/2137567427734954323"
       },
       "report": "Not yet reported",
       "profile": {
@@ -343,11 +343,11 @@
       "replyUrl": "https://x.com/HanyuDaze_707/status/2136058956355445079",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137185002853142787",
-        "at": "Dec 27, 2026, 5:53 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Avengers level threat, some might say",
-        "url": "https://x.com/HanyuDaze_707/status/2137185002853142787"
+        "id": "2137555340111790545",
+        "at": "Dec 28, 2026, 6:24 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of media only.",
+        "url": "https://x.com/HanyuDaze_707/status/2137555340111790545"
       },
       "report": "Not yet reported",
       "profile": {
@@ -420,11 +420,11 @@
       "replyUrl": "https://x.com/McTrilliams4/status/2136108163816694035",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137148823105413521",
-        "at": "Dec 27, 2026, 3:29 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Fake and gay black racism holiday.",
-        "url": "https://x.com/McTrilliams4/status/2137148823105413521"
+        "id": "2137588278287282641",
+        "at": "Dec 28, 2026, 8:35 AM PT",
+        "kind": "repost",
+        "snippet": "Repost about a claimed GTA 6 money glitch.",
+        "url": "https://x.com/McTrilliams4/status/2137588278287282641"
       },
       "report": "Not yet reported",
       "profile": {
@@ -502,11 +502,11 @@
       "replyUrl": "https://x.com/fokker1138/status/2136163548955070813",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137266744289022301",
-        "at": "Dec 27, 2026, 11:17 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: INB4 someone bypasses it.",
-        "url": "https://x.com/fokker1138/status/2137266744289022301"
+        "id": "2137322854228365507",
+        "at": "Dec 27, 2026, 3:00 PM PT",
+        "kind": "repost",
+        "snippet": "Repost questioning a Republican candidate's allegiance to America.",
+        "url": "https://x.com/fokker1138/status/2137322854228365507"
       },
       "report": "Not yet reported",
       "profile": {
@@ -800,11 +800,11 @@
       "replyUrl": "https://x.com/murasaki291096/status/2136124056378442102",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137251695671627820",
-        "at": "Dec 27, 2026, 10:18 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Ur mom",
-        "url": "https://x.com/murasaki291096/status/2137251695671627820"
+        "id": "2137537056913949017",
+        "at": "Dec 28, 2026, 5:12 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of an explicit sexual video caption.",
+        "url": "https://x.com/murasaki291096/status/2137537056913949017"
       },
       "report": "Not yet reported",
       "profile": {
@@ -875,7 +875,7 @@
       "handle": "zholj2",
       "id": "1591374856813019136",
       "followers": 1583,
-      "status": "Active",
+      "status": "Suspended",
       "group": "hateful",
       "aimedAtYou": false,
       "policy": "Hateful Conduct",
@@ -883,35 +883,33 @@
       "replyUrl": "https://x.com/zholj2/status/2136047507209966008",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137163315273150589",
-        "at": "Dec 27, 2026, 4:26 AM PT",
+        "id": "2137571536865501267",
+        "at": "Dec 28, 2026, 7:29 AM PT",
         "kind": "repost",
-        "snippet": "Repost in Chinese about an economic analysis of China.",
-        "url": "https://x.com/zholj2/status/2137163315273150589"
+        "snippet": "Repost in Russian describing communism as a small group forcing millions to work for its benefit.",
+        "url": "https://x.com/zholj2/status/2137571536865501267"
       },
       "report": "Not yet reported",
       "profile": {
-        "available": true,
-        "reason": null,
-        "createdAt": "2022-11-12T10:18:39.000Z",
-        "location": "中南海，北京",
-        "locationHasSlur": false,
-        "followers": 1583,
-        "following": 3730,
-        "posts": 24922,
-        "protected": false,
-        "fetchedAt": "Dec 27, 2026, 1:45 PM PT",
+        "available": false,
+        "reason": "Suspended",
+        "createdAt": null,
+        "location": null,
+        "followers": null,
+        "following": null,
+        "posts": null,
+        "protected": null,
         "accountBasedIn": null,
         "connectedFrom": null
       },
       "locationInfo": {
-        "category": "mappable",
-        "raw": "中南海，北京",
-        "display": "中南海，北京",
-        "label": "Beijing, China",
-        "country": "China",
-        "lat": 39.9,
-        "lng": 116.41
+        "category": "suspended",
+        "raw": null,
+        "display": "Unavailable (suspended)",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
       },
       "accountAge": {
         "createdAt": "2022-11-12T10:18:39.000Z",
@@ -921,27 +919,22 @@
       },
       "throwaway": {
         "likelyThrowaway": false,
-        "evaluable": true,
+        "evaluable": false,
         "signals": [],
-        "signalCount": 0,
-        "reasons": [],
-        "allSignals": {
-          "recentAccount": false,
-          "fewFollowers": false,
-          "lowPostCount": false
-        }
+        "signalCount": null,
+        "reasons": [
+          "Profile unavailable because the account is suspended"
+        ]
       },
       "hateFocus": {
-        "sampledPosts": 10,
-        "antiIndiaPosts": 1,
-        "antiIndiaPct": 10.0,
-        "hateFocusLabel": "Isolated / Low Share",
-        "sampleFrom": "Dec 25, 2026",
-        "sampleTo": "Dec 26, 2026",
-        "countedPostIds": [
-          "2136767735648677986"
-        ],
-        "note": "Only 10 authored posts were returned in the recent timeline."
+        "sampledPosts": null,
+        "antiIndiaPosts": null,
+        "antiIndiaPct": null,
+        "hateFocusLabel": "Unavailable (Suspended)",
+        "sampleFrom": null,
+        "sampleTo": null,
+        "countedPostIds": [],
+        "note": "Timeline unavailable because the account is suspended."
       },
       "accountBasedIn": null,
       "connectedFrom": null
@@ -1131,11 +1124,11 @@
       "replyUrl": "https://x.com/Pr98316267/status/2136078322803122480",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137199827951763874",
-        "at": "Dec 27, 2026, 6:52 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: dindu nuffin",
-        "url": "https://x.com/Pr98316267/status/2137199827951763874"
+        "id": "2137535382044529133",
+        "at": "Dec 28, 2026, 5:05 AM PT",
+        "kind": "repost",
+        "snippet": "Repost saying even Reddit isn't safe, with media.",
+        "url": "https://x.com/Pr98316267/status/2137535382044529133"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1219,11 +1212,11 @@
       "replyUrl": "https://x.com/Copeharder999/status/2136146536027537515",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137099696317542888",
-        "at": "Dec 27, 2026, 12:14 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Pakistan hotel",
-        "url": "https://x.com/Copeharder999/status/2137099696317542888"
+        "id": "2137601452176465950",
+        "at": "Dec 28, 2026, 9:27 AM PT",
+        "kind": "post",
+        "snippet": "Quote post saying it cannot wait for people it calls by a derogatory nickname to be bombed, quoting a Portuguese post that if Cuba falls, Brazil is next.",
+        "url": "https://x.com/Copeharder999/status/2137601452176465950"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1471,11 +1464,11 @@
       "replyUrl": "https://x.com/DislocatedTaco/status/2136106954800194043",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137191201694753107",
-        "at": "Dec 27, 2026, 6:17 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Animals",
-        "url": "https://x.com/DislocatedTaco/status/2137191201694753107"
+        "id": "2137500904479994331",
+        "at": "Dec 28, 2026, 2:48 AM PT",
+        "kind": "repost",
+        "snippet": "Repost about resentment toward game studios.",
+        "url": "https://x.com/DislocatedTaco/status/2137500904479994331"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1959,11 +1952,11 @@
       "replyUrl": "https://x.com/roxen2389762190/status/2136073825355968914",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137181306010169427",
-        "at": "Dec 27, 2026, 5:38 AM PT",
-        "kind": "reply",
-        "snippet": "Repeats an anti-Indian slur with disgust emoji and Indian flags.",
-        "url": "https://x.com/roxen2389762190/status/2137181306010169427"
+        "id": "2137602789459321223",
+        "at": "Dec 28, 2026, 9:33 AM PT",
+        "kind": "repost",
+        "snippet": "Repost about Aster token revenue over the last 24 hours.",
+        "url": "https://x.com/roxen2389762190/status/2137602789459321223"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2201,11 +2194,11 @@
       "replyUrl": "https://x.com/Boppity_Bop_/status/2136128006485868668",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137270429886865728",
-        "at": "Dec 27, 2026, 11:32 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: BREAKING: rain in Oregon 🤦‍♂️",
-        "url": "https://x.com/Boppity_Bop_/status/2137270429886865728"
+        "id": "2137376355507732835",
+        "at": "Dec 27, 2026, 6:33 PM PT",
+        "kind": "repost",
+        "snippet": "Repost saying much of what people were taught to believe is a lie.",
+        "url": "https://x.com/Boppity_Bop_/status/2137376355507732835"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2437,11 +2430,11 @@
       "replyUrl": "https://x.com/_zarda/status/2136057515318370483",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137272881881174395",
-        "at": "Dec 27, 2026, 11:42 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: it's like pkistani TV actors wanting to create a \"better\" image of pkistan for the world by churning out non-stop PakiSlop. The white complex they suffer fro...",
-        "url": "https://x.com/_zarda/status/2137272881881174395"
+        "id": "2137594997356765457",
+        "at": "Dec 28, 2026, 9:02 AM PT",
+        "kind": "post",
+        "snippet": "Quote post endorsing racist hostility toward Muslim immigrants, using a dehumanizing animal comparison and saying they should be sent back on boats.",
+        "url": "https://x.com/_zarda/status/2137594997356765457"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2608,11 +2601,11 @@
       "replyUrl": "https://x.com/DaoistFart/status/2136192915399643275",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137200066226213154",
-        "at": "Dec 27, 2026, 6:52 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: You will sing a different tone if she put Indian in S tier list .",
-        "url": "https://x.com/DaoistFart/status/2137200066226213154"
+        "id": "2137482092925927743",
+        "at": "Dec 28, 2026, 1:33 AM PT",
+        "kind": "post",
+        "snippet": "Quote post uses an anti-Indian slur, dismisses a claim about an operating system, and says no Indian can make an OS.",
+        "url": "https://x.com/DaoistFart/status/2137482092925927743"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2692,11 +2685,11 @@
       "replyUrl": "https://x.com/sirwinsalot8/status/2136064236698660954",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137257993653604658",
-        "at": "Dec 27, 2026, 10:43 AM PT",
+        "id": "2137597883071275340",
+        "at": "Dec 28, 2026, 9:13 AM PT",
         "kind": "post",
-        "snippet": "Posts: And yet I'm supposed to believe these people who hold massive political power in the west believe in democracy for natives.",
-        "url": "https://x.com/sirwinsalot8/status/2137257993653604658"
+        "snippet": "Quote post laughing that a leader is going to invade Mexico, quoting a report about land operations against drug trafficking.",
+        "url": "https://x.com/sirwinsalot8/status/2137597883071275340"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2846,11 +2839,11 @@
       "replyUrl": "https://x.com/nick_alldag/status/2136234452774985800",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137280371645624660",
-        "at": "Dec 27, 2026, 12:12 PM PT",
-        "kind": "reply",
-        "snippet": "Uses a food stereotype to associate Indians or South Asians with violent crime.",
-        "url": "https://x.com/nick_alldag/status/2137280371645624660"
+        "id": "2137421366202949854",
+        "at": "Dec 27, 2026, 9:32 PM PT",
+        "kind": "repost",
+        "snippet": "Repost about an investigator being asked about \"Frazzledrip\".",
+        "url": "https://x.com/nick_alldag/status/2137421366202949854"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3006,11 +2999,11 @@
       "replyUrl": "https://x.com/zotbea/status/2136042526997909572",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137279754239877148",
-        "at": "Dec 27, 2026, 12:09 PM PT",
-        "kind": "reply",
-        "snippet": "Replies: 有这么惨吗？",
-        "url": "https://x.com/zotbea/status/2137279754239877148"
+        "id": "2137592202675270068",
+        "at": "Dec 28, 2026, 8:51 AM PT",
+        "kind": "repost",
+        "snippet": "Repost saying \"Deport\".",
+        "url": "https://x.com/zotbea/status/2137592202675270068"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3088,11 +3081,11 @@
       "replyUrl": "https://x.com/Michael32240952/status/2136092137477624308",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137269944173654355",
-        "at": "Dec 27, 2026, 11:30 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: All for show Such a shame",
-        "url": "https://x.com/Michael32240952/status/2137269944173654355"
+        "id": "2137552876532858997",
+        "at": "Dec 28, 2026, 6:14 AM PT",
+        "kind": "repost",
+        "snippet": "Repost of a statement that a nation unafraid of U.S. aggression can force superpowers to back down.",
+        "url": "https://x.com/Michael32240952/status/2137552876532858997"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3401,11 +3394,11 @@
       "replyUrl": "https://x.com/hfj810375/status/2136186422440890427",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137037659491139593",
-        "at": "Dec 26, 2026, 8:07 PM PT",
-        "kind": "reply",
-        "snippet": "Calls someone an Indian asset and a murderer in a hostile reply.",
-        "url": "https://x.com/hfj810375/status/2137037659491139593"
+        "id": "2137547851492413469",
+        "at": "Dec 28, 2026, 5:54 AM PT",
+        "kind": "repost",
+        "snippet": "Repost urging Iran to build a nuclear weapon.",
+        "url": "https://x.com/hfj810375/status/2137547851492413469"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3562,6 +3555,350 @@
     }
   ],
   "subsequentActivity": [
+    {
+      "id": "2137601452176465950",
+      "handle": "Copeharder999",
+      "at": "Dec 28, 2026, 9:27 AM PT",
+      "snippet": "Quote post saying it cannot wait for people it calls by a derogatory nickname to be bombed, quoting a Portuguese post that if Cuba falls, Brazil is next.",
+      "url": "https://x.com/Copeharder999/status/2137601452176465950",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137597883071275340",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 9:13 AM PT",
+      "snippet": "Quote post laughing that a leader is going to invade Mexico, quoting a report about land operations against drug trafficking.",
+      "url": "https://x.com/sirwinsalot8/status/2137597883071275340",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137594997356765457",
+      "handle": "_zarda",
+      "at": "Dec 28, 2026, 9:02 AM PT",
+      "snippet": "Quote post endorsing racist hostility toward Muslim immigrants, using a dehumanizing animal comparison and saying they should be sent back on boats.",
+      "url": "https://x.com/_zarda/status/2137594997356765457",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137590725155975270",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 8:45 AM PT",
+      "snippet": "Quote post saying \"Could you imagine,\" quoting a claim about cancer treatment.",
+      "url": "https://x.com/sirwinsalot8/status/2137590725155975270",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137581152621748235",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 8:07 AM PT",
+      "snippet": "Quote post sarcastically calling police highly trained professionals and saying it is glad to work privately.",
+      "url": "https://x.com/sirwinsalot8/status/2137581152621748235",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137573135943623133",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 7:35 AM PT",
+      "snippet": "Quote post criticizing Rockstar compared with Pearl Abyss over GTA VI.",
+      "url": "https://x.com/sirwinsalot8/status/2137573135943623133",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137567427734954323",
+      "handle": "Chudlychud",
+      "at": "Dec 28, 2026, 7:12 AM PT",
+      "snippet": "Posts about Lucia from GTA 6, with media.",
+      "url": "https://x.com/Chudlychud/status/2137567427734954323",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137526842101838026",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 4:31 AM PT",
+      "snippet": "Quote post invoking an antisemitic claim about Jewish influence and saying to enjoy watching Cuba get bombed.",
+      "url": "https://x.com/sirwinsalot8/status/2137526842101838026",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137525833044484496",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 4:27 AM PT",
+      "snippet": "Quote post uses anti-South Asian slurs, says that is all those people are good for, and says it refuses food touched by brown hands and hopes delivery workers get fired.",
+      "url": "https://x.com/sirwinsalot8/status/2137525833044484496",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137524452371894662",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 4:21 AM PT",
+      "snippet": "Quote post defending using a phone in the shower.",
+      "url": "https://x.com/sirwinsalot8/status/2137524452371894662",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137524084082704741",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 4:20 AM PT",
+      "snippet": "Quote post saying a child-benefit post is a funny way to admit Black people need handouts to survive.",
+      "url": "https://x.com/sirwinsalot8/status/2137524084082704741",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137522949766930937",
+      "handle": "_zarda",
+      "at": "Dec 28, 2026, 4:15 AM PT",
+      "snippet": "Replies advising people to trust their instincts and stay away from anything that dulls them.",
+      "url": "https://x.com/_zarda/status/2137522949766930937",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137522947657208110",
+      "handle": "_zarda",
+      "at": "Dec 28, 2026, 4:15 AM PT",
+      "snippet": "Replies saying women spend too little time developing street smarts and learning men's psychology.",
+      "url": "https://x.com/_zarda/status/2137522947657208110",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137501536703893783",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 2:50 AM PT",
+      "snippet": "Says a local co-op now includes an Indian, mocks a head-bobbing gesture, and says it will make sure he is gone within a week.",
+      "url": "https://x.com/sirwinsalot8/status/2137501536703893783",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137500374541934876",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 2:46 AM PT",
+      "snippet": "Quote post saying reciprocal accusations over the next century will be funny, quoting Russia's condemnation of a U.S. strike on Cuba.",
+      "url": "https://x.com/sirwinsalot8/status/2137500374541934876",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137497829941907912",
+      "handle": "_zarda",
+      "at": "Dec 28, 2026, 2:36 AM PT",
+      "snippet": "Quote post urging women to reject men described as ugly, violent, incompetent, and arrogant.",
+      "url": "https://x.com/_zarda/status/2137497829941907912",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137486756094066971",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 1:52 AM PT",
+      "snippet": "Short post saying \"Sometimes just,\" with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137486756094066971",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137482092925927743",
+      "handle": "DaoistFart",
+      "at": "Dec 28, 2026, 1:33 AM PT",
+      "snippet": "Quote post uses an anti-Indian slur, dismisses a claim about an operating system, and says no Indian can make an OS.",
+      "url": "https://x.com/DaoistFart/status/2137482092925927743",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137480914766627308",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 1:28 AM PT",
+      "snippet": "Quote post saying Crimson Desert would already have added a cut GTA 6 feature.",
+      "url": "https://x.com/sirwinsalot8/status/2137480914766627308",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137479705414529086",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 1:24 AM PT",
+      "snippet": "Quote post uses a gendered insult and asks why a man who delayed a train by not folding a bicycle should not be killed.",
+      "url": "https://x.com/sirwinsalot8/status/2137479705414529086",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137475155286733250",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 1:06 AM PT",
+      "snippet": "Complains that GTA 6 has no lightning needed for a meteorite collectible.",
+      "url": "https://x.com/sirwinsalot8/status/2137475155286733250",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137473884702020026",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 1:01 AM PT",
+      "snippet": "Quote post says capitalism is not why it beat a foreigner for grabbing its daughter's hand.",
+      "url": "https://x.com/sirwinsalot8/status/2137473884702020026",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137470315244474713",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 12:46 AM PT",
+      "snippet": "Quote post says people will start killing over water and addresses the quoted account as holding the cleanest reserves.",
+      "url": "https://x.com/sirwinsalot8/status/2137470315244474713",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137467068630946232",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 12:33 AM PT",
+      "snippet": "Quote post calls a described money transfer to Somalia laundering.",
+      "url": "https://x.com/sirwinsalot8/status/2137467068630946232",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137466947029680441",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 12:33 AM PT",
+      "snippet": "Quote post saying \"I wonder why,\" with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137466947029680441",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137465471364436147",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 12:27 AM PT",
+      "snippet": "Quote post dismisses an Indian person returning to India for endometriosis treatment, saying who cares.",
+      "url": "https://x.com/sirwinsalot8/status/2137465471364436147",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137458659005202458",
+      "handle": "sirwinsalot8",
+      "at": "Dec 28, 2026, 12:00 AM PT",
+      "snippet": "Says it woke up to Cuba being struck and jokes that the Bay of Pigs is back.",
+      "url": "https://x.com/sirwinsalot8/status/2137458659005202458",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137458521826283618",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 11:59 PM PT",
+      "snippet": "Quote post with media only, quoting a report of a U.S. precision strike against Cuba.",
+      "url": "https://x.com/sirwinsalot8/status/2137458521826283618",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137430724995403809",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 10:09 PM PT",
+      "snippet": "Quote post saying \"I know who made this chart,\" quoting a ranking of South Asian countries.",
+      "url": "https://x.com/Copeharder999/status/2137430724995403809",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137419009029017691",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 9:22 PM PT",
+      "snippet": "Quote post uses a slur for Latin Americans and a sexual insult, and says they are still thinking about Indians.",
+      "url": "https://x.com/Copeharder999/status/2137419009029017691",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137399864250318958",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 8:06 PM PT",
+      "snippet": "Quote post mocks a claim of racial superiority and calls the quoted post cope about inventions.",
+      "url": "https://x.com/Copeharder999/status/2137399864250318958",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137380053180731898",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 6:48 PM PT",
+      "snippet": "Quote post calls something the most derogatory nickname-of-the-year tweet, quoting a Portuguese post calling another post the most Indian of the year.",
+      "url": "https://x.com/Copeharder999/status/2137380053180731898",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137374854454079987",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 6:27 PM PT",
+      "snippet": "Quote post lists pedophilia, low IQ, crime, filth, terrorism, and corruption in response to a question about what Brazil does better.",
+      "url": "https://x.com/Copeharder999/status/2137374854454079987",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137347693370306689",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 4:39 PM PT",
+      "snippet": "Quote post says it has seen people on universal credit described as middle class and calls that awful.",
+      "url": "https://x.com/sirwinsalot8/status/2137347693370306689",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137320123807715584",
+      "handle": "_zarda",
+      "at": "Dec 27, 2026, 2:50 PM PT",
+      "snippet": "Replies mocking phrases and saying some people treat degrees as making them all-knowing.",
+      "url": "https://x.com/_zarda/status/2137320123807715584",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137306925326799295",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 1:57 PM PT",
+      "snippet": "Post using a slur for Latin Americans and saying they are living in 1226, with media.",
+      "url": "https://x.com/Copeharder999/status/2137306925326799295",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137304802468266237",
+      "handle": "Copeharder999",
+      "at": "Dec 27, 2026, 1:49 PM PT",
+      "snippet": "Post using a slur for Latin Americans and saying they hate other nationalities, quoting a list that includes India among hated countries.",
+      "url": "https://x.com/Copeharder999/status/2137304802468266237",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137299484560494765",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 1:28 PM PT",
+      "snippet": "Quote post captioned \"Aim Assist irl,\" quoting a rifle on a Steadicam mount.",
+      "url": "https://x.com/sirwinsalot8/status/2137299484560494765",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137298774124818868",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 1:25 PM PT",
+      "snippet": "Post complaining that clicking a meme auto-refreshed to a Starlink page and cursing Elon.",
+      "url": "https://x.com/sirwinsalot8/status/2137298774124818868",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137298255335862317",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 1:23 PM PT",
+      "snippet": "Quote post joking about being drunk and avoiding parenting, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137298255335862317",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137294140752769097",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 1:06 PM PT",
+      "snippet": "Quote post with media only, quoting a GTA VI post.",
+      "url": "https://x.com/sirwinsalot8/status/2137294140752769097",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137288440177668459",
+      "handle": "sirwinsalot8",
+      "at": "Dec 27, 2026, 12:44 PM PT",
+      "snippet": "Quote post saying something will destroy a new show within a week.",
+      "url": "https://x.com/sirwinsalot8/status/2137288440177668459",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137281672936816902",
+      "handle": "nick_alldag",
+      "at": "Dec 27, 2026, 12:17 PM PT",
+      "snippet": "Quote post saying New York City is basking in left ideology, quoting a post about repeated shoplifting at a Queens Starbucks.",
+      "url": "https://x.com/nick_alldag/status/2137281672936816902",
+      "continuingAntiIndian": false
+    },
     {
       "id": "2137280565565149622",
       "handle": "5epkinD",
@@ -15934,10 +16271,10 @@
       "caption": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback.",
       "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
       "counts": {
-        "mappable": 9,
+        "mappable": 8,
         "unlisted": 26,
         "non_geographic": 7,
-        "suspended": 2
+        "suspended": 3
       },
       "places": [
         {
@@ -15971,10 +16308,6 @@
         {
           "label": "Canada",
           "count": 1
-        },
-        {
-          "label": "Beijing, China",
-          "count": 1
         }
       ],
       "countries": [
@@ -16005,10 +16338,6 @@
         {
           "label": "Canada",
           "count": 1
-        },
-        {
-          "label": "China",
-          "count": 1
         }
       ],
       "sourceOfTruthPolicy": "Prefers X 'Account based in' / 'Connected from' when available; currently null across all accounts because X's API does not expose those fields, falling back to self-reported profile locations."
@@ -16017,18 +16346,18 @@
       "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
       "caveat": "This is a heuristic based on public profile data, not proof that an account is disposable. Suspended accounts cannot be evaluated because their profiles are unavailable.",
       "count": 11,
-      "evaluable": 42,
-      "suspendedNotEvaluable": 2
+      "evaluable": 41,
+      "suspendedNotEvaluable": 3
     },
     "hateFocus": {
       "method": "For each active account, up to 25 of its most recent authored posts and replies were fetched live from X (reposts excluded) and each was reviewed for anti-India, anti-Indian or anti-Hindu hostility, using the post it replied to for context. The share is the number of hostile posts divided by the number sampled.",
       "thresholds": "Mostly Anti-India Hate: at least 3 sampled posts and at least 50% hostile. Mixed / Recurring: 20% to under 50% hostile, or at least 2 hostile posts. Isolated / Low Share: otherwise. Limited sample: fewer than 3 authored posts. Suspended accounts: unavailable.",
       "caveat": "Shares describe only the recent sample, not the account's entire history. Every one of the 44 accounts was included in the original audit for severe anti-India hostility.",
       "labels": {
-        "Isolated / Low Share": 12,
+        "Isolated / Low Share": 11,
         "Mostly Anti-India Hate": 5,
         "Mixed / Recurring": 24,
-        "Unavailable (Suspended)": 2,
+        "Unavailable (Suspended)": 3,
         "Limited sample": 1
       },
       "mostlyCount": 5

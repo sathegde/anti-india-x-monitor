@@ -2,7 +2,7 @@
   "meta": {
     "title": "Anti-India X Accounts: Reporting & Monitoring Dashboard",
     "scope": "44 severe anonymous accounts from the Dec 24, 2026 NY Post thread, plus 51 additional hostile or stereotyping accounts from the same audit.",
-    "lastChecked": "Dec 28, 2026, 9:38 AM PT",
+    "lastChecked": "Dec 29, 2026, 9:36 AM PT",
     "sourceThread": "https://x.com/nypost/status/2136020021461602716",
     "sourceReply": "https://x.com/gofinditwhy/status/2136175686016745704",
     "siteUrl": "https://sathegde.github.io/anti-india-x-monitor/",
@@ -266,11 +266,11 @@
       "replyUrl": "https://x.com/Chudlychud/status/2136084058215969056",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137567427734954323",
-        "at": "Dec 28, 2026, 7:12 AM PT",
-        "kind": "post",
-        "snippet": "Posts about Lucia from GTA 6, with media.",
-        "url": "https://x.com/Chudlychud/status/2137567427734954323"
+        "id": "2137894772584960285",
+        "at": "Dec 29, 2026, 4:53 AM PT",
+        "kind": "repost",
+        "snippet": "Repost joking about Flemish people describing Brussels.",
+        "url": "https://x.com/Chudlychud/status/2137894772584960285"
       },
       "report": "Not yet reported",
       "profile": {
@@ -343,11 +343,11 @@
       "replyUrl": "https://x.com/HanyuDaze_707/status/2136058956355445079",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137555340111790545",
-        "at": "Dec 28, 2026, 6:24 AM PT",
+        "id": "2137955571416625662",
+        "at": "Dec 29, 2026, 8:55 AM PT",
         "kind": "repost",
-        "snippet": "Repost of media only.",
-        "url": "https://x.com/HanyuDaze_707/status/2137555340111790545"
+        "snippet": "Repost in Japanese about cosplay on the first day of Comiket.",
+        "url": "https://x.com/HanyuDaze_707/status/2137955571416625662"
       },
       "report": "Not yet reported",
       "profile": {
@@ -420,11 +420,11 @@
       "replyUrl": "https://x.com/McTrilliams4/status/2136108163816694035",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137588278287282641",
-        "at": "Dec 28, 2026, 8:35 AM PT",
-        "kind": "repost",
-        "snippet": "Repost about a claimed GTA 6 money glitch.",
-        "url": "https://x.com/McTrilliams4/status/2137588278287282641"
+        "id": "2137955621869600982",
+        "at": "Dec 29, 2026, 8:55 AM PT",
+        "kind": "post",
+        "snippet": "Post thanking Dell for contributing $500 to the account's children's Trump Accounts.",
+        "url": "https://x.com/McTrilliams4/status/2137955621869600982"
       },
       "report": "Not yet reported",
       "profile": {
@@ -502,11 +502,11 @@
       "replyUrl": "https://x.com/fokker1138/status/2136163548955070813",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137322854228365507",
-        "at": "Dec 27, 2026, 3:00 PM PT",
-        "kind": "repost",
-        "snippet": "Repost questioning a Republican candidate's allegiance to America.",
-        "url": "https://x.com/fokker1138/status/2137322854228365507"
+        "id": "2137812430373957830",
+        "at": "Dec 28, 2026, 11:26 PM PT",
+        "kind": "post",
+        "snippet": "Quote post saying Canada never recovered and that Canadians act like Indians.",
+        "url": "https://x.com/fokker1138/status/2137812430373957830"
       },
       "report": "Not yet reported",
       "profile": {
@@ -800,11 +800,11 @@
       "replyUrl": "https://x.com/murasaki291096/status/2136124056378442102",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137537056913949017",
-        "at": "Dec 28, 2026, 5:12 AM PT",
+        "id": "2137960647073976742",
+        "at": "Dec 29, 2026, 9:15 AM PT",
         "kind": "repost",
-        "snippet": "Repost of an explicit sexual video caption.",
-        "url": "https://x.com/murasaki291096/status/2137537056913949017"
+        "snippet": "Repost of a Japanese media post about tights and glasses.",
+        "url": "https://x.com/murasaki291096/status/2137960647073976742"
       },
       "report": "Not yet reported",
       "profile": {
@@ -875,7 +875,7 @@
       "handle": "zholj2",
       "id": "1591374856813019136",
       "followers": 1582,
-      "status": "Active",
+      "status": "Suspended",
       "group": "hateful",
       "aimedAtYou": false,
       "policy": "Hateful Conduct",
@@ -883,35 +883,35 @@
       "replyUrl": "https://x.com/zholj2/status/2136047507209966008",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137572388602839526",
-        "at": "Dec 28, 2026, 7:32 AM PT",
-        "kind": "reply",
-        "snippet": "Replies in Chinese with a remark about Xi Jinping.",
-        "url": "https://x.com/zholj2/status/2137572388602839526"
+        "id": "2137885289120977064",
+        "at": "Dec 29, 2026, 4:15 AM PT",
+        "kind": "repost",
+        "snippet": "Repost warning people not to take their eyes off property before an X-ray machine.",
+        "url": "https://x.com/zholj2/status/2137885289120977064"
       },
       "report": "Not yet reported",
       "profile": {
-        "available": true,
-        "reason": null,
-        "createdAt": "2022-11-12T10:18:39.000Z",
-        "location": "中南海，北京",
+        "available": false,
+        "reason": "Suspended",
+        "createdAt": null,
+        "location": null,
         "locationHasSlur": false,
-        "followers": 1582,
-        "following": 3751,
-        "posts": 24932,
-        "protected": false,
-        "fetchedAt": "Dec 28, 2026, 9:40 AM PT",
+        "followers": null,
+        "following": null,
+        "posts": null,
+        "protected": null,
+        "fetchedAt": "Dec 29, 2026, 9:36 AM PT",
         "accountBasedIn": null,
         "connectedFrom": null
       },
       "locationInfo": {
-        "category": "mappable",
-        "raw": "中南海，北京",
-        "display": "中南海，北京",
-        "label": "Beijing, China",
-        "country": "China",
-        "lat": 39.9,
-        "lng": 116.41
+        "category": "suspended",
+        "raw": null,
+        "display": "Unavailable (suspended)",
+        "label": null,
+        "country": null,
+        "lat": null,
+        "lng": null
       },
       "accountAge": {
         "createdAt": "2022-11-12T10:18:39.000Z",
@@ -921,27 +921,22 @@
       },
       "throwaway": {
         "likelyThrowaway": false,
-        "evaluable": true,
+        "evaluable": false,
         "signals": [],
-        "signalCount": 0,
-        "reasons": [],
-        "allSignals": {
-          "recentAccount": false,
-          "fewFollowers": false,
-          "lowPostCount": false
-        }
+        "signalCount": null,
+        "reasons": [
+          "Profile unavailable because the account is suspended"
+        ]
       },
       "hateFocus": {
-        "sampledPosts": 10,
-        "antiIndiaPosts": 1,
-        "antiIndiaPct": 10.0,
-        "hateFocusLabel": "Isolated / Low Share",
-        "sampleFrom": "Dec 25, 2026",
-        "sampleTo": "Dec 26, 2026",
-        "countedPostIds": [
-          "2136767735648677986"
-        ],
-        "note": "Only 10 authored posts were returned in the recent timeline."
+        "sampledPosts": null,
+        "antiIndiaPosts": null,
+        "antiIndiaPct": null,
+        "hateFocusLabel": "Unavailable (Suspended)",
+        "sampleFrom": null,
+        "sampleTo": null,
+        "countedPostIds": [],
+        "note": "Timeline unavailable because the account is suspended."
       },
       "accountBasedIn": null,
       "connectedFrom": null
@@ -1131,11 +1126,11 @@
       "replyUrl": "https://x.com/Pr98316267/status/2136078322803122480",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137535382044529133",
-        "at": "Dec 28, 2026, 5:05 AM PT",
+        "id": "2137899491629858891",
+        "at": "Dec 29, 2026, 5:12 AM PT",
         "kind": "repost",
-        "snippet": "Repost saying even Reddit isn't safe, with media.",
-        "url": "https://x.com/Pr98316267/status/2137535382044529133"
+        "snippet": "Repost of a Harry Potter meme saying straight to Azkaban.",
+        "url": "https://x.com/Pr98316267/status/2137899491629858891"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1219,11 +1214,11 @@
       "replyUrl": "https://x.com/Copeharder999/status/2136146536027537515",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137601452176465950",
-        "at": "Dec 28, 2026, 9:27 AM PT",
+        "id": "2137805652730749016",
+        "at": "Dec 28, 2026, 10:59 PM PT",
         "kind": "post",
-        "snippet": "Quote post saying it cannot wait for people it calls by a derogatory nickname to be bombed, quoting a Portuguese post that if Cuba falls, Brazil is next.",
-        "url": "https://x.com/Copeharder999/status/2137601452176465950"
+        "snippet": "Quote post saying pedophile nations are defending a pedophile nation, quoting a call to unite against people described with a dehumanizing animal term.",
+        "url": "https://x.com/Copeharder999/status/2137805652730749016"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1546,11 +1541,11 @@
       "replyUrl": "https://x.com/AngryFrogsWar/status/2136226660827750605",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137236240474796286",
-        "at": "Dec 27, 2026, 9:16 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Just horrible. Proves you suck at everything. Scramble for a few precious izzat crumbs.",
-        "url": "https://x.com/AngryFrogsWar/status/2137236240474796286"
+        "id": "2137806341770994022",
+        "at": "Dec 28, 2026, 11:02 PM PT",
+        "kind": "repost",
+        "snippet": "Repost calling Indians the most cruel animal abusers.",
+        "url": "https://x.com/AngryFrogsWar/status/2137806341770994022"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1878,11 +1873,11 @@
       "replyUrl": "https://x.com/rafin478/status/2136108416657678845",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137262094945050836",
-        "at": "Dec 27, 2026, 10:59 AM PT",
-        "kind": "reply",
-        "snippet": "Replies: Stop bitching for no reason",
-        "url": "https://x.com/rafin478/status/2137262094945050836"
+        "id": "2137931605868171672",
+        "at": "Dec 29, 2026, 7:19 AM PT",
+        "kind": "repost",
+        "snippet": "Repost saying Anthropic admitted Claude's phone apps had code that secretly collected user data.",
+        "url": "https://x.com/rafin478/status/2137931605868171672"
       },
       "report": "Not yet reported",
       "profile": {
@@ -1959,11 +1954,11 @@
       "replyUrl": "https://x.com/roxen2389762190/status/2136073825355968914",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137602789459321223",
-        "at": "Dec 28, 2026, 9:33 AM PT",
+        "id": "2137962933200310292",
+        "at": "Dec 29, 2026, 9:24 AM PT",
         "kind": "repost",
-        "snippet": "Repost about Aster token revenue over the last 24 hours.",
-        "url": "https://x.com/roxen2389762190/status/2137602789459321223"
+        "snippet": "Repost about China building a signal-boosting network to sharpen Pakistan's satellite positioning.",
+        "url": "https://x.com/roxen2389762190/status/2137962933200310292"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2201,11 +2196,11 @@
       "replyUrl": "https://x.com/Boppity_Bop_/status/2136128006485868668",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137376355507732835",
-        "at": "Dec 27, 2026, 6:33 PM PT",
+        "id": "2137786994638106778",
+        "at": "Dec 28, 2026, 9:45 PM PT",
         "kind": "repost",
-        "snippet": "Repost saying much of what people were taught to believe is a lie.",
-        "url": "https://x.com/Boppity_Bop_/status/2137376355507732835"
+        "snippet": "Repost in Russian saying color does not matter and acting does.",
+        "url": "https://x.com/Boppity_Bop_/status/2137786994638106778"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2437,11 +2432,11 @@
       "replyUrl": "https://x.com/_zarda/status/2136057515318370483",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137594997356765457",
-        "at": "Dec 28, 2026, 9:02 AM PT",
-        "kind": "post",
-        "snippet": "Quote post endorsing racist hostility toward Muslim immigrants, using a dehumanizing animal comparison and saying they should be sent back on boats.",
-        "url": "https://x.com/_zarda/status/2137594997356765457"
+        "id": "2137962938808074248",
+        "at": "Dec 29, 2026, 9:24 AM PT",
+        "kind": "repost",
+        "snippet": "Repost saying a man became misogynistic after his sister was kidnapped and killed, rather than more supportive of women.",
+        "url": "https://x.com/_zarda/status/2137962938808074248"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2692,11 +2687,11 @@
       "replyUrl": "https://x.com/sirwinsalot8/status/2136064236698660954",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137597883071275340",
-        "at": "Dec 28, 2026, 9:13 AM PT",
+        "id": "2137964150097633421",
+        "at": "Dec 29, 2026, 9:29 AM PT",
         "kind": "post",
-        "snippet": "Quote post laughing that a leader is going to invade Mexico, quoting a report about land operations against drug trafficking.",
-        "url": "https://x.com/sirwinsalot8/status/2137597883071275340"
+        "snippet": "Quote post saying \"Hell yeah,\" quoting a Japanese post.",
+        "url": "https://x.com/sirwinsalot8/status/2137964150097633421"
       },
       "report": "Not yet reported",
       "profile": {
@@ -2846,11 +2841,11 @@
       "replyUrl": "https://x.com/nick_alldag/status/2136234452774985800",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137421366202949854",
-        "at": "Dec 27, 2026, 9:32 PM PT",
+        "id": "2137867334002045224",
+        "at": "Dec 29, 2026, 3:04 AM PT",
         "kind": "repost",
-        "snippet": "Repost about an investigator being asked about \"Frazzledrip\".",
-        "url": "https://x.com/nick_alldag/status/2137421366202949854"
+        "snippet": "Repost about people in Auckland stomping on a U.S. flag to protest Trump.",
+        "url": "https://x.com/nick_alldag/status/2137867334002045224"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3006,11 +3001,11 @@
       "replyUrl": "https://x.com/zotbea/status/2136042526997909572",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137592202675270068",
-        "at": "Dec 28, 2026, 8:51 AM PT",
+        "id": "2137937430456205316",
+        "at": "Dec 29, 2026, 7:42 AM PT",
         "kind": "repost",
-        "snippet": "Repost saying \"Deport\".",
-        "url": "https://x.com/zotbea/status/2137592202675270068"
+        "snippet": "Repost about a researcher accused of listing the same Western blot for different results in taxpayer-funded cancer research.",
+        "url": "https://x.com/zotbea/status/2137937430456205316"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3088,11 +3083,11 @@
       "replyUrl": "https://x.com/Michael32240952/status/2136092137477624308",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137552876532858997",
-        "at": "Dec 28, 2026, 6:14 AM PT",
+        "id": "2137956417017434135",
+        "at": "Dec 29, 2026, 8:58 AM PT",
         "kind": "repost",
-        "snippet": "Repost of a statement that a nation unafraid of U.S. aggression can force superpowers to back down.",
-        "url": "https://x.com/Michael32240952/status/2137552876532858997"
+        "snippet": "Repost noting the death of Rita, wife of a man described as resisting injustice and genocide.",
+        "url": "https://x.com/Michael32240952/status/2137956417017434135"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3401,11 +3396,11 @@
       "replyUrl": "https://x.com/hfj810375/status/2136186422440890427",
       "extraReplyUrl": null,
       "latest": {
-        "id": "2137547851492413469",
-        "at": "Dec 28, 2026, 5:54 AM PT",
-        "kind": "repost",
-        "snippet": "Repost urging Iran to build a nuclear weapon.",
-        "url": "https://x.com/hfj810375/status/2137547851492413469"
+        "id": "2137952424208080959",
+        "at": "Dec 29, 2026, 8:42 AM PT",
+        "kind": "post",
+        "snippet": "Quote post using dehumanizing language about people at a newly opened pool in India, calling them smelly.",
+        "url": "https://x.com/hfj810375/status/2137952424208080959"
       },
       "report": "Not yet reported",
       "profile": {
@@ -3562,6 +3557,2390 @@
     }
   ],
   "subsequentActivity": [
+    {
+      "id": "2137964150097633421",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:29 AM PT",
+      "snippet": "Quote post saying \"Hell yeah,\" quoting a Japanese post.",
+      "url": "https://x.com/sirwinsalot8/status/2137964150097633421",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137963841912713587",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:27 AM PT",
+      "snippet": "Quote post demanding that Will Stancil be freed, quoting a claim that he was banned for hate speech.",
+      "url": "https://x.com/sirwinsalot8/status/2137963841912713587",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962938808074248",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 9:24 AM PT",
+      "snippet": "Repost saying a man became misogynistic after his sister was kidnapped and killed, rather than more supportive of women.",
+      "url": "https://x.com/_zarda/status/2137962938808074248",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962933200310292",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:24 AM PT",
+      "snippet": "Repost about China building a signal-boosting network to sharpen Pakistan's satellite positioning.",
+      "url": "https://x.com/roxen2389762190/status/2137962933200310292",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962782004056166",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:23 AM PT",
+      "snippet": "Repost in Urdu about attempted cyberattacks on Pakistan's banking system.",
+      "url": "https://x.com/roxen2389762190/status/2137962782004056166",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962761716179147",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:23 AM PT",
+      "snippet": "Repost in Urdu about cybersecurity of Pakistani banks and digital banking institutions.",
+      "url": "https://x.com/roxen2389762190/status/2137962761716179147",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962736277491883",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:23 AM PT",
+      "snippet": "Repost praising Jason and Lucia from GTA as a couple with good chemistry.",
+      "url": "https://x.com/sirwinsalot8/status/2137962736277491883",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962560867684661",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:22 AM PT",
+      "snippet": "Repost about mobile banking apps of several Pakistani banks, Easypaisa, and JazzCash being down.",
+      "url": "https://x.com/roxen2389762190/status/2137962560867684661",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137962165432697275",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:21 AM PT",
+      "snippet": "Quote post calling a clip a banger, quoting a report that Nigel Farage shared a joke on TikTok.",
+      "url": "https://x.com/sirwinsalot8/status/2137962165432697275",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137961596852834597",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:19 AM PT",
+      "snippet": "Quote post saying Americans would love a call to kick the United States out of NATO.",
+      "url": "https://x.com/sirwinsalot8/status/2137961596852834597",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137961286570807672",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:17 AM PT",
+      "snippet": "Post saying \"Dope,\" with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137961286570807672",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137960647073976742",
+      "handle": "murasaki291096",
+      "at": "Dec 29, 2026, 9:15 AM PT",
+      "snippet": "Repost of a Japanese media post about tights and glasses.",
+      "url": "https://x.com/murasaki291096/status/2137960647073976742",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137960022847946935",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 9:12 AM PT",
+      "snippet": "Post saying hourly updates in England have left the account numb, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137960022847946935",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137959785714905336",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 9:11 AM PT",
+      "snippet": "Reply praising Brazilian women and asking for more videos of women defending themselves.",
+      "url": "https://x.com/_zarda/status/2137959785714905336",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137959782585909637",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 9:11 AM PT",
+      "snippet": "Reply criticizing men described as protectors and providers, citing a Brazilian woman fighting off a harasser.",
+      "url": "https://x.com/_zarda/status/2137959782585909637",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137957861464723633",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:04 AM PT",
+      "snippet": "Repost in Urdu saying attempted cyberattacks led seven Pakistani banks to temporarily suspend mobile apps.",
+      "url": "https://x.com/roxen2389762190/status/2137957861464723633",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137957833518076226",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:04 AM PT",
+      "snippet": "Repost about disruptions to Pakistan's digital payment services, including Easypaisa and JazzCash.",
+      "url": "https://x.com/roxen2389762190/status/2137957833518076226",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137957812093514016",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 9:03 AM PT",
+      "snippet": "Repost saying a cyber incident appears to have reached Pakistan.",
+      "url": "https://x.com/roxen2389762190/status/2137957812093514016",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137956417017434135",
+      "handle": "Michael32240952",
+      "at": "Dec 29, 2026, 8:58 AM PT",
+      "snippet": "Repost noting the death of Rita, wife of a man described as resisting injustice and genocide.",
+      "url": "https://x.com/Michael32240952/status/2137956417017434135",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137955621869600982",
+      "handle": "McTrilliams4",
+      "at": "Dec 29, 2026, 8:55 AM PT",
+      "snippet": "Post thanking Dell for contributing $500 to the account's children's Trump Accounts.",
+      "url": "https://x.com/McTrilliams4/status/2137955621869600982",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137955571416625662",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 8:55 AM PT",
+      "snippet": "Repost in Japanese about cosplay on the first day of Comiket.",
+      "url": "https://x.com/HanyuDaze_707/status/2137955571416625662",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137955498221584393",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:54 AM PT",
+      "snippet": "Quote post joking that a suppressed M2 Browning exists.",
+      "url": "https://x.com/sirwinsalot8/status/2137955498221584393",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137952424208080959",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 8:42 AM PT",
+      "snippet": "Quote post using dehumanizing language about people at a newly opened pool in India, calling them smelly.",
+      "url": "https://x.com/hfj810375/status/2137952424208080959",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137951528593883207",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:39 AM PT",
+      "snippet": "Post asking whether the Hummer H2 still exists.",
+      "url": "https://x.com/sirwinsalot8/status/2137951528593883207",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137950598272364913",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 8:35 AM PT",
+      "snippet": "Repost about secret talks collapsing after Cuba rejected U.S. demands, followed by F-35 deployments.",
+      "url": "https://x.com/hfj810375/status/2137950598272364913",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137950005667205508",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:32 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/sirwinsalot8/status/2137950005667205508",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137949324919074844",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:30 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/sirwinsalot8/status/2137949324919074844",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137948894545825927",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:28 AM PT",
+      "snippet": "Quote post joking that the British government will do something to the account, quoting a Warhammer-style media post.",
+      "url": "https://x.com/sirwinsalot8/status/2137948894545825927",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137948519248105863",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 8:27 AM PT",
+      "snippet": "Repost in Japanese summarizing the month's Denji and Reze posts.",
+      "url": "https://x.com/HanyuDaze_707/status/2137948519248105863",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137948424569774356",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:26 AM PT",
+      "snippet": "Quote post saying a clip justified the Bradley vehicle, with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137948424569774356",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137948137264447910",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 8:25 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137948137264447910",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137942574753091785",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 8:03 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/sirwinsalot8/status/2137942574753091785",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137940765015761067",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 7:56 AM PT",
+      "snippet": "Quote post saying it prefers one clip, quoting Wallace and Gromit.",
+      "url": "https://x.com/sirwinsalot8/status/2137940765015761067",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137940204740805024",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 7:54 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137940204740805024",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137939428530114930",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 7:50 AM PT",
+      "snippet": "Quote post rewriting a defense of Muslims in Britain into accusations of theft and child sexual abuse.",
+      "url": "https://x.com/sirwinsalot8/status/2137939428530114930",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938464062820354",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:47 AM PT",
+      "snippet": "Repost in Nepali saying the Maldives, Sri Lanka, and Bangladesh have slipped away and that Pakistan grew stronger after Operation Sindoor.",
+      "url": "https://x.com/roxen2389762190/status/2137938464062820354",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938290011767123",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:46 AM PT",
+      "snippet": "Repost in Bengali about a meeting between Bangladesh's opposition leader and Pakistan's planning minister.",
+      "url": "https://x.com/roxen2389762190/status/2137938290011767123",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938217894859263",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:46 AM PT",
+      "snippet": "Repost joking about Pakistani banks attributing cyberattack outages to maintenance.",
+      "url": "https://x.com/roxen2389762190/status/2137938217894859263",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938144918208583",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:45 AM PT",
+      "snippet": "Repost saying Allied Bank lost money in an AI-powered cyberattack.",
+      "url": "https://x.com/roxen2389762190/status/2137938144918208583",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938129520828532",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:45 AM PT",
+      "snippet": "Repost listing ASTER token buybacks over 24 hours and 7 days.",
+      "url": "https://x.com/roxen2389762190/status/2137938129520828532",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137938114509422784",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 7:45 AM PT",
+      "snippet": "Repost saying Aster supports wallet connections, deposits, and withdrawals on Base.",
+      "url": "https://x.com/roxen2389762190/status/2137938114509422784",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137937430456205316",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 7:42 AM PT",
+      "snippet": "Repost about a researcher accused of listing the same Western blot for different results in taxpayer-funded cancer research.",
+      "url": "https://x.com/zotbea/status/2137937430456205316",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137936637770207428",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 7:39 AM PT",
+      "snippet": "Quote post about a UK bottle-deposit plan, predicting gangs of Indians would take containers from bins for money.",
+      "url": "https://x.com/sirwinsalot8/status/2137936637770207428",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137934747750068696",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 7:32 AM PT",
+      "snippet": "Repost claiming most Indians with supposed tech talent are in the country on fraudulent documents.",
+      "url": "https://x.com/zotbea/status/2137934747750068696",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137933274454642794",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 7:26 AM PT",
+      "snippet": "Repost mocking Indians as thinking they are geniuses for using an airport's free wheelchair service.",
+      "url": "https://x.com/zotbea/status/2137933274454642794",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137932849856893077",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 7:24 AM PT",
+      "snippet": "Repost calling the asylum system a scam and citing rejected Indian asylum claims.",
+      "url": "https://x.com/zotbea/status/2137932849856893077",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137931605868171672",
+      "handle": "rafin478",
+      "at": "Dec 29, 2026, 7:19 AM PT",
+      "snippet": "Repost saying Anthropic admitted Claude's phone apps had code that secretly collected user data.",
+      "url": "https://x.com/rafin478/status/2137931605868171672",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137931134247772246",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 7:17 AM PT",
+      "snippet": "Quote post comparing partying to 2012, quoting a question about New Year's Eve 1999.",
+      "url": "https://x.com/sirwinsalot8/status/2137931134247772246",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137927458745925806",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 7:03 AM PT",
+      "snippet": "Quote post captioned \"Pipe flute pinning,\" quoting a post about an absurd video.",
+      "url": "https://x.com/HanyuDaze_707/status/2137927458745925806",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137926007726416222",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 6:57 AM PT",
+      "snippet": "Repost saying Americans cannot get interviews at Google and are more likely to be fired there.",
+      "url": "https://x.com/zotbea/status/2137926007726416222",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137925371119145076",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 6:55 AM PT",
+      "snippet": "Repost about an Indian man with 33 DUIs receiving another DUI, and family letters seeking to prevent deportation.",
+      "url": "https://x.com/zotbea/status/2137925371119145076",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137924378813960538",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 6:51 AM PT",
+      "snippet": "Repost joking about Five Nights at Freddy's if it was good, with media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137924378813960538",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137924115722023262",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 6:50 AM PT",
+      "snippet": "Repost saying \"haha look what i did,\" with media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137924115722023262",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137923973837135922",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 6:49 AM PT",
+      "snippet": "Repost of Chainsaw Man cosplay.",
+      "url": "https://x.com/HanyuDaze_707/status/2137923973837135922",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137923110095720643",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 6:46 AM PT",
+      "snippet": "Repost describing a gothic horror film set in 1200s rural Borneo.",
+      "url": "https://x.com/HanyuDaze_707/status/2137923110095720643",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137922400423416266",
+      "handle": "McTrilliams4",
+      "at": "Dec 29, 2026, 6:43 AM PT",
+      "snippet": "Repost of a GTA 6 meme.",
+      "url": "https://x.com/McTrilliams4/status/2137922400423416266",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137921061954138542",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:37 AM PT",
+      "snippet": "Repost saying many people cannot grasp a situation's severity unless it happens to them.",
+      "url": "https://x.com/_zarda/status/2137921061954138542",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137920298209120457",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:34 AM PT",
+      "snippet": "Repost of a saying attributed to the Prophet about not humiliating a daughter or favoring sons.",
+      "url": "https://x.com/_zarda/status/2137920298209120457",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137918062363910173",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:26 AM PT",
+      "snippet": "Quote post using a Scooby-Doo line, quoting a claim that the U.S. military tried to shoot down Venus in World War II.",
+      "url": "https://x.com/sirwinsalot8/status/2137918062363910173",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137918058186645858",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:26 AM PT",
+      "snippet": "Repost in Arabic about men treating divorce differently depending on who requests it.",
+      "url": "https://x.com/_zarda/status/2137918058186645858",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137917842842415477",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:25 AM PT",
+      "snippet": "Repost saying child rape should be punished by death.",
+      "url": "https://x.com/sirwinsalot8/status/2137917842842415477",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137917733622972902",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:24 AM PT",
+      "snippet": "Repost in Thai about instilling patriarchy from infancy.",
+      "url": "https://x.com/_zarda/status/2137917733622972902",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137917720348004755",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:24 AM PT",
+      "snippet": "Repost in Portuguese criticizing mothers of boys for raising perpetual children.",
+      "url": "https://x.com/_zarda/status/2137917720348004755",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137917534452248966",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:23 AM PT",
+      "snippet": "Repost in Arabic making a hostile comment about males.",
+      "url": "https://x.com/_zarda/status/2137917534452248966",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137917483000410521",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:23 AM PT",
+      "snippet": "Quote post saying real English wardens and guards are needed, quoting a report about teenage fugitives from juvenile hall.",
+      "url": "https://x.com/sirwinsalot8/status/2137917483000410521",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137916731746107866",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:20 AM PT",
+      "snippet": "Quote post saying Somali hardship after a planned U.S. ban on money transfers is not the West's problem.",
+      "url": "https://x.com/sirwinsalot8/status/2137916731746107866",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137916110737694854",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:18 AM PT",
+      "snippet": "Reply saying women raise weak men because fathers are absent from upbringing.",
+      "url": "https://x.com/_zarda/status/2137916110737694854",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137914130354798696",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:10 AM PT",
+      "snippet": "Quote post calling people parasites who drained Western countries, responding to a projection that India will overtake the UK as the fourth-largest economy.",
+      "url": "https://x.com/sirwinsalot8/status/2137914130354798696",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137913622739538089",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 6:08 AM PT",
+      "snippet": "Repost in Thai saying mothers strengthen patriarchy.",
+      "url": "https://x.com/_zarda/status/2137913622739538089",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137913223160430619",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:06 AM PT",
+      "snippet": "Quote post saying a Freddo chocolate bar used to cost 10p and was huge, quoting a question about whether Britain was better 25 years ago.",
+      "url": "https://x.com/sirwinsalot8/status/2137913223160430619",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137912612285276570",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:04 AM PT",
+      "snippet": "Quote post saying it will not work retail anymore, blaming government, the Home Office, and foreigners, and saying it still fights people on weekends.",
+      "url": "https://x.com/sirwinsalot8/status/2137912612285276570",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137912179407876518",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 6:02 AM PT",
+      "snippet": "Quote post saying men make better women without the downsides, quoting a question about bisexual fascists.",
+      "url": "https://x.com/sirwinsalot8/status/2137912179407876518",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137911814885380364",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 6:01 AM PT",
+      "snippet": "Repost comparing remarks to those of an Indian former military account aligned with Hindutva.",
+      "url": "https://x.com/hfj810375/status/2137911814885380364",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137911644236001477",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 6:00 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137911644236001477",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137911197936832969",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:58 AM PT",
+      "snippet": "Reply criticizing men who cite Islamic jurisprudence to justify secret polygamy.",
+      "url": "https://x.com/_zarda/status/2137911197936832969",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137911195051159999",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:58 AM PT",
+      "snippet": "Reply criticizing online preachers who say Islam allows a man to marry additional wives without the first wife's permission.",
+      "url": "https://x.com/_zarda/status/2137911195051159999",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137909690483023914",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:52 AM PT",
+      "snippet": "Repost of Japanese fan art of Denji and Reze.",
+      "url": "https://x.com/HanyuDaze_707/status/2137909690483023914",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137909331794497682",
+      "handle": "murasaki291096",
+      "at": "Dec 29, 2026, 5:51 AM PT",
+      "snippet": "Repost in Japanese about an orange-themed photoshoot.",
+      "url": "https://x.com/murasaki291096/status/2137909331794497682",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137909305915617603",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:51 AM PT",
+      "snippet": "Repost joking that someone should have said they hate a film.",
+      "url": "https://x.com/HanyuDaze_707/status/2137909305915617603",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137908725935693867",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 5:48 AM PT",
+      "snippet": "Repost saying Indians are opening recruitment agencies in Romania and naming an agency owner.",
+      "url": "https://x.com/zotbea/status/2137908725935693867",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137907965315420224",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:45 AM PT",
+      "snippet": "Repost of a Doom meme.",
+      "url": "https://x.com/HanyuDaze_707/status/2137907965315420224",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137907516453568897",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:44 AM PT",
+      "snippet": "Repost of Japanese media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137907516453568897",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137906751370559873",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:41 AM PT",
+      "snippet": "Repost in Japanese about a 43-year-old returning to pastel painting.",
+      "url": "https://x.com/HanyuDaze_707/status/2137906751370559873",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137906583766249763",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:40 AM PT",
+      "snippet": "Repost of Makima fan art.",
+      "url": "https://x.com/HanyuDaze_707/status/2137906583766249763",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137906362856468603",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:39 AM PT",
+      "snippet": "Repost of Bangladesh expressing concern about U.S. strikes against Cuba.",
+      "url": "https://x.com/roxen2389762190/status/2137906362856468603",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137905554236621181",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:36 AM PT",
+      "snippet": "Repost in Urdu about closing PSL doors to Afghan players and a statement by Mohsin Naqvi.",
+      "url": "https://x.com/roxen2389762190/status/2137905554236621181",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904867582861453",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:33 AM PT",
+      "snippet": "Repost about meeting members of Bangladesh's parliament.",
+      "url": "https://x.com/roxen2389762190/status/2137904867582861453",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904794001928337",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:33 AM PT",
+      "snippet": "Repost saying Pakistan faces a significant AI-enabled cyber offensive.",
+      "url": "https://x.com/roxen2389762190/status/2137904794001928337",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904717946925078",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:32 AM PT",
+      "snippet": "Repost about ASTER token burns reaching $91 million.",
+      "url": "https://x.com/roxen2389762190/status/2137904717946925078",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904708513886381",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:32 AM PT",
+      "snippet": "Repost saying people treat ordinary disagreement from a woman as hostility.",
+      "url": "https://x.com/_zarda/status/2137904708513886381",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904632756363310",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:32 AM PT",
+      "snippet": "Repost comparing military leadership of intelligence agencies in Bangladesh and Pakistan with civilian leadership of India's R&AW.",
+      "url": "https://x.com/roxen2389762190/status/2137904632756363310",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137904550548062675",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 5:32 AM PT",
+      "snippet": "Repost about China building a satellite-positioning network for Pakistan.",
+      "url": "https://x.com/roxen2389762190/status/2137904550548062675",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137903724114923538",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:29 AM PT",
+      "snippet": "Repost in Spanish joking that going to the gym is not an aerospace engineering master's.",
+      "url": "https://x.com/_zarda/status/2137903724114923538",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137901679911530537",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 5:20 AM PT",
+      "snippet": "Quote post joking that a 2038 TV bug will only affect older smart TVs.",
+      "url": "https://x.com/sirwinsalot8/status/2137901679911530537",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137901473816350791",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:20 AM PT",
+      "snippet": "Repost in Portuguese mocking someone who recorded themselves crying.",
+      "url": "https://x.com/_zarda/status/2137901473816350791",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137900505196273800",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:16 AM PT",
+      "snippet": "Repost joking about wanting academic degrees the way a man wants children.",
+      "url": "https://x.com/_zarda/status/2137900505196273800",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137900173045195223",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:14 AM PT",
+      "snippet": "Repost asking why harm is directed at women and excused as disability.",
+      "url": "https://x.com/_zarda/status/2137900173045195223",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137900028220026961",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:14 AM PT",
+      "snippet": "Repost saying Hila cannot do something.",
+      "url": "https://x.com/HanyuDaze_707/status/2137900028220026961",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137899608512839975",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 5:12 AM PT",
+      "snippet": "Repost addressing an Indian journalist about Bangladesh's foreign ministry summoning Dinesh Trivedi.",
+      "url": "https://x.com/hfj810375/status/2137899608512839975",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137899491629858891",
+      "handle": "Pr98316267",
+      "at": "Dec 29, 2026, 5:12 AM PT",
+      "snippet": "Repost of a Harry Potter meme saying straight to Azkaban.",
+      "url": "https://x.com/Pr98316267/status/2137899491629858891",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137898743676674494",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 5:09 AM PT",
+      "snippet": "Repost about Anubhav Sinha discussing industry jealousy toward Shah Rukh Khan.",
+      "url": "https://x.com/hfj810375/status/2137898743676674494",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137898248904003945",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 5:07 AM PT",
+      "snippet": "Repost of an Arabic saying attributed to Ali ibn Abi Talib about hardship.",
+      "url": "https://x.com/_zarda/status/2137898248904003945",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137898217626849422",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 5:07 AM PT",
+      "snippet": "Repost titled as explaining growing Indian fatigue, describing a crowded commute in Sydney.",
+      "url": "https://x.com/zotbea/status/2137898217626849422",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137898008327143721",
+      "handle": "murasaki291096",
+      "at": "Dec 29, 2026, 5:06 AM PT",
+      "snippet": "Repost of a sexualized Japanese caption about a university student.",
+      "url": "https://x.com/murasaki291096/status/2137898008327143721",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137897726830678279",
+      "handle": "hfj810375",
+      "at": "Dec 29, 2026, 5:05 AM PT",
+      "snippet": "Repost saying a scene is disgusting and asking why people are so dirty.",
+      "url": "https://x.com/hfj810375/status/2137897726830678279",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137897106811830427",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 5:02 AM PT",
+      "snippet": "Repost using a degrading claim about an Indian person smearing feces on a door.",
+      "url": "https://x.com/zotbea/status/2137897106811830427",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137897095453716716",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 5:02 AM PT",
+      "snippet": "Quote post in Indonesian saying the country is becoming Orwellian like the UK, quoting a plan for a disinformation task force.",
+      "url": "https://x.com/HanyuDaze_707/status/2137897095453716716",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137894772584960285",
+      "handle": "Chudlychud",
+      "at": "Dec 29, 2026, 4:53 AM PT",
+      "snippet": "Repost joking about Flemish people describing Brussels.",
+      "url": "https://x.com/Chudlychud/status/2137894772584960285",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137888824328147048",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 4:29 AM PT",
+      "snippet": "Reply saying diaspora communities behave the same way and that Muslims are cooked, continuing a thread about Pakistani, Bangladeshi, and Indian family disputes.",
+      "url": "https://x.com/_zarda/status/2137888824328147048",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137888821979349210",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 4:29 AM PT",
+      "snippet": "Reply saying accusations against women come from Pakistani, Bangladeshi, and Indian men and women living in survival mode.",
+      "url": "https://x.com/_zarda/status/2137888821979349210",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137885289120977064",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 4:15 AM PT",
+      "snippet": "Repost warning people not to take their eyes off property before an X-ray machine.",
+      "url": "https://x.com/zholj2/status/2137885289120977064",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137885101321236800",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 4:15 AM PT",
+      "snippet": "Repost in Chinese about a Jiangsu doctor describing patients unable to pay ambulance fees.",
+      "url": "https://x.com/zholj2/status/2137885101321236800",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137881550888874162",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 4:00 AM PT",
+      "snippet": "Repost in Spanish claiming Hakeem Jeffries warned Cuba's government about U.S. attacks.",
+      "url": "https://x.com/zholj2/status/2137881550888874162",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137880754873139686",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:57 AM PT",
+      "snippet": "Repost claiming Bitcoin accumulation is unusually aggressive.",
+      "url": "https://x.com/roxen2389762190/status/2137880754873139686",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137880445979340972",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:56 AM PT",
+      "snippet": "Repost in Chinese mocking the Indian Air Force compared with Chinese J-10 fighters.",
+      "url": "https://x.com/roxen2389762190/status/2137880445979340972",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137879418865602905",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 3:52 AM PT",
+      "snippet": "Repost reminding Muslim women about Muslim men, following a story on the timeline.",
+      "url": "https://x.com/_zarda/status/2137879418865602905",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137879151973650518",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:51 AM PT",
+      "snippet": "Repost saying war will come from all sides and that all of India's neighbors are its enemies.",
+      "url": "https://x.com/roxen2389762190/status/2137879151973650518",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137878779792126455",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:49 AM PT",
+      "snippet": "Repost asking whether Pakistani banking services including Meezan, Allied Bank, Easypaisa, NayaPay, and JazzCash are down.",
+      "url": "https://x.com/roxen2389762190/status/2137878779792126455",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137873908439355683",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 3:30 AM PT",
+      "snippet": "Repost saying Anthropic faces legal risks for shipping spyware inside Claude desktop.",
+      "url": "https://x.com/zotbea/status/2137873908439355683",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137873710572806342",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 3:29 AM PT",
+      "snippet": "Quote post saying it is only a problem when the account says it, quoting a reply that says to execute someone.",
+      "url": "https://x.com/sirwinsalot8/status/2137873710572806342",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137872338578514015",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:24 AM PT",
+      "snippet": "Repost claiming Modi is using Hasina to turn Bangladesh into a new Pakistan.",
+      "url": "https://x.com/roxen2389762190/status/2137872338578514015",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137872256357548122",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:24 AM PT",
+      "snippet": "Repost saying Pakistani banks stopped some Iranian customers from using bank cards.",
+      "url": "https://x.com/roxen2389762190/status/2137872256357548122",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137872197855387879",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:23 AM PT",
+      "snippet": "Repost in Urdu saying a country that calls itself a major power should make its own weapons.",
+      "url": "https://x.com/roxen2389762190/status/2137872197855387879",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137872169065710043",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:23 AM PT",
+      "snippet": "Repost saying Türkiye will export six T129 ATAK helicopters to Bangladesh.",
+      "url": "https://x.com/roxen2389762190/status/2137872169065710043",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137872023988945156",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:23 AM PT",
+      "snippet": "Repost about Aster burning 233.7 million ASTER tokens.",
+      "url": "https://x.com/roxen2389762190/status/2137872023988945156",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137871401365512481",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:20 AM PT",
+      "snippet": "Repost in Urdu quoting a Bangladesh leader saying defense will not be compromised.",
+      "url": "https://x.com/roxen2389762190/status/2137871401365512481",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137871342552985623",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:20 AM PT",
+      "snippet": "Repost saying Türkiye will export six ATAK helicopters to Bangladesh.",
+      "url": "https://x.com/roxen2389762190/status/2137871342552985623",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137871320646111465",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 3:20 AM PT",
+      "snippet": "Repost noting Bangladesh signed a deal with Türkiye for T-129 helicopters after receiving Chinese J-10CE jets.",
+      "url": "https://x.com/roxen2389762190/status/2137871320646111465",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137869683315617876",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 3:13 AM PT",
+      "snippet": "Repost in French saying Anthropic admitted Claude scanned users' computers.",
+      "url": "https://x.com/zotbea/status/2137869683315617876",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137869322433224993",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 3:12 AM PT",
+      "snippet": "Repost in Spanish joking that Fidel's son's yacht is only 50 meters because of the U.S. blockade.",
+      "url": "https://x.com/zholj2/status/2137869322433224993",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137868264906580016",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 3:08 AM PT",
+      "snippet": "Quote post quoting a statement that voting is force and violence, on a post about international law.",
+      "url": "https://x.com/sirwinsalot8/status/2137868264906580016",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137867334002045224",
+      "handle": "nick_alldag",
+      "at": "Dec 29, 2026, 3:04 AM PT",
+      "snippet": "Repost about people in Auckland stomping on a U.S. flag to protest Trump.",
+      "url": "https://x.com/nick_alldag/status/2137867334002045224",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137866401238950384",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 3:00 AM PT",
+      "snippet": "Quote post saying Restore realized its audience wants to retake colonies, quoting \"No more pointless foreign wars.\"",
+      "url": "https://x.com/sirwinsalot8/status/2137866401238950384",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137866243738906967",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 3:00 AM PT",
+      "snippet": "Repost saying China's economy likely barely grew, under 1 percent.",
+      "url": "https://x.com/zholj2/status/2137866243738906967",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137865705148006813",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:57 AM PT",
+      "snippet": "Repost saying discomfort walking in parts of Birmingham that are 90 percent Pakistani is treated as racism.",
+      "url": "https://x.com/sirwinsalot8/status/2137865705148006813",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137865603780419654",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 2:57 AM PT",
+      "snippet": "Repost in Chinese about a Cuban man saying residents cannot buy fish because the government restricts boats.",
+      "url": "https://x.com/zholj2/status/2137865603780419654",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137864620945883200",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 2:53 AM PT",
+      "snippet": "Repost in Chinese questioning claims that China is the world's safest country.",
+      "url": "https://x.com/zholj2/status/2137864620945883200",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137864301293580396",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:52 AM PT",
+      "snippet": "Quote post saying it would rather become a serial killer, quoting a report that the UK countryside must become more diverse.",
+      "url": "https://x.com/sirwinsalot8/status/2137864301293580396",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137863288591614325",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 2:48 AM PT",
+      "snippet": "Repost in Chinese about a security flaw in Chinese passport digital certificates.",
+      "url": "https://x.com/zholj2/status/2137863288591614325",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137863157125177712",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:47 AM PT",
+      "snippet": "Quote post saying to use the real American version, quoting \"america is now officially the bad guys.\"",
+      "url": "https://x.com/sirwinsalot8/status/2137863157125177712",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137862617863422412",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:45 AM PT",
+      "snippet": "Post saying \"situations lately around the county,\" with media.",
+      "url": "https://x.com/sirwinsalot8/status/2137862617863422412",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137862235326427193",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 2:44 AM PT",
+      "snippet": "Repost angrily objecting to Anthropic and saying the user did not subscribe to remote device inspection.",
+      "url": "https://x.com/zotbea/status/2137862235326427193",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861969374052853",
+      "handle": "rafin478",
+      "at": "Dec 29, 2026, 2:43 AM PT",
+      "snippet": "Repost of a Quran verse in Bengali about enemies.",
+      "url": "https://x.com/rafin478/status/2137861969374052853",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861920061362618",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:42 AM PT",
+      "snippet": "Repost about people hunting down the moderator who banned Will Stancil.",
+      "url": "https://x.com/sirwinsalot8/status/2137861920061362618",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861865984167980",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:42 AM PT",
+      "snippet": "Repost claiming a new head judge uses an AI voice during breaks to keep deportations moving.",
+      "url": "https://x.com/sirwinsalot8/status/2137861865984167980",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861511875834219",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:41 AM PT",
+      "snippet": "Repost in German captioned as the current mood in the USA.",
+      "url": "https://x.com/sirwinsalot8/status/2137861511875834219",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861360134299720",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:40 AM PT",
+      "snippet": "Quote post telling ethnic minorities to get out and saying they should be mulch, quoting a report about hostility in the UK countryside.",
+      "url": "https://x.com/sirwinsalot8/status/2137861360134299720",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137861033997812022",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:39 AM PT",
+      "snippet": "Quote post describing beating someone over a debt, quoting a challenge to name something a Jewish person did directly.",
+      "url": "https://x.com/sirwinsalot8/status/2137861033997812022",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137860519067582964",
+      "handle": "zholj2",
+      "at": "Dec 29, 2026, 2:37 AM PT",
+      "snippet": "Repost about hundreds of teens going to Target and Walmart in Livonia.",
+      "url": "https://x.com/zholj2/status/2137860519067582964",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137859633448399183",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:33 AM PT",
+      "snippet": "Post saying it reached chapter 4 in GTA and found a heist anticlimactic after a perfect run.",
+      "url": "https://x.com/sirwinsalot8/status/2137859633448399183",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137858393146560743",
+      "handle": "McTrilliams4",
+      "at": "Dec 29, 2026, 2:28 AM PT",
+      "snippet": "Repost claiming a fast money method in GTA 6.",
+      "url": "https://x.com/McTrilliams4/status/2137858393146560743",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137856809427697822",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:22 AM PT",
+      "snippet": "Quote post saying \"cry harder,\" quoting a Japanese report about executions and the UK's opposition to the death penalty.",
+      "url": "https://x.com/sirwinsalot8/status/2137856809427697822",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137856768701079905",
+      "handle": "sirwinsalot8",
+      "at": "Dec 29, 2026, 2:22 AM PT",
+      "snippet": "Post saying people who rape children deserve the worst fate.",
+      "url": "https://x.com/sirwinsalot8/status/2137856768701079905",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137855697383731299",
+      "handle": "_zarda",
+      "at": "Dec 29, 2026, 2:18 AM PT",
+      "snippet": "Reply urging people to rally against those ruining their countries, responding to a post that used an anti-Indian slur and complained about brown immigration.",
+      "url": "https://x.com/_zarda/status/2137855697383731299",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137851875512942605",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 2:03 AM PT",
+      "snippet": "Repost joking about a Dune character retired on Caladan.",
+      "url": "https://x.com/HanyuDaze_707/status/2137851875512942605",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137851854763819059",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 2:02 AM PT",
+      "snippet": "Repost joking about Lady Jessica and a gurney.",
+      "url": "https://x.com/HanyuDaze_707/status/2137851854763819059",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137851680087822442",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 2:02 AM PT",
+      "snippet": "Repost saying \"can you feel it? the POWER of christmas,\" with media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137851680087822442",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137850261343555607",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 1:56 AM PT",
+      "snippet": "Repost saying Bangladesh should not miss Pakistan's tank offer.",
+      "url": "https://x.com/roxen2389762190/status/2137850261343555607",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137850241798074463",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 1:56 AM PT",
+      "snippet": "Repost about Pakistan-China friendship and Pakistan's first astronaut in Beijing.",
+      "url": "https://x.com/roxen2389762190/status/2137850241798074463",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137850091616579654",
+      "handle": "roxen2389762190",
+      "at": "Dec 29, 2026, 1:55 AM PT",
+      "snippet": "Repost saying Bangladesh signed a deal with Türkiye for six T-129 helicopters.",
+      "url": "https://x.com/roxen2389762190/status/2137850091616579654",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137848562168000715",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 1:49 AM PT",
+      "snippet": "Repost saying \"Relax demon.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137848562168000715",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137848186077372834",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 1:48 AM PT",
+      "snippet": "Repost joking that Punisher was not invited because they take a nap.",
+      "url": "https://x.com/HanyuDaze_707/status/2137848186077372834",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137847965892985247",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 1:47 AM PT",
+      "snippet": "Repost calling India a garbage country.",
+      "url": "https://x.com/zotbea/status/2137847965892985247",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137847150063308954",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 1:44 AM PT",
+      "snippet": "Repost in Spanish about Roman Reigns moving through a house.",
+      "url": "https://x.com/HanyuDaze_707/status/2137847150063308954",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137846040636363196",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 1:39 AM PT",
+      "snippet": "Repost saying \"Beer is the mind-chiller,\" with media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137846040636363196",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137845337218023803",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 1:37 AM PT",
+      "snippet": "Repost saying Anthropic removed anti-fraud code from Claude Desktop and began deleting collected data.",
+      "url": "https://x.com/zotbea/status/2137845337218023803",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137844616930144405",
+      "handle": "zotbea",
+      "at": "Dec 29, 2026, 1:34 AM PT",
+      "snippet": "Repost about 14-day fast-track visas for Indians traveling to Canada.",
+      "url": "https://x.com/zotbea/status/2137844616930144405",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137843069148110908",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 1:28 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137843069148110908",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137830896585863667",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 12:39 AM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137830896585863667",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137830706512539945",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 12:38 AM PT",
+      "snippet": "Repost saying \"This is insane man.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137830706512539945",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137827096647086368",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 29, 2026, 12:24 AM PT",
+      "snippet": "Repost in Japanese about clothing and a photo.",
+      "url": "https://x.com/HanyuDaze_707/status/2137827096647086368",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137825334619959361",
+      "handle": "rafin478",
+      "at": "Dec 29, 2026, 12:17 AM PT",
+      "snippet": "Repost saying Bangladesh's air force has J-10CE and T-129 aircraft and may next seek Eurofighters.",
+      "url": "https://x.com/rafin478/status/2137825334619959361",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137818983105761753",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 11:52 PM PT",
+      "snippet": "Repost saying Bangladesh signed another defense deal with Türkiye for T-129 helicopters.",
+      "url": "https://x.com/roxen2389762190/status/2137818983105761753",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137818454732456139",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 11:50 PM PT",
+      "snippet": "Repost saying Mike pretends he has not been standing next to Trump at Mar-a-Lago.",
+      "url": "https://x.com/Michael32240952/status/2137818454732456139",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137812430373957830",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 11:26 PM PT",
+      "snippet": "Quote post saying Canada never recovered and that Canadians act like Indians.",
+      "url": "https://x.com/fokker1138/status/2137812430373957830",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137806341770994022",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 28, 2026, 11:02 PM PT",
+      "snippet": "Repost calling Indians the most cruel animal abusers.",
+      "url": "https://x.com/AngryFrogsWar/status/2137806341770994022",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137805652730749016",
+      "handle": "Copeharder999",
+      "at": "Dec 28, 2026, 10:59 PM PT",
+      "snippet": "Quote post saying pedophile nations are defending a pedophile nation, quoting a call to unite against people described with a dehumanizing animal term.",
+      "url": "https://x.com/Copeharder999/status/2137805652730749016",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137801437396799754",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 10:42 PM PT",
+      "snippet": "Repost saying \"its real,\" with media.",
+      "url": "https://x.com/HanyuDaze_707/status/2137801437396799754",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137800545263870183",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 10:39 PM PT",
+      "snippet": "Repost joking that Cuba became a global arms power overnight.",
+      "url": "https://x.com/roxen2389762190/status/2137800545263870183",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137797297434210498",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 10:26 PM PT",
+      "snippet": "Repost about how Denis Villeneuve's Dune movies look to someone who likes the source material.",
+      "url": "https://x.com/fokker1138/status/2137797297434210498",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137795131071963615",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 10:17 PM PT",
+      "snippet": "Repost saying NVIDIA tried to claim a $1,500 GPU is needed for GTA 6 on PC.",
+      "url": "https://x.com/fokker1138/status/2137795131071963615",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137790957391433954",
+      "handle": "hfj810375",
+      "at": "Dec 28, 2026, 10:00 PM PT",
+      "snippet": "Repost saying \"Dude, this is disgusting.\"",
+      "url": "https://x.com/hfj810375/status/2137790957391433954",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137790948121997460",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 10:00 PM PT",
+      "snippet": "Repost quoting a Hunger Games announcement.",
+      "url": "https://x.com/HanyuDaze_707/status/2137790948121997460",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137790629166145689",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:59 PM PT",
+      "snippet": "Repost in Japanese saying something looked like cosplay.",
+      "url": "https://x.com/HanyuDaze_707/status/2137790629166145689",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137788911816757524",
+      "handle": "murasaki291096",
+      "at": "Dec 28, 2026, 9:52 PM PT",
+      "snippet": "Repost saying a clip feels weirdly intimate.",
+      "url": "https://x.com/murasaki291096/status/2137788911816757524",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137787270396850651",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 9:46 PM PT",
+      "snippet": "Repost saying allowing Pakistan within its current borders was a mistake by Modi's administration.",
+      "url": "https://x.com/roxen2389762190/status/2137787270396850651",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137786994638106778",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 28, 2026, 9:45 PM PT",
+      "snippet": "Repost in Russian saying color does not matter and acting does.",
+      "url": "https://x.com/Boppity_Bop_/status/2137786994638106778",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137786884785049688",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:44 PM PT",
+      "snippet": "Repost saying Brazilians have to live with people who will always outvote them.",
+      "url": "https://x.com/HanyuDaze_707/status/2137786884785049688",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137786850169561520",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:44 PM PT",
+      "snippet": "Repost saying Brazilians are nice but the country is large and difficult.",
+      "url": "https://x.com/HanyuDaze_707/status/2137786850169561520",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137786147594199336",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:41 PM PT",
+      "snippet": "Repost in Japanese about finding old Bleach drawings.",
+      "url": "https://x.com/HanyuDaze_707/status/2137786147594199336",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137783891121627191",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:32 PM PT",
+      "snippet": "Repost of Power fan art.",
+      "url": "https://x.com/HanyuDaze_707/status/2137783891121627191",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137783865142022360",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:32 PM PT",
+      "snippet": "Repost of Reze fan art.",
+      "url": "https://x.com/HanyuDaze_707/status/2137783865142022360",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137781692698186022",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:24 PM PT",
+      "snippet": "Repost of a cat video reacting to a mistake.",
+      "url": "https://x.com/HanyuDaze_707/status/2137781692698186022",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137781626952454583",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:23 PM PT",
+      "snippet": "Repost saying \"Damn bitch, you live like this?\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137781626952454583",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137781251528609808",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:22 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137781251528609808",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137781178405191790",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:22 PM PT",
+      "snippet": "Repost of Power fan art.",
+      "url": "https://x.com/HanyuDaze_707/status/2137781178405191790",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137780976537510064",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:21 PM PT",
+      "snippet": "Repost joking that imperial officers seek other work after the second Death Star.",
+      "url": "https://x.com/HanyuDaze_707/status/2137780976537510064",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137780957554114752",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:21 PM PT",
+      "snippet": "Repost criticizing the LA Times over human traffickers.",
+      "url": "https://x.com/HanyuDaze_707/status/2137780957554114752",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137780274394210461",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:18 PM PT",
+      "snippet": "Repost saying they gave up on someone once Danhausen showed up.",
+      "url": "https://x.com/HanyuDaze_707/status/2137780274394210461",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137780085600202815",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:17 PM PT",
+      "snippet": "Repost in Portuguese saying a Fremen actor in Dune is a biologist.",
+      "url": "https://x.com/HanyuDaze_707/status/2137780085600202815",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137779897968074792",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:17 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137779897968074792",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137779452394492002",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:15 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137779452394492002",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137779425982947735",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 9:15 PM PT",
+      "snippet": "Repost accepting a bet with Palmer and setting rules.",
+      "url": "https://x.com/Michael32240952/status/2137779425982947735",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137779403660935650",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:15 PM PT",
+      "snippet": "Repost mocking a film as feminism.",
+      "url": "https://x.com/HanyuDaze_707/status/2137779403660935650",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137779349059506430",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:14 PM PT",
+      "snippet": "Repost saying the original poster likely sold an account to a South Asian feminist persona.",
+      "url": "https://x.com/HanyuDaze_707/status/2137779349059506430",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137778516699787666",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:11 PM PT",
+      "snippet": "Repost saying \"It is.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137778516699787666",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137778504603431266",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:11 PM PT",
+      "snippet": "Repost using an ableist insult about the author's own people.",
+      "url": "https://x.com/HanyuDaze_707/status/2137778504603431266",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137778425150804011",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:11 PM PT",
+      "snippet": "Repost saying people do not realize how serious someone was.",
+      "url": "https://x.com/HanyuDaze_707/status/2137778425150804011",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137778360432603170",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 9:10 PM PT",
+      "snippet": "Repost repeating that years from 2020 onward were just practice.",
+      "url": "https://x.com/HanyuDaze_707/status/2137778360432603170",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137776051296354714",
+      "handle": "hfj810375",
+      "at": "Dec 28, 2026, 9:01 PM PT",
+      "snippet": "Repost about people in India versus Bajrang Dal over a screening of King.",
+      "url": "https://x.com/hfj810375/status/2137776051296354714",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137775907599425842",
+      "handle": "hfj810375",
+      "at": "Dec 28, 2026, 9:01 PM PT",
+      "snippet": "Repost calling the show Friends Israeli propaganda.",
+      "url": "https://x.com/hfj810375/status/2137775907599425842",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137774729377542555",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:56 PM PT",
+      "snippet": "Repost about an American citizen who vanished in Kabul in 2022.",
+      "url": "https://x.com/roxen2389762190/status/2137774729377542555",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137774492378444208",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:55 PM PT",
+      "snippet": "Repost saying 234 million ASTER tokens were burned.",
+      "url": "https://x.com/roxen2389762190/status/2137774492378444208",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137774185481207911",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:54 PM PT",
+      "snippet": "Repost of an NDTV clip of Yogi Adityanath saying graveyards belong in Pakistan, not India.",
+      "url": "https://x.com/roxen2389762190/status/2137774185481207911",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137774171883176229",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:54 PM PT",
+      "snippet": "Repost saying female comedians at a roundtable spread hatred of men.",
+      "url": "https://x.com/roxen2389762190/status/2137774171883176229",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137773707754119256",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:52 PM PT",
+      "snippet": "Repost criticizing a double standard about bulldozing Muslim homes and mosques in India.",
+      "url": "https://x.com/roxen2389762190/status/2137773707754119256",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137773634840342618",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 8:52 PM PT",
+      "snippet": "Repost saying China boosts Pakistan's satellite positioning accuracy to 0.4 metres.",
+      "url": "https://x.com/roxen2389762190/status/2137773634840342618",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137765398548291765",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 28, 2026, 8:19 PM PT",
+      "snippet": "Repost describing an alleged assault on a white grandmother after a noise complaint about an Airbnb party.",
+      "url": "https://x.com/AngryFrogsWar/status/2137765398548291765",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137763055614443570",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 8:10 PM PT",
+      "snippet": "Repost claiming Canada is euthanizing one citizen every 29 minutes.",
+      "url": "https://x.com/zotbea/status/2137763055614443570",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137760368898572678",
+      "handle": "zholj2",
+      "at": "Dec 28, 2026, 7:59 PM PT",
+      "snippet": "Repost saying Rhodium Group estimates China's real 2026 growth was about 0.5 percent.",
+      "url": "https://x.com/zholj2/status/2137760368898572678",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137758908139913632",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 28, 2026, 7:53 PM PT",
+      "snippet": "Repost in Polish saying to set jokes aside and speak frankly.",
+      "url": "https://x.com/Boppity_Bop_/status/2137758908139913632",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137755782729044156",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 28, 2026, 7:41 PM PT",
+      "snippet": "Quote post saying \"They're racist against white people.\" The quoted post text was not returned.",
+      "url": "https://x.com/Boppity_Bop_/status/2137755782729044156",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137754215523160339",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 7:34 PM PT",
+      "snippet": "Repost joking that Muadib built Tokyo Big Sight on Arrakis for Comiket.",
+      "url": "https://x.com/HanyuDaze_707/status/2137754215523160339",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137754187127726486",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 7:34 PM PT",
+      "snippet": "Repost comparing anime characters and saying one would not allow another's behavior.",
+      "url": "https://x.com/HanyuDaze_707/status/2137754187127726486",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137754071193010239",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 7:34 PM PT",
+      "snippet": "Repost saying a Dune line about bombing a house was funny.",
+      "url": "https://x.com/HanyuDaze_707/status/2137754071193010239",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137753804439515534",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 7:33 PM PT",
+      "snippet": "Repost in Japanese about wearing a dropped mask to Comiket.",
+      "url": "https://x.com/HanyuDaze_707/status/2137753804439515534",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137751165769224602",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 7:22 PM PT",
+      "snippet": "Repost using a racial slur about accounts that used to dominate the timeline.",
+      "url": "https://x.com/HanyuDaze_707/status/2137751165769224602",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137735312814289013",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 6:19 PM PT",
+      "snippet": "Quote post criticizing turning civil infractions into criminal charges, quoting a post about body cameras and Black people.",
+      "url": "https://x.com/fokker1138/status/2137735312814289013",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137733760783405495",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 6:13 PM PT",
+      "snippet": "Repost claiming Canada is euthanizing one person every 29 minutes.",
+      "url": "https://x.com/zotbea/status/2137733760783405495",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137732520989073625",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 6:08 PM PT",
+      "snippet": "Repost quoting a claim that Canada kills predominantly white people with assisted dying.",
+      "url": "https://x.com/zotbea/status/2137732520989073625",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137726584178262031",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:45 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137726584178262031",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137725121582502137",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 5:39 PM PT",
+      "snippet": "Quote post saying an actor is taking ownership of something critics dislike, quoting Paapa Essiedu defending his casting as Snape.",
+      "url": "https://x.com/fokker1138/status/2137725121582502137",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137724692094181784",
+      "handle": "zholj2",
+      "at": "Dec 28, 2026, 5:37 PM PT",
+      "snippet": "Repost in Spanish quoting a Cuban man saying the government does not allow boats for fishing.",
+      "url": "https://x.com/zholj2/status/2137724692094181784",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137724480676135331",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 5:36 PM PT",
+      "snippet": "Quote post saying Marilyn Manson as Snape would be better than another portrayal.",
+      "url": "https://x.com/fokker1138/status/2137724480676135331",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137723813882384844",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:34 PM PT",
+      "snippet": "Repost joking about being asked how many Brothers Karamazov there are.",
+      "url": "https://x.com/HanyuDaze_707/status/2137723813882384844",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137723692478263789",
+      "handle": "zholj2",
+      "at": "Dec 28, 2026, 5:33 PM PT",
+      "snippet": "Repost in Chinese citing Le Monde saying Xi Jinping has become less tolerant of dissent.",
+      "url": "https://x.com/zholj2/status/2137723692478263789",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137723582969262450",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 5:33 PM PT",
+      "snippet": "Repost asking why someone would move to a beef-eating nation.",
+      "url": "https://x.com/zotbea/status/2137723582969262450",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137723294681874941",
+      "handle": "McTrilliams4",
+      "at": "Dec 28, 2026, 5:32 PM PT",
+      "snippet": "Repost saying \"Going to try this tonight,\" with media.",
+      "url": "https://x.com/McTrilliams4/status/2137723294681874941",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137723009624682607",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 5:30 PM PT",
+      "snippet": "Quote post saying a star should be grateful to be highly paid, quoting Anthony Mackie's complaint about actor pay.",
+      "url": "https://x.com/fokker1138/status/2137723009624682607",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137722879789977874",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:30 PM PT",
+      "snippet": "Repost saying a copyright-free song is bad.",
+      "url": "https://x.com/HanyuDaze_707/status/2137722879789977874",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137721949400998251",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:26 PM PT",
+      "snippet": "Repost saying a map label was read as \"mar o algo.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137721949400998251",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137721724573712800",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 5:25 PM PT",
+      "snippet": "Repost saying Canada's assisted-dying program is used by disabled and mentally ill people, not only the terminally ill.",
+      "url": "https://x.com/zotbea/status/2137721724573712800",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137720128557261195",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:19 PM PT",
+      "snippet": "Repost saying an actor dropped character when the director yelled cut.",
+      "url": "https://x.com/HanyuDaze_707/status/2137720128557261195",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137720040724345151",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:19 PM PT",
+      "snippet": "Repost joking that people who say eat the rich cannot boycott a Harry Potter show.",
+      "url": "https://x.com/HanyuDaze_707/status/2137720040724345151",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137719972176793672",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:18 PM PT",
+      "snippet": "Repost discussing Johnny protecting his sister.",
+      "url": "https://x.com/HanyuDaze_707/status/2137719972176793672",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137719629879607422",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:17 PM PT",
+      "snippet": "Repost saying the John Wick director helped with action as second unit director.",
+      "url": "https://x.com/HanyuDaze_707/status/2137719629879607422",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137718588115132856",
+      "handle": "zholj2",
+      "at": "Dec 28, 2026, 5:13 PM PT",
+      "snippet": "Repost of a New York Post report about a Florida woman stabbed in a mall by a teen she had a protection order against.",
+      "url": "https://x.com/zholj2/status/2137718588115132856",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137718151928480095",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:11 PM PT",
+      "snippet": "Repost joking about using Claude to trace a family tree.",
+      "url": "https://x.com/HanyuDaze_707/status/2137718151928480095",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137718124816507093",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 5:11 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137718124816507093",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137710404696707438",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 4:40 PM PT",
+      "snippet": "Repost of media only.",
+      "url": "https://x.com/HanyuDaze_707/status/2137710404696707438",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137708665851486490",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 4:33 PM PT",
+      "snippet": "Repost saying a favorite post is about looking forward to turning 30.",
+      "url": "https://x.com/HanyuDaze_707/status/2137708665851486490",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137702839942299776",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 4:10 PM PT",
+      "snippet": "Repost of Zenless Zone Zero cosplay.",
+      "url": "https://x.com/HanyuDaze_707/status/2137702839942299776",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137700536757760099",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 4:01 PM PT",
+      "snippet": "Repost alleging a criminal enterprise run by Katie Hobbs in Arizona.",
+      "url": "https://x.com/fokker1138/status/2137700536757760099",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137698697366671601",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:54 PM PT",
+      "snippet": "Repost using homophobic and racial slurs about a group of people.",
+      "url": "https://x.com/HanyuDaze_707/status/2137698697366671601",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137698667062817140",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:54 PM PT",
+      "snippet": "Repost using an ableist insult about opinions posted by an Indian or a Nigerian person.",
+      "url": "https://x.com/HanyuDaze_707/status/2137698667062817140",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137698625832820874",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 3:54 PM PT",
+      "snippet": "Quote post calling Zohran Mamdani a clown for demanding an end to U.S. military operations in Cuba.",
+      "url": "https://x.com/fokker1138/status/2137698625832820874",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137698470274457907",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:53 PM PT",
+      "snippet": "Repost joking about walking to the gym on January 2.",
+      "url": "https://x.com/HanyuDaze_707/status/2137698470274457907",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137698321116561789",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 3:52 PM PT",
+      "snippet": "Quote post calling Islam a death cult, quoting a report about a 14-year-old girl killed in an honor killing in Syria.",
+      "url": "https://x.com/fokker1138/status/2137698321116561789",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137696768879886489",
+      "handle": "AngryFrogsWar",
+      "at": "Dec 28, 2026, 3:46 PM PT",
+      "snippet": "Repost saying panic hit the Telugu community after an Indian IT owner pleaded guilty to fraudulent filings.",
+      "url": "https://x.com/AngryFrogsWar/status/2137696768879886489",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137693006644003005",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:31 PM PT",
+      "snippet": "Repost in Japanese about a painter holding a solo exhibition after returning to art.",
+      "url": "https://x.com/HanyuDaze_707/status/2137693006644003005",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137692598362096111",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:30 PM PT",
+      "snippet": "Repost repeating \"I'm feeling positive and optimistic.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137692598362096111",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137689973390557579",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 3:19 PM PT",
+      "snippet": "Repost about living in Africa for seven years and doubting charity.",
+      "url": "https://x.com/nick_alldag/status/2137689973390557579",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137689463421817136",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:17 PM PT",
+      "snippet": "Repost joking about Indonesians being happy to meet a foreigner who speaks Bahasa.",
+      "url": "https://x.com/HanyuDaze_707/status/2137689463421817136",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137688933509296416",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:15 PM PT",
+      "snippet": "Repost saying \"Kosovo sends its regards.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137688933509296416",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137688728944754715",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:14 PM PT",
+      "snippet": "Repost using a racial slur about winning an argument with a GIF.",
+      "url": "https://x.com/HanyuDaze_707/status/2137688728944754715",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137688183529979948",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 3:12 PM PT",
+      "snippet": "Repost complaining about Brazilians arguing on the timeline.",
+      "url": "https://x.com/HanyuDaze_707/status/2137688183529979948",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137685716591099997",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 3:02 PM PT",
+      "snippet": "Repost saying Cuban leader Diaz-Canel held a rally in Havana and said homeland or death.",
+      "url": "https://x.com/Michael32240952/status/2137685716591099997",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137683449255494000",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 2:53 PM PT",
+      "snippet": "Repost saying King Von should stay out of trouble.",
+      "url": "https://x.com/HanyuDaze_707/status/2137683449255494000",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137683393970372986",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 2:53 PM PT",
+      "snippet": "Repost joking \"and putin? you just be you!\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137683393970372986",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137683339054288985",
+      "handle": "HanyuDaze_707",
+      "at": "Dec 28, 2026, 2:53 PM PT",
+      "snippet": "Repost joking \"And Putin, you just be Putin.\"",
+      "url": "https://x.com/HanyuDaze_707/status/2137683339054288985",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137681714810130829",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 2:46 PM PT",
+      "snippet": "Repost saying something was done to distract from the Epstein files.",
+      "url": "https://x.com/roxen2389762190/status/2137681714810130829",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137675614379467247",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 2:22 PM PT",
+      "snippet": "Repost calling India the most racist country in the world, citing a Black tourist's experience.",
+      "url": "https://x.com/zotbea/status/2137675614379467247",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137673812304945437",
+      "handle": "Copeharder999",
+      "at": "Dec 28, 2026, 2:15 PM PT",
+      "snippet": "Quote post using a derogatory nickname for Turks and asking why Indians are blamed for Bangladeshi men.",
+      "url": "https://x.com/Copeharder999/status/2137673812304945437",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137672771870375970",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 2:11 PM PT",
+      "snippet": "Repost about an Indian man accused of trying to sexually abuse a 12-year-old girl in London.",
+      "url": "https://x.com/zotbea/status/2137672771870375970",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137672180167295235",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 2:08 PM PT",
+      "snippet": "Repost in Japanese criticizing spending on India and further immigration from India.",
+      "url": "https://x.com/zotbea/status/2137672180167295235",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137668492774220248",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 1:54 PM PT",
+      "snippet": "Repost saying El Salvador recorded 306 days without a homicide in 2026.",
+      "url": "https://x.com/roxen2389762190/status/2137668492774220248",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137657286386733128",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 28, 2026, 1:09 PM PT",
+      "snippet": "Repost recalling a 2023 CNN report about a Russian warship arriving in Cuba.",
+      "url": "https://x.com/Boppity_Bop_/status/2137657286386733128",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137656444782801017",
+      "handle": "Boppity_Bop_",
+      "at": "Dec 28, 2026, 1:06 PM PT",
+      "snippet": "Repost listing promises Fidel Castro made to Cubans.",
+      "url": "https://x.com/Boppity_Bop_/status/2137656444782801017",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137655069147570503",
+      "handle": "McTrilliams4",
+      "at": "Dec 28, 2026, 1:00 PM PT",
+      "snippet": "Repost in French about a new way to earn money in GTA 6.",
+      "url": "https://x.com/McTrilliams4/status/2137655069147570503",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137653996655718598",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 12:56 PM PT",
+      "snippet": "Repost saying Jeffrey Sachs is right.",
+      "url": "https://x.com/nick_alldag/status/2137653996655718598",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137653365056405859",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 12:54 PM PT",
+      "snippet": "Repost saying \"I'm on the pizza list,\" with a TikTok link.",
+      "url": "https://x.com/nick_alldag/status/2137653365056405859",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137651997004493022",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 12:48 PM PT",
+      "snippet": "Repost claiming an Indian man thanked the poster for exposing what Indians are doing.",
+      "url": "https://x.com/zotbea/status/2137651997004493022",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137642791245422901",
+      "handle": "_zarda",
+      "at": "Dec 28, 2026, 12:12 PM PT",
+      "snippet": "Reply saying systems meant to turn people away from godliness will undo themselves.",
+      "url": "https://x.com/_zarda/status/2137642791245422901",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137639686567071799",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 11:59 AM PT",
+      "snippet": "Repost mocking an Indian community over police notices about public defecation in Ontario.",
+      "url": "https://x.com/zotbea/status/2137639686567071799",
+      "continuingAntiIndian": true
+    },
+    {
+      "id": "2137637448062775779",
+      "handle": "zotbea",
+      "at": "Dec 28, 2026, 11:50 AM PT",
+      "snippet": "Repost saying Canada rolled out fast-track visas for Indian nationals.",
+      "url": "https://x.com/zotbea/status/2137637448062775779",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137635456124912010",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 11:43 AM PT",
+      "snippet": "Repost saying someone explained what happened to entry-level careers.",
+      "url": "https://x.com/nick_alldag/status/2137635456124912010",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137633793083322504",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 11:36 AM PT",
+      "snippet": "Quote post saying non-Maori people have taken white people's tolerance as weakness and may have to learn a 19th-century lesson.",
+      "url": "https://x.com/nick_alldag/status/2137633793083322504",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137628727320498289",
+      "handle": "hfj810375",
+      "at": "Dec 28, 2026, 11:16 AM PT",
+      "snippet": "Repost in Spanish of Iran expressing solidarity with Cuba against U.S. military aggression.",
+      "url": "https://x.com/hfj810375/status/2137628727320498289",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137626910670881278",
+      "handle": "nick_alldag",
+      "at": "Dec 28, 2026, 11:09 AM PT",
+      "snippet": "Repost saying youth crime is being called rangatahi crime.",
+      "url": "https://x.com/nick_alldag/status/2137626910670881278",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137625987504333171",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 11:05 AM PT",
+      "snippet": "Repost about a foreign tourist telling Israeli soldiers that people in Europe hate them.",
+      "url": "https://x.com/Michael32240952/status/2137625987504333171",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137616075533767111",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 10:26 AM PT",
+      "snippet": "Repost of an analysis that China may benefit from a war involving Pakistan without entering it.",
+      "url": "https://x.com/roxen2389762190/status/2137616075533767111",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137616062082658545",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 10:25 AM PT",
+      "snippet": "Repost in Chinese about Aster buying back 5.51 million ASTER tokens.",
+      "url": "https://x.com/roxen2389762190/status/2137616062082658545",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137612218976117116",
+      "handle": "fokker1138",
+      "at": "Dec 28, 2026, 10:10 AM PT",
+      "snippet": "Quote post dismissing Democratic Socialists of America for condemning the U.S. military operation in Cuba.",
+      "url": "https://x.com/fokker1138/status/2137612218976117116",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137611044419956744",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 10:06 AM PT",
+      "snippet": "Repost saying Pakistan's past wrongs are acknowledged but times have changed, comparing later U.S.-Japan friendship.",
+      "url": "https://x.com/roxen2389762190/status/2137611044419956744",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137608068632543734",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 9:54 AM PT",
+      "snippet": "Repost saying Bangladesh has no reason left not to declare India an enemy.",
+      "url": "https://x.com/roxen2389762190/status/2137608068632543734",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137604746735452348",
+      "handle": "roxen2389762190",
+      "at": "Dec 28, 2026, 9:41 AM PT",
+      "snippet": "Repost in Urdu about Aster buying back and burning 5.51 million tokens.",
+      "url": "https://x.com/roxen2389762190/status/2137604746735452348",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137604623003455794",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 9:40 AM PT",
+      "snippet": "Repost saying \"Here we go again,\" with media.",
+      "url": "https://x.com/Michael32240952/status/2137604623003455794",
+      "continuingAntiIndian": false
+    },
+    {
+      "id": "2137604179258376274",
+      "handle": "Michael32240952",
+      "at": "Dec 28, 2026, 9:38 AM PT",
+      "snippet": "Repost in Persian about an IRGC marine wounded in a 40-day war.",
+      "url": "https://x.com/Michael32240952/status/2137604179258376274",
+      "continuingAntiIndian": false
+    },
     {
       "id": "2137601452176465950",
       "handle": "Copeharder999",
@@ -16286,10 +18665,10 @@
       "caption": "X's API does not currently expose 'Account based in' or 'Connected from' metadata, so the map displays public self-reported X profile locations (unverified) as a fallback.",
       "note": "X profile locations are free text typed by the account holder. They are self-declared, unverified, and may be jokes or outdated. No other source was used, and no attempt was made to identify anyone.",
       "counts": {
-        "mappable": 9,
+        "mappable": 8,
         "unlisted": 26,
         "non_geographic": 7,
-        "suspended": 2
+        "suspended": 3
       },
       "places": [
         {
@@ -16323,10 +18702,6 @@
         {
           "label": "Canada",
           "count": 1
-        },
-        {
-          "label": "Beijing, China",
-          "count": 1
         }
       ],
       "countries": [
@@ -16357,10 +18732,6 @@
         {
           "label": "Canada",
           "count": 1
-        },
-        {
-          "label": "China",
-          "count": 1
         }
       ],
       "sourceOfTruthPolicy": "Prefers X 'Account based in' / 'Connected from' when available; currently null across all accounts because X's API does not expose those fields, falling back to self-reported profile locations."
@@ -16369,18 +18740,18 @@
       "criteria": "An account is flagged Likely Throwaway when at least 2 of these 3 signals are present: (1) recent account, created within the last 12 months (on or after Dec 25, 2025); (2) very few followers, fewer than 50; (3) low total post count, fewer than 200 posts. An account created in 2026 with fewer than 50 followers is also flagged.",
       "caveat": "This is a heuristic based on public profile data, not proof that an account is disposable. Suspended accounts cannot be evaluated because their profiles are unavailable.",
       "count": 11,
-      "evaluable": 42,
-      "suspendedNotEvaluable": 2
+      "evaluable": 41,
+      "suspendedNotEvaluable": 3
     },
     "hateFocus": {
       "method": "For each active account, up to 25 of its most recent authored posts and replies were fetched live from X (reposts excluded) and each was reviewed for anti-India, anti-Indian or anti-Hindu hostility, using the post it replied to for context. The share is the number of hostile posts divided by the number sampled.",
       "thresholds": "Mostly Anti-India Hate: at least 3 sampled posts and at least 50% hostile. Mixed / Recurring: 20% to under 50% hostile, or at least 2 hostile posts. Isolated / Low Share: otherwise. Limited sample: fewer than 3 authored posts. Suspended accounts: unavailable.",
       "caveat": "Shares describe only the recent sample, not the account's entire history. Every one of the 44 accounts was included in the original audit for severe anti-India hostility.",
       "labels": {
-        "Isolated / Low Share": 12,
+        "Isolated / Low Share": 11,
         "Mostly Anti-India Hate": 5,
         "Mixed / Recurring": 24,
-        "Unavailable (Suspended)": 2,
+        "Unavailable (Suspended)": 3,
         "Limited sample": 1
       },
       "mostlyCount": 5
